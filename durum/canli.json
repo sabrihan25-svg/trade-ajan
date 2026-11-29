@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T19:41:48.645892+00:00",
+ "guncelleme": "2026-11-29T20:37:55.429115+00:00",
  "rapor": [
   "Islem yok: piyasa kapali"
  ],
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 159.475,
+   "fiyat": 159.453,
    "trend": "yukari",
    "h1": {
     "ema50": 159.358733,
