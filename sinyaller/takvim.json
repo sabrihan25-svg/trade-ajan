@@ -1,15 +1,20 @@
 {
- "guncelleme": "2026-11-29T04:53:51.816328+00:00",
+ "guncelleme": "2026-11-29T05:45:50.173235+00:00",
  "haber_yasaklari": [
   {
-   "baslangic": "2026-11-25T13:00:00+00:00",
-   "bitis": "2026-11-25T14:00:00+00:00",
-   "olay": "Core PCE Price Index m/m"
+   "baslangic": "2026-12-04T13:00:00+00:00",
+   "bitis": "2026-12-04T14:00:00+00:00",
+   "olay": "Average Hourly Earnings m/m"
   },
   {
-   "baslangic": "2026-11-25T13:00:00+00:00",
-   "bitis": "2026-11-25T14:00:00+00:00",
-   "olay": "Prelim GDP q/q"
+   "baslangic": "2026-12-04T13:00:00+00:00",
+   "bitis": "2026-12-04T14:00:00+00:00",
+   "olay": "Non-Farm Employment Change"
+  },
+  {
+   "baslangic": "2026-12-04T13:00:00+00:00",
+   "bitis": "2026-12-04T14:00:00+00:00",
+   "olay": "Unemployment Rate"
   }
  ]
 }
