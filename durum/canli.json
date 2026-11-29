@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-11-29T21:35:04.912745+00:00",
+ "guncelleme": "2026-11-29T22:33:37.162511+00:00",
  "rapor": [
-  "Islem yok: piyasa kapali"
+  "Islem yok: Pazar acilisi: ilk saat bekleniyor"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0941,
+   "fiyat": 1.0943,
    "trend": "asagi",
    "h1": {
     "ema50": 1.096048,
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 159.461,
+   "fiyat": 159.498,
    "trend": "yukari",
    "h1": {
     "ema50": 159.358733,
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3105,
+   "fiyat": 1.3103,
    "trend": "asagi",
    "h1": {
     "ema50": 1.310745,
