@@ -1,13 +1,16 @@
 {
- "guncelleme": "2026-11-30T00:43:19.329168+00:00",
+ "guncelleme": "2026-11-30T00:46:33.221775+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.0931) asagi kirildi. Kurul toplaniyor.",
+  "  claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - Trend aşağı olsa da kırılım Pazartesi Asya açılışının ince likiditesinde, RSI 15dk 27 ve 1s 31 ile aşırı satım bölgesinde gerçekleşti; spread ATR'nin %27'si ve sahte kırılım riski yüksek. Dipten short kovalamak yerine 1.0940-1.0945 bölgesine geri çekilme veya Londra likiditesiyle teyit beklemek daha güvenli.",
+  "  gpt: wait guven=0.82 stop=%0.0 hedef=%0.0 - Saatlik düşüş trendi ve 1,093135 altındaki kapanış short yönünü destekliyor; ancak 15dk RSI 27,6 ve spreadin ATR'nin %27'si olması kırılımı hemen takip etmeyi riskli kılıyor. Haberler güncel teyit sağlamadığından, kırılan seviyenin yeniden test edilip direnç olarak çalışmasını bekle.",
+  "  deepseek: short guven=0.60 stop=%0.046 hedef=%0.082 - 15dk'da son 20 mumun dibi kırıldı ve 1s trend aşağı yönlü; RSI aşırı satımda olsa da momentum kısa devam edebilir. Stop kırılan seviye üstüne, hedef ise 1 saatlik ATR kadar mesafeye konuldu.",
+  "KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.093,
+   "fiyat": 1.0928,
    "trend": "asagi",
    "h1": {
     "ema50": 1.096048,
@@ -16,14 +19,13 @@
     "atr": 0.000729
    },
    "m15": {
-    "ema50": 1.094585,
-    "rsi": 30.7,
-    "atr": 0.000291,
+    "ema50": 1.094519,
+    "rsi": 27.6,
+    "atr": 0.000296,
     "tepe": 1.094092,
     "dip": 1.093135
    },
    "kapanislar": [
-    1.097093,
     1.096852,
     1.096611,
     1.096732,
@@ -82,13 +84,18 @@
     1.093853,
     1.093853,
     1.093494,
-    1.093135
+    1.093135,
+    1.092896
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "seviye_kirilimi",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.0931) asagi kirildi"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 159.516,
+   "fiyat": 159.525,
    "trend": "yukari",
    "h1": {
     "ema50": 159.358733,
@@ -97,14 +104,13 @@
     "atr": 0.090388
    },
    "m15": {
-    "ema50": 159.510201,
-    "rsi": 55.7,
-    "atr": 0.050374,
-    "tepe": 159.658997,
-    "dip": 159.477005
+    "ema50": 159.510899,
+    "rsi": 47.9,
+    "atr": 0.052776,
+    "tepe": 159.660004,
+    "dip": 159.487
    },
    "kapanislar": [
-    159.337997,
     159.367996,
     159.388,
     159.423996,
@@ -163,13 +169,14 @@
     159.522995,
     159.514999,
     159.638,
-    159.584
+    159.584,
+    159.528
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3088,
+   "fiyat": 1.3086,
    "trend": "asagi",
    "h1": {
     "ema50": 1.310745,
@@ -178,14 +185,13 @@
     "atr": 0.000905
    },
    "m15": {
-    "ema50": 1.310373,
-    "rsi": 32.7,
-    "atr": 0.000365,
-    "tepe": 1.309981,
-    "dip": 1.309106
+    "ema50": 1.310308,
+    "rsi": 30.7,
+    "atr": 0.000372,
+    "tepe": 1.309946,
+    "dip": 1.3089
    },
    "kapanislar": [
-    1.312508,
     1.312147,
     1.311992,
     1.312491,
@@ -244,12 +250,13 @@
     1.309895,
     1.309895,
     1.309466,
-    1.3089
+    1.3089,
+    1.308712
    ],
    "firsat": {
     "tur": "seviye_kirilimi",
     "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.3091) asagi kirildi"
+    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.3089) asagi kirildi"
    }
   }
  ],
@@ -263,35 +270,35 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 1,
-  "toplam": 9,
+  "bugun": 2,
+  "toplam": 10,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 9,
+   "toplanti": 10,
    "long": 0,
    "short": 0,
-   "bekle": 9,
+   "bekle": 10,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "gpt": {
-   "toplanti": 9,
+   "toplanti": 10,
    "long": 0,
    "short": 0,
-   "bekle": 9,
+   "bekle": 10,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 9,
+   "toplanti": 10,
    "long": 4,
-   "short": 2,
+   "short": 3,
    "bekle": 3,
    "cevapsiz": 0,
    "kazanan": 1,
@@ -300,42 +307,6 @@
   }
  },
  "son_kurullar": [
-  {
-   "zaman": "2026-11-26T21:01:33.534987+00:00",
-   "sembol": "USDJPY",
-   "firsat": "geri_cekilme_bitti",
-   "kod_yonu": "long",
-   "oylar": {
-    "claude": {
-     "yon": "wait",
-     "guven": 0.7,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 30,
-     "gerekce": "Şükran Günü tatili ve rollover saatinde likidite çok düşük, spread ATR'nin %40'ı ve fiyat EMA'lar etrafında yatay sıkışmış. Ayrıca 160 müdahale riski ve Tokyo TÜFE öncesi net bir avantaj yok.",
-     "hizmet_eden_model": "claude-fable-5-2"
-    },
-    "gpt": {
-     "yon": "wait",
-     "guven": 0.9,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 30,
-     "gerekce": "Saatlik yükseliş eğilimine rağmen 15 dakikalık toparlanma zayıf; fiyat 159,338 direnci altında ve haberler net yön teyidi sağlamıyor. Spreadin 15 dakikalık ATR'nin yaklaşık %40'ına ulaşması ve ABD tatilindeki düşük likidite riski nedeniyle beklemek daha uygun.",
-     "hizmet_eden_model": "gpt-6-astra"
-    },
-    "deepseek": {
-     "yon": "wait",
-     "guven": 0.3,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 60,
-     "gerekce": "15 dakikalık toparlanma zayıf ve RSI nötr; 1 saatlik trend güçlü değil. Yaklaşan Tokyo TÜFE verisi ve tatil likiditesi riski nedeniyle beklemek daha uygun.",
-     "hizmet_eden_model": "deepseek-v4-pro"
-    }
-   },
-   "sonuc": "islem yok: uc model de 'bekle' dedi"
-  },
   {
    "zaman": "2026-11-27T00:03:55.609769+00:00",
    "sembol": "USDJPY",
@@ -587,8 +558,70 @@
     }
    },
    "sonuc": "islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short"
+  },
+  {
+   "zaman": "2026-11-30T00:46:33.221775+00:00",
+   "sembol": "EURUSD",
+   "firsat": "seviye_kirilimi",
+   "kod_yonu": "short",
+   "oylar": {
+    "claude": {
+     "yon": "wait",
+     "guven": 0.62,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 30,
+     "gerekce": "Trend aşağı olsa da kırılım Pazartesi Asya açılışının ince likiditesinde, RSI 15dk 27 ve 1s 31 ile aşırı satım bölgesinde gerçekleşti; spread ATR'nin %27'si ve sahte kırılım riski yüksek. Dipten short kovalamak yerine 1.0940-1.0945 bölgesine geri çekilme veya Londra likiditesiyle teyit beklemek daha güvenli.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.82,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Saatlik düşüş trendi ve 1,093135 altındaki kapanış short yönünü destekliyor; ancak 15dk RSI 27,6 ve spreadin ATR'nin %27'si olması kırılımı hemen takip etmeyi riskli kılıyor. Haberler güncel teyit sağlamadığından, kırılan seviyenin yeniden test edilip direnç olarak çalışmasını bekle.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "deepseek": {
+     "yon": "short",
+     "guven": 0.6,
+     "stop_yuzde": 0.046,
+     "hedef_yuzde": 0.082,
+     "gecerlilik_dk": 30,
+     "gerekce": "15dk'da son 20 mumun dibi kırıldı ve 1s trend aşağı yönlü; RSI aşırı satımda olsa da momentum kısa devam edebilir. Stop kırılan seviye üstüne, hedef ise 1 saatlik ATR kadar mesafeye konuldu.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short"
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-11-30T01:05:00+00:00",
+   "ulke": "JPY",
+   "olay": "BOJ Gov Ueda Speaks"
+  },
+  {
+   "zaman": "2026-11-30T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "GDP m/m"
+  },
+  {
+   "zaman": "2026-12-01T08:15:00+00:00",
+   "ulke": "AUD",
+   "olay": "RBA Gov Bullock Speaks"
+  },
+  {
+   "zaman": "2026-12-02T00:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "GDP q/q"
+  },
+  {
+   "zaman": "2026-12-02T07:30:00+00:00",
+   "ulke": "CHF",
+   "olay": "CPI m/m"
+  }
+ ]
 }
