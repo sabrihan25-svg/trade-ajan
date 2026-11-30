@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **30.11.2026 08:24** (Turkiye saati)
+Son kontrol: **30.11.2026 09:07** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
