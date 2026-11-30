@@ -1,32 +1,31 @@
 {
- "guncelleme": "2026-11-30T08:33:30.050224+00:00",
+ "guncelleme": "2026-11-30T09:51:24.006423+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
+  "  gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik düşüş trendi ve doların güçlendiğine ilişkin haber short yönünü destekliyor, ancak fiyat 1.091346 ve 1.090750 desteklerine yakın. Stopu 1.093016 geri çekilme tepesinin üzerine koyunca bu desteklere kadar potansiyel getiri, asgari 1,5 kat risk şartını karşılamıyor; destek kırılımı ve yeniden test beklemek daha uygun.",
+  "  claude: wait guven=0.40 stop=%0.0 hedef=%0.0 - 1s trend aşağı ama fiyat 8 saattir 1.0911-1.0930 bandında yatay ve giriş bandın dibinde; 1.5R hedef için 1.09075 dibinin net kırılması gerekiyor. Ay sonu akışları ve şahin ECB beklentileri de ters risk yarattığı için daha iyi bir konum ya da net kırılım bekliyorum.",
+  "  deepseek: short guven=0.62 stop=%0.1 hedef=%0.2 - 15dk'da EMA50'ye geri çekilme sonrası aşağı dönüş ve 1 saatlik trend aşağı yönlü; dolar güçlü haber akışı kısa pozisyonu destekliyor.",
+  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0924,
+   "fiyat": 1.0913,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.094938,
-    "ema200": 1.097673,
-    "rsi": 31.5,
-    "atr": 0.000838
+    "ema50": 1.09482,
+    "ema200": 1.097616,
+    "rsi": 34.0,
+    "atr": 0.000863
    },
    "m15": {
-    "ema50": 1.092725,
-    "rsi": 49.6,
-    "atr": 0.000428,
-    "tepe": 1.092777,
+    "ema50": 1.092626,
+    "rsi": 44.2,
+    "atr": 0.000526,
+    "tepe": 1.093016,
     "dip": 1.091346
    },
    "kapanislar": [
-    1.094092,
-    1.094092,
-    1.094212,
-    1.094092,
-    1.094092,
     1.094331,
     1.093853,
     1.093972,
@@ -81,33 +80,37 @@
     1.091822,
     1.091703,
     1.092299,
-    1.09218
+    1.09218,
+    1.091941,
+    1.091941,
+    1.093016,
+    1.092299,
+    1.091703
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 159.684,
+   "fiyat": 159.734,
    "trend": "yukari",
    "h1": {
-    "ema50": 159.407374,
-    "ema200": 159.261459,
-    "rsi": 61.5,
-    "atr": 0.117488
+    "ema50": 159.417751,
+    "ema200": 159.265544,
+    "rsi": 64.5,
+    "atr": 0.117024
    },
    "m15": {
-    "ema50": 159.550392,
-    "rsi": 58.8,
-    "atr": 0.078888,
+    "ema50": 159.577701,
+    "rsi": 63.0,
+    "atr": 0.069457,
     "tepe": 159.744995,
     "dip": 159.403
    },
    "kapanislar": [
-    159.542007,
-    159.554001,
-    159.531006,
-    159.505005,
-    159.514999,
     159.516006,
     159.485001,
     159.503006,
@@ -162,33 +165,33 @@
     159.660995,
     159.619003,
     159.632004,
-    159.673004
+    159.673004,
+    159.675995,
+    159.671997,
+    159.697998,
+    159.727997,
+    159.725006
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3076,
+   "fiyat": 1.3077,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.310054,
-    "ema200": 1.312625,
-    "rsi": 32.9,
-    "atr": 0.000927
+    "ema50": 1.309967,
+    "ema200": 1.312577,
+    "rsi": 37.2,
+    "atr": 0.000972
    },
    "m15": {
-    "ema50": 1.308729,
-    "rsi": 38.4,
-    "atr": 0.000492,
-    "tepe": 1.309123,
+    "ema50": 1.30864,
+    "rsi": 47.4,
+    "atr": 0.000602,
+    "tepe": 1.309209,
     "dip": 1.306814
    },
    "kapanislar": [
-    1.309878,
-    1.310187,
-    1.310187,
-    1.310238,
-    1.310324,
     1.310668,
     1.309843,
     1.309981,
@@ -243,9 +246,18 @@
     1.307463,
     1.307377,
     1.307873,
-    1.307275
+    1.307275,
+    1.307942,
+    1.307839,
+    1.308969,
+    1.308455,
+    1.307942
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   }
  ],
  "golge": {
@@ -258,35 +270,35 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 4,
-  "toplam": 12,
+  "bugun": 5,
+  "toplam": 13,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 12,
+   "toplanti": 13,
    "long": 0,
    "short": 0,
-   "bekle": 12,
+   "bekle": 13,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "gpt": {
-   "toplanti": 12,
+   "toplanti": 13,
    "long": 0,
    "short": 0,
-   "bekle": 12,
+   "bekle": 13,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 12,
+   "toplanti": 13,
    "long": 6,
-   "short": 3,
+   "short": 4,
    "bekle": 3,
    "cevapsiz": 0,
    "kazanan": 3,
@@ -295,42 +307,6 @@
   }
  },
  "son_kurullar": [
-  {
-   "zaman": "2026-11-27T09:38:44.524176+00:00",
-   "sembol": "USDJPY",
-   "firsat": "geri_cekilme_bitti",
-   "kod_yonu": "long",
-   "oylar": {
-    "claude": {
-     "yon": "wait",
-     "guven": 0.62,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "1s trend yukarı ama fiyat EMA50'den çoktan uzaklaşmış, 15dk RSI 74 ile aşırı alımda ve tatil sonrası ince Cuma piyasasında 160 müdahale bölgesinin hemen altında kovalamak riskli. Haberler doların zayıfladığını söylüyor; yeni bir geri çekilme beklemek daha güvenli.",
-     "hizmet_eden_model": "claude-fable-5-2"
-    },
-    "gpt": {
-     "yon": "wait",
-     "guven": 0.88,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Saatlik trend yukarı olsa da fiyat 15dk EMA50'nin yaklaşık 3 ATR üzerinde ve son tepeye dayanmış; RSI 74 ile mevcut giriş geri çekilmeden çok yükselişi kovalamak olur. Tatil kaynaklı düşük likidite ve doların zayıfladığına işaret eden haberler long yönünü desteklemiyor; kırılan saatlik tepenin destek olarak teyidini bekle.",
-     "hizmet_eden_model": "gpt-6-astra"
-    },
-    "deepseek": {
-     "yon": "wait",
-     "guven": 0.35,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Fiyat 15dk RSI 74 ile dirençte ve tatil likiditesi düşük; dolar zayıflığı haberiyle uyumsuz. Geri çekilme sonrası net teyit beklenmeli.",
-     "hizmet_eden_model": "deepseek-v4-pro"
-    }
-   },
-   "sonuc": "islem yok: uc model de 'bekle' dedi"
-  },
   {
    "zaman": "2026-11-27T13:17:06.653063+00:00",
    "sembol": "USDJPY",
@@ -582,6 +558,42 @@
     }
    },
    "sonuc": "islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=long"
+  },
+  {
+   "zaman": "2026-11-30T09:51:24.006423+00:00",
+   "sembol": "EURUSD",
+   "firsat": "geri_cekilme_bitti",
+   "kod_yonu": "short",
+   "oylar": {
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.84,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Saatlik düşüş trendi ve doların güçlendiğine ilişkin haber short yönünü destekliyor, ancak fiyat 1.091346 ve 1.090750 desteklerine yakın. Stopu 1.093016 geri çekilme tepesinin üzerine koyunca bu desteklere kadar potansiyel getiri, asgari 1,5 kat risk şartını karşılamıyor; destek kırılımı ve yeniden test beklemek daha uygun.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "claude": {
+     "yon": "wait",
+     "guven": 0.4,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "1s trend aşağı ama fiyat 8 saattir 1.0911-1.0930 bandında yatay ve giriş bandın dibinde; 1.5R hedef için 1.09075 dibinin net kırılması gerekiyor. Ay sonu akışları ve şahin ECB beklentileri de ters risk yarattığı için daha iyi bir konum ya da net kırılım bekliyorum.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "deepseek": {
+     "yon": "short",
+     "guven": 0.62,
+     "stop_yuzde": 0.1,
+     "hedef_yuzde": 0.2,
+     "gecerlilik_dk": 30,
+     "gerekce": "15dk'da EMA50'ye geri çekilme sonrası aşağı dönüş ve 1 saatlik trend aşağı yönlü; dolar güçlü haber akışı kısa pozisyonu destekliyor.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short"
   }
  ],
  "aktif_sinyal": null,
