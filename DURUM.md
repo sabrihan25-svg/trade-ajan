@@ -1,6 +1,6 @@
 # Ajan durumu
 
-Son kontrol: **30.11.2026 06:57** (Turkiye saati)
+Son kontrol: **30.11.2026 07:59** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
@@ -24,7 +24,7 @@ Son kontrol: **30.11.2026 06:57** (Turkiye saati)
 |---|---|---|---|---|---|---|---|---|
 | claude | 11 | 0 | 0 | 11 | 0 | 0 | 0 | 0.0 |
 | gpt | 11 | 0 | 0 | 11 | 0 | 0 | 0 | 0.0 |
-| deepseek | 11 | 5 | 3 | 3 | 0 | 2 | 4 | 1.052 |
+| deepseek | 11 | 5 | 3 | 3 | 0 | 2 | 5 | 0.052 |
 
 ## Son golge islemler
 
