@@ -8,49 +8,49 @@
   "mola_bitis": null,
   "olu": false,
   "gun": {
-   "tarih": "2026-11-29",
+   "tarih": "2026-11-30",
    "bakiye": 100.0
   },
   "hafta": {
-   "tarih": "2026-W48",
+   "tarih": "2026-W49",
    "bakiye": 100.0
   }
  },
  "kurul": {
-  "tarih": "2026-11-29",
-  "bugun": 0,
-  "toplam": 8,
+  "tarih": "2026-11-30",
+  "bugun": 1,
+  "toplam": 9,
   "son_tetik": {
    "USDJPY:long": "2026-11-27T13:17:06.653063+00:00",
    "EURUSD:short": "2026-11-27T14:16:27.375434+00:00",
-   "GBPUSD:short": "2026-11-27T18:33:03.697981+00:00"
+   "GBPUSD:short": "2026-11-30T00:39:17.601976+00:00"
   }
  },
  "karne": {
   "claude": {
-   "toplanti": 8,
+   "toplanti": 9,
    "long": 0,
    "short": 0,
-   "bekle": 8,
+   "bekle": 9,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "gpt": {
-   "toplanti": 8,
+   "toplanti": 9,
    "long": 0,
    "short": 0,
-   "bekle": 8,
+   "bekle": 9,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 8,
+   "toplanti": 9,
    "long": 4,
-   "short": 1,
+   "short": 2,
    "bekle": 3,
    "cevapsiz": 0,
    "kazanan": 1,
@@ -58,5 +58,17 @@
    "toplam_R": -0.731
   }
  },
- "hayaletler": []
+ "hayaletler": [
+  {
+   "sembol": "GBPUSD",
+   "yon": "short",
+   "giris": 1.30896,
+   "stop": 1.3096145499999998,
+   "hedef": 1.3073890799999999,
+   "rr": 2.4,
+   "acilis": "2026-11-30T00:39:17.601976+00:00",
+   "kaynak": "hayalet",
+   "model": "deepseek"
+  }
+ ]
 }
