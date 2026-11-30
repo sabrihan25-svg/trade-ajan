@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T01:02:42.001082+00:00",
+ "guncelleme": "2026-11-30T01:05:43.899108+00:00",
  "rapor": [
   "EURUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi",
   "GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi",
@@ -8,7 +8,7 @@
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0925,
+   "fiyat": 1.0923,
    "trend": "asagi",
    "h1": {
     "ema50": 1.09592,
@@ -93,7 +93,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 159.473,
+   "fiyat": 159.429,
    "trend": "yukari",
    "h1": {
     "ema50": 159.365136,
@@ -174,7 +174,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3084,
+   "fiyat": 1.3082,
    "trend": "asagi",
    "h1": {
     "ema50": 1.310663,
@@ -597,11 +597,6 @@
  "aktif_sinyal": null,
  "yakin_haberler": [
   {
-   "zaman": "2026-11-30T01:05:00+00:00",
-   "ulke": "JPY",
-   "olay": "BOJ Gov Ueda Speaks"
-  },
-  {
    "zaman": "2026-11-30T13:30:00+00:00",
    "ulke": "CAD",
    "olay": "GDP m/m"
@@ -620,6 +615,11 @@
    "zaman": "2026-12-02T07:30:00+00:00",
    "ulke": "CHF",
    "olay": "CPI m/m"
+  },
+  {
+   "zaman": "2026-12-04T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "Employment Change"
   }
  ]
 }
