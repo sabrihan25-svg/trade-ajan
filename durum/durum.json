@@ -69,7 +69,7 @@
    "acilis": "2026-11-30T06:32:02.004062+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796031900
+   "son_mum_t": 1796032800
   },
   {
    "sembol": "EURUSD",
@@ -80,7 +80,8 @@
    "rr": 2.0,
    "acilis": "2026-11-30T09:51:24.006423+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796032800
   },
   {
    "sembol": "GBPUSD",
@@ -91,7 +92,8 @@
    "rr": 1.5384615384615385,
    "acilis": "2026-11-30T09:55:39.666937+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1796032800
   },
   {
    "sembol": "GBPUSD",
@@ -102,7 +104,8 @@
    "rr": 1.5999999999999999,
    "acilis": "2026-11-30T09:55:39.666937+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796032800
   }
  ]
 }
