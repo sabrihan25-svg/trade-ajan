@@ -53,24 +53,12 @@
    "short": 3,
    "bekle": 3,
    "cevapsiz": 0,
-   "kazanan": 2,
+   "kazanan": 3,
    "kaybeden": 5,
-   "toplam_R": 0.052
+   "toplam_R": 2.452
   }
  },
  "hayaletler": [
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.30896,
-   "stop": 1.3096145499999998,
-   "hedef": 1.3073890799999999,
-   "rr": 2.4,
-   "acilis": "2026-11-30T00:39:17.601976+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796019300
-  },
   {
    "sembol": "USDJPY",
    "yon": "long",
@@ -80,7 +68,8 @@
    "rr": 1.4999999999999998,
    "acilis": "2026-11-30T06:32:02.004062+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796024700
   }
  ]
 }
