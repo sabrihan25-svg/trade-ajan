@@ -1,16 +1,12 @@
 {
- "guncelleme": "2026-12-01T15:45:10.912192+00:00",
+ "guncelleme": "2026-12-01T15:49:18.150804+00:00",
  "rapor": [
-  "FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.",
-  "  gpt: wait guven=0.93 stop=%0.0 hedef=%0.0 - Saatlik trend yukarı olsa da 15 dakikalık RSI 83 ve fiyat EMA50'nin yaklaşık 4,4 ATR üzerinde; mevcut yapı EMA50 geri çekilmesinden çok uzamış bir yükselişe işaret ediyor. Veri açıklamalarının ±30 dakika yasağı geçmiş olsa da gerçekleşen sonuçlar pakette yok; fiyatın dengelenmesini ve kırılım bölgesinin yeniden testinde tutunmasını bekle.",
-  "  claude: wait guven=0.66 stop=%0.0 hedef=%0.0 - 1s trend yukarı ama fiyat 15dk'da RSI 83 ile EMA50'nin çok üzerinde; geri çekilme girişi kaçmış, buradan almak tepeyi kovalamak olur. 160 üstü müdahale riski taşıyor ve haberler dolar rallisinin yorulduğunu söylüyor, 160.00-159.90 bölgesine yeni bir geri çekilmeyi bekliyorum.",
-  "  deepseek: wait guven=0.25 stop=%0.0 hedef=%0.0 - 15dk RSI 83 aşırı alım ve fiyat EMA50'den çok uzaklaşmış; veri sonrası ani yükselişin soluklanması beklenir, daha iyi risk/ödül için bekle.",
-  "KARAR: islem yok: uc model de 'bekle' dedi"
+  "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0875,
+   "fiyat": 1.088,
    "trend": "asagi",
    "h1": {
     "ema50": 1.091414,
@@ -91,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.218,
+   "fiyat": 160.193,
    "trend": "yukari",
    "h1": {
     "ema50": 159.636575,
@@ -176,7 +172,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3025,
+   "fiyat": 1.3029,
    "trend": "asagi",
    "h1": {
     "ema50": 1.306691,

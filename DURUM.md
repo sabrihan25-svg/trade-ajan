@@ -1,14 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **01.12.2026 18:45** (Turkiye saati)
+Son kontrol: **01.12.2026 18:49** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.
--   gpt: wait guven=0.93 stop=%0.0 hedef=%0.0 - Saatlik trend yukarı olsa da 15 dakikalık RSI 83 ve fiyat EMA50'nin yaklaşık 4,4 ATR üzerinde; mevcut yapı EMA50 geri çekilmesinden çok uzamış bir yükselişe işaret ediyor. Veri açıklamalarının ±30 dakika yasağı geçmiş olsa da gerçekleşen sonuçlar pakette yok; fiyatın dengelenmesini ve kırılım bölgesinin yeniden testinde tutunmasını bekle.
--   claude: wait guven=0.66 stop=%0.0 hedef=%0.0 - 1s trend yukarı ama fiyat 15dk'da RSI 83 ile EMA50'nin çok üzerinde; geri çekilme girişi kaçmış, buradan almak tepeyi kovalamak olur. 160 üstü müdahale riski taşıyor ve haberler dolar rallisinin yorulduğunu söylüyor, 160.00-159.90 bölgesine yeni bir geri çekilmeyi bekliyorum.
--   deepseek: wait guven=0.25 stop=%0.0 hedef=%0.0 - 15dk RSI 83 aşırı alım ve fiyat EMA50'den çok uzaklaşmış; veri sonrası ani yükselişin soluklanması beklenir, daha iyi risk/ödül için bekle.
-- KARAR: islem yok: uc model de 'bekle' dedi
+- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
 
 ## Golge (kagit) hesap
 
