@@ -34,8 +34,8 @@
    "bekle": 15,
    "cevapsiz": 0,
    "kazanan": 1,
-   "kaybeden": 1,
-   "toplam_R": 0.538
+   "kaybeden": 2,
+   "toplam_R": -0.462
   },
   "gpt": {
    "toplanti": 18,
@@ -53,9 +53,9 @@
    "short": 7,
    "bekle": 3,
    "cevapsiz": 0,
-   "kazanan": 5,
-   "kaybeden": 6,
-   "toplam_R": 5.052
+   "kazanan": 7,
+   "kaybeden": 7,
+   "toplam_R": 7.719
   }
  },
  "hayaletler": [
@@ -69,52 +69,7 @@
    "acilis": "2026-11-30T06:32:02.004062+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796103000
-  },
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 159.616,
-   "stop": 159.42447520000002,
-   "hedef": 159.93520800000002,
-   "rr": 1.6666666666666667,
-   "acilis": "2026-12-01T01:02:48.217800+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796103000
-  },
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 159.765,
-   "stop": 159.68512349999997,
-   "hedef": 159.92475299999998,
-   "rr": 2.0,
-   "acilis": "2026-12-01T05:34:40.376376+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek"
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.0890199999999999,
-   "stop": 1.0902180099999998,
-   "hedef": 1.0868418,
-   "rr": 1.8181818181818183,
-   "acilis": "2026-12-01T05:59:59.474907+00:00",
-   "kaynak": "hayalet",
-   "model": "claude"
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.0890199999999999,
-   "stop": 1.0900001899999998,
-   "hedef": 1.08662398,
-   "rr": 2.4444444444444446,
-   "acilis": "2026-12-01T05:59:59.474907+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek"
+   "son_mum_t": 1796111100
   }
  ]
 }
