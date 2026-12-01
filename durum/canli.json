@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-01T19:43:21.532018+00:00",
+ "guncelleme": "2026-12-01T19:46:35.962402+00:00",
  "rapor": [
   "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
   "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
@@ -7,7 +7,7 @@
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0866,
+   "fiyat": 1.0865,
    "trend": "asagi",
    "h1": {
     "ema50": 1.090726,
@@ -16,14 +16,13 @@
     "atr": 0.00105
    },
    "m15": {
-    "ema50": 1.088532,
-    "rsi": 30.6,
-    "atr": 0.00052,
+    "ema50": 1.088457,
+    "rsi": 38.1,
+    "atr": 0.000525,
     "tepe": 1.089443,
     "dip": 1.085541
    },
    "kapanislar": [
-    1.089443,
     1.089325,
     1.089443,
     1.089325,
@@ -82,13 +81,14 @@
     1.086838,
     1.086602,
     1.086484,
-    1.08613
+    1.08613,
+    1.086602
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.851,
+   "fiyat": 160.886,
    "trend": "yukari",
    "h1": {
     "ema50": 159.770945,
@@ -97,14 +97,13 @@
     "atr": 0.167025
    },
    "m15": {
-    "ema50": 160.177702,
-    "rsi": 92.7,
-    "atr": 0.085435,
-    "tepe": 160.858002,
+    "ema50": 160.204694,
+    "rsi": 92.1,
+    "atr": 0.082762,
+    "tepe": 160.876007,
     "dip": 159.802002
    },
    "kapanislar": [
-    159.692993,
     159.716995,
     159.748001,
     159.770004,
@@ -163,13 +162,10 @@
     160.740005,
     160.822006,
     160.824005,
-    160.869995
+    160.869995,
+    160.865997
    ],
-   "firsat": {
-    "tur": "seviye_kirilimi",
-    "yon": "long",
-    "aciklama": "1s trend yukari; 15dk'da son 20 mumun tepesi (160.86) yukari kirildi"
-   }
+   "firsat": null
   },
   {
    "sembol": "GBPUSD",
@@ -182,14 +178,13 @@
     "atr": 0.001266
    },
    "m15": {
-    "ema50": 1.303742,
-    "rsi": 32.5,
-    "atr": 0.00062,
+    "ema50": 1.303657,
+    "rsi": 35.9,
+    "atr": 0.000598,
     "tepe": 1.30407,
     "dip": 1.301152
    },
    "kapanislar": [
-    1.305244,
     1.305176,
     1.30521,
     1.305006,
@@ -248,7 +243,8 @@
     1.302016,
     1.301744,
     1.301541,
-    1.301355
+    1.301355,
+    1.301575
    ],
    "firsat": null
   }
