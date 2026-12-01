@@ -1,39 +1,31 @@
 {
- "guncelleme": "2026-12-01T03:34:17.677275+00:00",
+ "guncelleme": "2026-12-01T05:34:40.376376+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "FIRSAT: USDJPY long - 1s trend yukari; 15dk'da son 20 mumun tepesi (159.76) yukari kirildi. Kurul toplaniyor.",
+  "  gpt: wait guven=0.85 stop=%0.0 hedef=%0.0 - Saatlik trend ve dolar haberleri long yönünü destekliyor ancak fiyat 159,795 saatlik tepesinin hemen altında; 15 dakikalık RSI 71 ve spread ATR'nin %25'i olduğundan kırılımı kovalamak avantajlı değil. Saatlik tepe üzerinde 15 dakikalık kapanış ve ardından kırılan seviyenin destek olarak korunduğunu görmeyi bekle.",
+  "  claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - Kırılım çok zayıf: fiyat 1s tepesi 159.795'in hemen altında, 15dk RSI 71 ile aşırı alımda ve Asya seansı durgun. Mantıklı bir stopla hedef 160.00 psikolojik direncine ve müdahale riski bölgesine denk geliyor, risk/ödül yetersiz.",
+  "  deepseek: long guven=0.65 stop=%0.05 hedef=%0.1 - 1 saatlik trend yukarı ve 15 dakikalık 20 mum tepesi yukarı kırıldı; dolar güçlü haber akışı destekliyor. Stop 1 ATR altına, hedef 2R seviyesine konuldu.",
+  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=long"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0899,
+   "fiyat": 1.0897,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.091987,
-    "ema200": 1.09629,
-    "rsi": 44.3,
-    "atr": 0.000863
+    "ema50": 1.091689,
+    "ema200": 1.096084,
+    "rsi": 42.5,
+    "atr": 0.000789
    },
    "m15": {
-    "ema50": 1.089303,
-    "rsi": 68.3,
-    "atr": 0.000287,
-    "tepe": 1.0898,
-    "dip": 1.088376
+    "ema50": 1.089336,
+    "rsi": 49.9,
+    "atr": 0.000241,
+    "tepe": 1.090037,
+    "dip": 1.088613
    },
    "kapanislar": [
-    1.090988,
-    1.090988,
-    1.091227,
-    1.090988,
-    1.09075,
-    1.090156,
-    1.0898,
-    1.090156,
-    1.089443,
-    1.089681,
-    1.089681,
-    1.088969,
     1.089087,
     1.088732,
     1.08885,
@@ -68,6 +60,10 @@
     1.088613,
     1.088613,
     1.088613,
+    1.088732,
+    1.08885,
+    1.08885,
+    1.088732,
     1.088613,
     1.088613,
     1.089087,
@@ -81,40 +77,36 @@
     1.089681,
     1.089681,
     1.089681,
-    1.0898
+    1.0898,
+    1.089681,
+    1.089918,
+    1.089681,
+    1.089562,
+    1.089443,
+    1.089325,
+    1.089443,
+    1.089325
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 159.696,
+   "fiyat": 159.753,
    "trend": "yukari",
    "h1": {
-    "ema50": 159.520853,
-    "ema200": 159.32253,
-    "rsi": 57.4,
-    "atr": 0.120536
+    "ema50": 159.539702,
+    "ema200": 159.333348,
+    "rsi": 58.4,
+    "atr": 0.111763
    },
    "m15": {
-    "ema50": 159.61137,
-    "rsi": 64.9,
-    "atr": 0.054393,
-    "tepe": 159.727005,
+    "ema50": 159.63986,
+    "rsi": 71.0,
+    "atr": 0.047937,
+    "tepe": 159.755005,
     "dip": 159.501999
    },
    "kapanislar": [
-    159.639999,
-    159.619995,
-    159.651993,
-    159.677002,
-    159.660004,
-    159.634003,
-    159.619995,
-    159.5,
-    159.570007,
-    159.544998,
-    159.516006,
-    159.582993,
     159.626999,
     159.612,
     159.535004,
@@ -148,7 +140,11 @@
     159.570007,
     159.542007,
     159.556,
-    159.550003,
+    159.602997,
+    159.626007,
+    159.615005,
+    159.626999,
+    159.621002,
     159.557999,
     159.548996,
     159.546005,
@@ -162,40 +158,40 @@
     159.675995,
     159.703003,
     159.688004,
-    159.697006
+    159.697006,
+    159.690002,
+    159.675995,
+    159.677002,
+    159.667999,
+    159.692993,
+    159.716995,
+    159.748001,
+    159.770004
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "seviye_kirilimi",
+    "yon": "long",
+    "aciklama": "1s trend yukari; 15dk'da son 20 mumun tepesi (159.76) yukari kirildi"
+   }
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3056,
+   "fiyat": 1.3054,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.307173,
-    "ema200": 1.311291,
-    "rsi": 45.4,
-    "atr": 0.000998
+    "ema50": 1.306937,
+    "ema200": 1.311107,
+    "rsi": 46.6,
+    "atr": 0.000929
    },
    "m15": {
-    "ema50": 1.304638,
-    "rsi": 64.5,
-    "atr": 0.000376,
-    "tepe": 1.305483,
-    "dip": 1.303798
+    "ema50": 1.304804,
+    "rsi": 52.2,
+    "atr": 0.000316,
+    "tepe": 1.305909,
+    "dip": 1.303917
    },
    "kapanislar": [
-    1.306575,
-    1.306353,
-    1.306302,
-    1.306148,
-    1.306114,
-    1.305773,
-    1.304921,
-    1.304819,
-    1.303917,
-    1.303781,
-    1.30339,
-    1.302558,
     1.303305,
     1.302202,
     1.302847,
@@ -229,7 +225,11 @@
     1.3039,
     1.304546,
     1.304461,
-    1.304393,
+    1.304342,
+    1.304325,
+    1.30424,
+    1.304291,
+    1.304206,
     1.304053,
     1.304155,
     1.304495,
@@ -243,7 +243,15 @@
     1.305279,
     1.305125,
     1.305347,
-    1.305432
+    1.305432,
+    1.305381,
+    1.305841,
+    1.3055,
+    1.305279,
+    1.305244,
+    1.305176,
+    1.30521,
+    1.305006
    ],
    "firsat": null
   }
@@ -258,34 +266,34 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 2,
-  "toplam": 16,
+  "bugun": 3,
+  "toplam": 17,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 16,
+   "toplanti": 17,
    "long": 0,
    "short": 2,
-   "bekle": 14,
+   "bekle": 15,
    "cevapsiz": 0,
    "kazanan": 1,
-   "kaybeden": 0,
-   "toplam_R": 1.538
+   "kaybeden": 1,
+   "toplam_R": 0.538
   },
   "gpt": {
-   "toplanti": 16,
+   "toplanti": 17,
    "long": 0,
    "short": 0,
-   "bekle": 16,
+   "bekle": 17,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 16,
-   "long": 7,
+   "toplanti": 17,
+   "long": 8,
    "short": 6,
    "bekle": 3,
    "cevapsiz": 0,
@@ -366,6 +374,42 @@
     }
    },
    "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=short"
+  },
+  {
+   "zaman": "2026-12-01T05:34:40.376376+00:00",
+   "sembol": "USDJPY",
+   "firsat": "seviye_kirilimi",
+   "kod_yonu": "long",
+   "oylar": {
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.85,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Saatlik trend ve dolar haberleri long yönünü destekliyor ancak fiyat 159,795 saatlik tepesinin hemen altında; 15 dakikalık RSI 71 ve spread ATR'nin %25'i olduğundan kırılımı kovalamak avantajlı değil. Saatlik tepe üzerinde 15 dakikalık kapanış ve ardından kırılan seviyenin destek olarak korunduğunu görmeyi bekle.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "claude": {
+     "yon": "wait",
+     "guven": 0.62,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 30,
+     "gerekce": "Kırılım çok zayıf: fiyat 1s tepesi 159.795'in hemen altında, 15dk RSI 71 ile aşırı alımda ve Asya seansı durgun. Mantıklı bir stopla hedef 160.00 psikolojik direncine ve müdahale riski bölgesine denk geliyor, risk/ödül yetersiz.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "deepseek": {
+     "yon": "long",
+     "guven": 0.65,
+     "stop_yuzde": 0.05,
+     "hedef_yuzde": 0.1,
+     "gecerlilik_dk": 30,
+     "gerekce": "1 saatlik trend yukarı ve 15 dakikalık 20 mum tepesi yukarı kırıldı; dolar güçlü haber akışı destekliyor. Stop 1 ATR altına, hedef 2R seviyesine konuldu.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=long"
   }
  ],
  "aktif_sinyal": null,
