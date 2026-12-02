@@ -1,16 +1,13 @@
 {
- "guncelleme": "2026-12-02T08:15:29.374014+00:00",
+ "guncelleme": "2026-12-02T08:19:53.560701+00:00",
  "rapor": [
-  "FIRSAT: USDJPY long - 1s trend yukari; 15dk'da son 20 mumun tepesi (160.86) yukari kirildi. Kurul toplaniyor.",
-  "  claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - Trend ve faiz farkı yukarıyı desteklese de fiyat 160.9 civarında, yani haberlerde açıkça belirtilen müdahale bölgesinde; ani bir müdahale stopu aşan kayma ile büyük zarar doğurabilir. Kırılım 1 saatlik tepeyi (160.90) henüz belirgin geçmedi ve asimetrik kuyruk riski bu işlemi almaya değmez.",
-  "  gpt: wait guven=0.77 stop=%0.0 hedef=%0.0 - Yukarı trend ve dolar lehine haberler alımı destekliyor; ancak 15 dakikalık kırılım henüz yeniden test edilmedi ve son saatlik kapanış 160,896 tepesinin altında. Müdahale riski vurgulanan seviyelerde kırılımı kovalamak yerine 160,86–160,90 bölgesinin destek olarak korunduğunu görmek için bekle.",
-  "  deepseek: long guven=0.60 stop=%0.1 hedef=%0.2 - 15dk'da 20 mum tepesi yukarı kırıldı, 1s trend yukarı ve dolar güçlü; ancak yen müdahale riski nedeniyle sıkı stop.",
-  "KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=long"
+  "USDJPY: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi",
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0858,
+   "fiyat": 1.0861,
    "trend": "asagi",
    "h1": {
     "ema50": 1.088869,
@@ -19,8 +16,8 @@
     "atr": 0.000791
    },
    "m15": {
-    "ema50": 1.086573,
-    "rsi": 39.6,
+    "ema50": 1.086578,
+    "rsi": 40.9,
     "atr": 0.000388,
     "tepe": 1.087548,
     "dip": 1.085423
@@ -85,13 +82,13 @@
     1.087429,
     1.086838,
     1.086602,
-    1.085658
+    1.085776
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.927,
+   "fiyat": 160.942,
    "trend": "yukari",
    "h1": {
     "ema50": 160.176434,
@@ -176,7 +173,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3018,
+   "fiyat": 1.3024,
    "trend": "asagi",
    "h1": {
     "ema50": 1.304221,
@@ -185,8 +182,8 @@
     "atr": 0.000877
    },
    "m15": {
-    "ema50": 1.301977,
-    "rsi": 48.9,
+    "ema50": 1.301979,
+    "rsi": 50.0,
     "atr": 0.000328,
     "tepe": 1.302456,
     "dip": 1.301185
@@ -251,13 +248,9 @@
     1.302236,
     1.301948,
     1.301863,
-    1.301744
+    1.301795
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   }
  ],
  "golge": {
