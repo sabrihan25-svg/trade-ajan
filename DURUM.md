@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **02.12.2026 11:25** (Turkiye saati)
+Son kontrol: **02.12.2026 13:52** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- USDJPY: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
@@ -25,7 +24,7 @@ Son kontrol: **02.12.2026 11:25** (Turkiye saati)
 |---|---|---|---|---|---|---|---|---|
 | claude | 23 | 1 | 4 | 18 | 0 | 1 | 4 | -2.462 |
 | gpt | 23 | 0 | 0 | 23 | 0 | 0 | 0 | 0.0 |
-| deepseek | 23 | 11 | 8 | 4 | 0 | 9 | 9 | 8.719 |
+| deepseek | 23 | 11 | 8 | 4 | 0 | 10 | 9 | 10.719 |
 
 ## Son golge islemler
 
