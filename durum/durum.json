@@ -68,7 +68,8 @@
    "rr": 1.5714285714285714,
    "acilis": "2026-12-02T05:55:58.635780+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1796191200
   },
   {
    "sembol": "EURUSD",
@@ -79,7 +80,8 @@
    "rr": 2.0,
    "acilis": "2026-12-02T05:55:58.635780+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796191200
   }
  ]
 }
