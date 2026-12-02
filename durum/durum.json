@@ -34,8 +34,8 @@
    "bekle": 17,
    "cevapsiz": 0,
    "kazanan": 1,
-   "kaybeden": 3,
-   "toplam_R": -1.462
+   "kaybeden": 4,
+   "toplam_R": -2.462
   },
   "gpt": {
    "toplanti": 22,
@@ -54,34 +54,9 @@
    "bekle": 4,
    "cevapsiz": 0,
    "kazanan": 9,
-   "kaybeden": 8,
-   "toplam_R": 9.719
+   "kaybeden": 9,
+   "toplam_R": 8.719
   }
  },
- "hayaletler": [
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.08632,
-   "stop": 1.08708048,
-   "hedef": 1.08512496,
-   "rr": 1.5714285714285714,
-   "acilis": "2026-12-02T05:55:58.635780+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1796191200
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.08632,
-   "stop": 1.08675456,
-   "hedef": 1.08545088,
-   "rr": 2.0,
-   "acilis": "2026-12-02T05:55:58.635780+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796191200
-  }
- ]
+ "hayaletler": []
 }

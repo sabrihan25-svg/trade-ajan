@@ -1,35 +1,28 @@
 {
- "guncelleme": "2026-12-02T06:22:07.761175+00:00",
+ "guncelleme": "2026-12-02T08:00:18.946714+00:00",
  "rapor": [
-  "USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
+  "EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0864,
+   "fiyat": 1.0866,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.089063,
-    "ema200": 1.094284,
-    "rsi": 38.1,
-    "atr": 0.000784
+    "ema50": 1.088865,
+    "ema200": 1.09413,
+    "rsi": 39.4,
+    "atr": 0.000791
    },
    "m15": {
-    "ema50": 1.086534,
-    "rsi": 56.9,
-    "atr": 0.000261,
-    "tepe": 1.086602,
+    "ema50": 1.086606,
+    "rsi": 50.6,
+    "atr": 0.000336,
+    "tepe": 1.087548,
     "dip": 1.085423
    },
    "kapanislar": [
-    1.086838,
-    1.087429,
-    1.087784,
-    1.086957,
-    1.08672,
-    1.086484,
-    1.086366,
     1.086366,
     1.086484,
     1.08613,
@@ -82,35 +75,39 @@
     1.086484,
     1.086248,
     1.086366,
+    1.086484,
+    1.086484,
+    1.086602,
+    1.086484,
+    1.087429,
+    1.087429,
+    1.086838,
     1.086484
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.812,
+   "fiyat": 160.842,
    "trend": "yukari",
    "h1": {
-    "ema50": 160.121158,
-    "ema200": 159.565184,
-    "rsi": 64.5,
-    "atr": 0.164184
+    "ema50": 160.176434,
+    "ema200": 159.590428,
+    "rsi": 67.9,
+    "atr": 0.163215
    },
    "m15": {
-    "ema50": 160.643236,
-    "rsi": 57.7,
-    "atr": 0.081579,
-    "tepe": 160.843994,
+    "ema50": 160.683031,
+    "rsi": 57.8,
+    "atr": 0.080767,
+    "tepe": 160.863007,
     "dip": 160.414993
    },
    "kapanislar": [
-    160.134995,
-    160.216995,
-    160.264999,
-    160.278,
-    160.343994,
-    160.382996,
-    160.464996,
     160.438995,
     160.550995,
     160.548004,
@@ -163,39 +160,35 @@
     160.675003,
     160.694,
     160.722,
-    160.800003
+    160.800003,
+    160.837997,
+    160.792999,
+    160.839005,
+    160.740997,
+    160.774002,
+    160.817001,
+    160.841003
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "long",
-    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3015,
+   "fiyat": 1.3019,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.30443,
-    "ema200": 1.309397,
-    "rsi": 37.1,
-    "atr": 0.000895
+    "ema50": 1.30422,
+    "ema200": 1.309245,
+    "rsi": 39.8,
+    "atr": 0.000877
    },
    "m15": {
-    "ema50": 1.302008,
-    "rsi": 48.8,
-    "atr": 0.000268,
-    "tepe": 1.302185,
-    "dip": 1.301135
+    "ema50": 1.301985,
+    "rsi": 50.8,
+    "atr": 0.000313,
+    "tepe": 1.302456,
+    "dip": 1.301185
    },
    "kapanislar": [
-    1.301965,
-    1.302473,
-    1.302983,
-    1.301778,
-    1.301456,
-    1.301829,
-    1.301931,
     1.30205,
     1.302032,
     1.30149,
@@ -248,7 +241,14 @@
     1.301948,
     1.301693,
     1.301626,
-    1.30166
+    1.30166,
+    1.30171,
+    1.301829,
+    1.301558,
+    1.302253,
+    1.302236,
+    1.301948,
+    1.301829
    ],
    "firsat": null
   }
@@ -275,8 +275,8 @@
    "bekle": 17,
    "cevapsiz": 0,
    "kazanan": 1,
-   "kaybeden": 3,
-   "toplam_R": -1.462
+   "kaybeden": 4,
+   "toplam_R": -2.462
   },
   "gpt": {
    "toplanti": 22,
@@ -295,8 +295,8 @@
    "bekle": 4,
    "cevapsiz": 0,
    "kazanan": 9,
-   "kaybeden": 8,
-   "toplam_R": 9.719
+   "kaybeden": 9,
+   "toplam_R": 8.719
   }
  },
  "son_kurullar": [
@@ -592,11 +592,6 @@
  "aktif_sinyal": null,
  "yakin_haberler": [
   {
-   "zaman": "2026-12-02T07:30:00+00:00",
-   "ulke": "CHF",
-   "olay": "CPI m/m"
-  },
-  {
    "zaman": "2026-12-04T13:30:00+00:00",
    "ulke": "CAD",
    "olay": "Employment Change"
@@ -615,6 +610,11 @@
    "zaman": "2026-12-04T13:30:00+00:00",
    "ulke": "USD",
    "olay": "Non-Farm Employment Change"
+  },
+  {
+   "zaman": "2026-12-04T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Unemployment Rate"
   }
  ]
 }
