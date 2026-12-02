@@ -1,7 +1,11 @@
 {
- "guncelleme": "2026-12-02T03:58:03.005953+00:00",
+ "guncelleme": "2026-12-02T04:01:05.324706+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.",
+  "  gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik trend ve verilen haberler doları desteklese de son fiyatlar EMA50 temasını ve geri çekilmenin bittiğini yeterince doğrulamıyor. Saatlik RSI 71 ve 160.851–160.896 direnç bölgesi yakın olduğundan, yapısal stopla yeterli getiri alanı için daha güçlü kırılım veya destek teyidi beklenmeli.",
+  "  claude: long guven=0.56 stop=%0.13 hedef=%0.2 - 1s trend yukarı, 15dk EMA50'den dönüş mumu geldi ve %5 üstü ABD tahvil faizleriyle güçlü dolar haberleri long yönünü destekliyor; stop 15dk dip ve EMA50'nin altına konuldu. 160,90 direnci altında 8 saatlik sıkışma ve 160 üstündeki müdahale riski nedeniyle güven orta düzeyde.",
+  "  deepseek: long guven=0.55 stop=%0.1 hedef=%0.2 - 1 saatlik trend yukarı ve fiyat 15d EMA50'den destek alıp yukarı döndü. Dolar gücü ve tahvil faizleri yükselişi destekliyor; stop son 15d dip altına konarak risk sınırlandı.",
+  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=long, deepseek=long"
  ],
  "tarama": [
   {
@@ -9,20 +13,19 @@
    "fiyat": 1.0857,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.089431,
-    "ema200": 1.094532,
-    "rsi": 29.6,
-    "atr": 0.000822
+    "ema50": 1.089283,
+    "ema200": 1.094443,
+    "rsi": 29.0,
+    "atr": 0.000797
    },
    "m15": {
-    "ema50": 1.086658,
-    "rsi": 43.9,
-    "atr": 0.000299,
+    "ema50": 1.086619,
+    "rsi": 41.8,
+    "atr": 0.000286,
     "tepe": 1.086484,
     "dip": 1.085423
    },
    "kapanislar": [
-    1.091107,
     1.091227,
     1.09075,
     1.089918,
@@ -81,29 +84,29 @@
     1.085776,
     1.085658,
     1.085423,
-    1.085776
+    1.085776,
+    1.085658
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.751,
+   "fiyat": 160.745,
    "trend": "yukari",
    "h1": {
-    "ema50": 160.051236,
-    "ema200": 159.531537,
-    "rsi": 71.8,
-    "atr": 0.149162
+    "ema50": 160.078403,
+    "ema200": 159.543601,
+    "rsi": 71.0,
+    "atr": 0.14665
    },
    "m15": {
-    "ema50": 160.613573,
-    "rsi": 45.0,
-    "atr": 0.071593,
+    "ema50": 160.618688,
+    "rsi": 51.6,
+    "atr": 0.072479,
     "tepe": 160.850998,
-    "dip": 160.675995
+    "dip": 160.647003
    },
    "kapanislar": [
-    159.862,
     159.843994,
     159.848007,
     159.873993,
@@ -162,29 +165,33 @@
     160.755005,
     160.714996,
     160.720001,
-    160.694
+    160.694,
+    160.744003
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "long",
+    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
+   }
   },
   {
    "sembol": "GBPUSD",
    "fiyat": 1.3014,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.304781,
-    "ema200": 1.309633,
-    "rsi": 34.3,
-    "atr": 0.000951
+    "ema50": 1.304649,
+    "ema200": 1.309551,
+    "rsi": 32.9,
+    "atr": 0.000919
    },
    "m15": {
-    "ema50": 1.302131,
-    "rsi": 47.2,
-    "atr": 0.000312,
+    "ema50": 1.302102,
+    "rsi": 44.7,
+    "atr": 0.000301,
     "tepe": 1.30205,
     "dip": 1.301135
    },
    "kapanislar": [
-    1.30637,
     1.305568,
     1.304989,
     1.304019,
@@ -243,7 +250,8 @@
     1.301643,
     1.301422,
     1.301439,
-    1.301524
+    1.301524,
+    1.301406
    ],
    "firsat": null
   }
@@ -258,14 +266,14 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 0,
-  "toplam": 20,
+  "bugun": 1,
+  "toplam": 21,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 20,
-   "long": 0,
+   "toplanti": 21,
+   "long": 1,
    "short": 3,
    "bekle": 17,
    "cevapsiz": 0,
@@ -274,18 +282,18 @@
    "toplam_R": -0.462
   },
   "gpt": {
-   "toplanti": 20,
+   "toplanti": 21,
    "long": 0,
    "short": 0,
-   "bekle": 20,
+   "bekle": 21,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 20,
-   "long": 9,
+   "toplanti": 21,
+   "long": 10,
    "short": 7,
    "bekle": 4,
    "cevapsiz": 0,
@@ -510,6 +518,42 @@
     }
    },
    "sonuc": "islem yok: uc model de 'bekle' dedi"
+  },
+  {
+   "zaman": "2026-12-02T04:01:05.324706+00:00",
+   "sembol": "USDJPY",
+   "firsat": "geri_cekilme_bitti",
+   "kod_yonu": "long",
+   "oylar": {
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.84,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Saatlik trend ve verilen haberler doları desteklese de son fiyatlar EMA50 temasını ve geri çekilmenin bittiğini yeterince doğrulamıyor. Saatlik RSI 71 ve 160.851–160.896 direnç bölgesi yakın olduğundan, yapısal stopla yeterli getiri alanı için daha güçlü kırılım veya destek teyidi beklenmeli.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "claude": {
+     "yon": "long",
+     "guven": 0.56,
+     "stop_yuzde": 0.13,
+     "hedef_yuzde": 0.2,
+     "gecerlilik_dk": 30,
+     "gerekce": "1s trend yukarı, 15dk EMA50'den dönüş mumu geldi ve %5 üstü ABD tahvil faizleriyle güçlü dolar haberleri long yönünü destekliyor; stop 15dk dip ve EMA50'nin altına konuldu. 160,90 direnci altında 8 saatlik sıkışma ve 160 üstündeki müdahale riski nedeniyle güven orta düzeyde.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "deepseek": {
+     "yon": "long",
+     "guven": 0.55,
+     "stop_yuzde": 0.1,
+     "hedef_yuzde": 0.2,
+     "gecerlilik_dk": 30,
+     "gerekce": "1 saatlik trend yukarı ve fiyat 15d EMA50'den destek alıp yukarı döndü. Dolar gücü ve tahvil faizleri yükselişi destekliyor; stop son 15d dip altına konarak risk sınırlandı.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=long, deepseek=long"
   }
  ],
  "aktif_sinyal": null,
