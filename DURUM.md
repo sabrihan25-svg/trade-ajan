@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **03.12.2026 07:14** (Turkiye saati)
+Son kontrol: **03.12.2026 07:17** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- EURUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
 - GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
