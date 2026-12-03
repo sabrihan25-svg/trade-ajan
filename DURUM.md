@@ -1,14 +1,15 @@
 # Ajan durumu
 
-Son kontrol: **03.12.2026 04:21** (Turkiye saati)
+Son kontrol: **03.12.2026 04:25** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.0837) asagi kirildi. Kurul toplaniyor.
--   gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik düşüş trendi ve dolar lehine haberler short yönünü destekliyor; ancak fiyat kırılan seviyeden yaklaşık 1,75 ATR uzaklaşmış ve 15dk RSI 27,8 ile aşırı satımda. Spread de 15dk ATR'nin yaklaşık %20'siyken düşüşü kovalamak yerine 1,08366–1,08370 bölgesinin yeniden testinde satış teyidi beklemek daha uygun.
--   claude: short guven=0.57 stop=%0.15 hedef=%0.25 - 1s trend aşağı, 15dk'da dar konsolidasyon aşağı kırıldı ve güçlü dolar/5% üstü tahvil faizi haberleri short yönünü destekliyor. Stop konsolidasyon tepesinin ve 15dk EMA50'nin üzerinde; Asya seansı düşük likiditesi ve aşırı satım RSI nedeniyle güven orta.
--   deepseek: wait guven=0.20 stop=%0.0 hedef=%0.0 - 15dk RSI 27.8 aşırı satımda ve kırılım sonrası düşük likidite nedeniyle sahte kırılma riski var; kırılan 1.0837 seviyesine geri çekilme bekleyip short değerlendirmek daha güvenli.
-- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=wait
+- EURUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
+- FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
+-   gpt: wait guven=0.90 stop=%0.0 hedef=%0.0 - Düşüş trendi ve dolar lehine haberler short yönünü desteklese de 15dk RSI 27,8 ve son mumdaki yaklaşık 2,15 ATR düşüş, hareketi kovalama riskini artırıyor; spread de ATR'nin %30,7'si. Bildirilen son dip ile kapanışın kapsamı doğrulanmalı; yeni giriş için kırılan seviyeye geri çekilme ve aşağı yönlü ret beklenmeli.
+-   claude: wait guven=0.60 stop=%0.0 hedef=%0.0 - 1s trend ve dolar lehine haberler short'u destekliyor, ancak fiyat geri çekilme bölgesinden 20 pip uzaklaşıp 1.3000 altına sert kırmış; 15dk RSI 27.8 ile aşırı satımda ve Asya seansında spread ATR'nin %30'u. Kırılımı kovalamak yerine 1.3005-1.3010 bölgesine yeniden test bekleyip oradan short aramak daha güvenli.
+-   deepseek: short guven=0.60 stop=%0.18 hedef=%0.28 - 1 saatlik trend aşağı, fiyat 15d EMA50'ye çekilip satışa döndü; dolar güçlü ve ABD tahvil faizleri yüksek, GBPUSD'de kısa baskı sürüyor.
+- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short
 
 ## Golge (kagit) hesap
 
@@ -19,16 +20,16 @@ Son kontrol: **03.12.2026 04:21** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 1 / 6
-- Toplam toplanti: 26
+- Bugun toplanan: 2 / 6
+- Toplam toplanti: 27
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 26 | 1 | 6 | 19 | 0 | 1 | 5 | -3.462 |
-| gpt | 26 | 0 | 0 | 26 | 0 | 0 | 0 | 0.0 |
-| deepseek | 26 | 11 | 10 | 5 | 0 | 11 | 10 | 11.226 |
+| claude | 27 | 1 | 6 | 20 | 0 | 1 | 5 | -3.462 |
+| gpt | 27 | 0 | 0 | 27 | 0 | 0 | 0 | 0.0 |
+| deepseek | 27 | 11 | 11 | 5 | 0 | 11 | 10 | 11.226 |
 
 ## Son golge islemler
 
