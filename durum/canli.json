@@ -1,16 +1,13 @@
 {
- "guncelleme": "2026-12-03T14:00:13.422087+00:00",
+ "guncelleme": "2026-12-03T14:04:51.687271+00:00",
  "rapor": [
-  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
-  "  gpt: wait guven=0.88 stop=%0.0 hedef=%0.0 - Trend aşağı olsa da fiyat iki zaman diliminde de son 20 mumun dibinde; verilen kapanışlar EMA50 geri çekilme teyidinden çok uzamış düşüş gösteriyor, burada short açmak hareketi kovalamak olur. ABD tahvil getirilerindeki gevşeme dolar desteğini zayıflatabilir; ISM öncesi 14:30 UTC'de başlayacak işlem yasağı yaklaşırken yeni bir geri çekilme ve aşağı dönüş teyidi beklenmeli.",
-  "  claude: short guven=0.57 stop=%0.2 hedef=%0.32 - 1s ve 15dk trend aşağı, EMA50'ye geri çekilme sonrası fiyat yeni dip yaptı ve dolar 21 ayın zirvesinde; yapı ile haberler short yönünde uyumlu. Stop, EMA50 ve son 15dk salınım tepesinin üstünde; 15:00 ISM verisi nedeniyle sinyal geçerliliğini kısa tuttum.",
-  "  deepseek: wait guven=0.00 stop=%0.0 hedef=%0.0 - Fiyat 20 dönem dibinde ve RSI aşırı satıma yakın. 15:00 ISM PMI öncesi işlem açmak riskli, teyit bekliyorum.",
-  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=wait"
+  "EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0815,
+   "fiyat": 1.0817,
    "trend": "asagi",
    "h1": {
     "ema50": 1.085223,
@@ -95,7 +92,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.444,
+   "fiyat": 160.426,
    "trend": null,
    "h1": {
     "ema50": 160.587362,
@@ -176,17 +173,17 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2971,
+   "fiyat": 1.2973,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.300801,
+    "ema50": 1.300802,
     "ema200": 1.306797,
-    "rsi": 37.7,
+    "rsi": 37.9,
     "atr": 0.001249
    },
    "m15": {
-    "ema50": 1.298109,
-    "rsi": 43.7,
+    "ema50": 1.298111,
+    "rsi": 43.9,
     "atr": 0.000647,
     "tepe": 1.299123,
     "dip": 1.295437
@@ -251,7 +248,7 @@
     1.29796,
     1.297135,
     1.297438,
-    1.297017
+    1.29705
    ],
    "firsat": null
   }
