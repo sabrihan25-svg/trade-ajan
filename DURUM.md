@@ -1,11 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **03.12.2026 17:10** (Turkiye saati)
+Son kontrol: **03.12.2026 17:13** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
-- Firsat yok, kurul toplanmadi.
+- Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429
+- Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)
 
 ## Golge (kagit) hesap
 
