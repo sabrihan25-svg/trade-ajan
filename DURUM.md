@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **03.12.2026 07:23** (Turkiye saati)
+Son kontrol: **03.12.2026 09:11** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
@@ -25,7 +24,7 @@ Son kontrol: **03.12.2026 07:23** (Turkiye saati)
 |---|---|---|---|---|---|---|---|---|
 | claude | 27 | 1 | 6 | 20 | 0 | 1 | 5 | -3.462 |
 | gpt | 27 | 0 | 0 | 27 | 0 | 0 | 0 | 0.0 |
-| deepseek | 27 | 11 | 11 | 5 | 0 | 11 | 10 | 11.226 |
+| deepseek | 27 | 11 | 11 | 5 | 0 | 12 | 10 | 12.782 |
 
 ## Son golge islemler
 
