@@ -69,7 +69,7 @@
    "acilis": "2026-12-03T01:21:05.951668+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796261400
+   "son_mum_t": 1796268600
   },
   {
    "sembol": "GBPUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-03T01:25:07.377484+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796261400
+   "son_mum_t": 1796268600
   }
  ]
 }
