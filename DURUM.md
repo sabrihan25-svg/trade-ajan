@@ -1,14 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **03.12.2026 19:16** (Turkiye saati)
+Son kontrol: **03.12.2026 19:20** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
--   claude: short guven=0.56 stop=%0.15 hedef=%0.24 - 1s trend aşağı, 15dk'da EMA50'ye geri çekilme reddedildi ve haber akışı (dolar 21 ayın zirvesinde, sterlin Nisan 2025'ten beri en düşükte) short yönünü destekliyor. Stop, fikrin bozulduğu 15dk son tepesi 1.2991'in üzerinde; hedef 1.2954 dibinin biraz altında.
--   gpt: wait guven=0.78 stop=%0.0 hedef=%0.0 - Saatlik trend ve 15 dakikalık EMA50 altına dönüş short yönünü destekliyor; ancak 1,296344 desteği üzerinde düşüşün devamı henüz teyit edilmedi. Spreadin 15 dakikalık ATR'nin %19,1'i olması ve ABD tahvil faizlerindeki gevşeme haberi nedeniyle destek kırılımı veya daha avantajlı bir geri çekilme beklemek daha uygun.
--   deepseek: short guven=0.70 stop=%0.15 hedef=%0.25 - 1 saatlik trend aşağı, fiyat 15dk EMA50'ye çekilip red yedi; dolar güçlü ve ISM sonrası belirsizlik azaldı.
-- KARAR: islem yok: modeller ayni yonde degil: claude=short, gpt=wait, deepseek=short
+- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
 
 ## Golge (kagit) hesap
 
