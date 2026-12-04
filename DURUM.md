@@ -1,14 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **04.12.2026 03:09** (Turkiye saati)
+Son kontrol: **04.12.2026 03:12** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.
--   gpt: wait guven=0.80 stop=%0.0 hedef=%0.0 - Trend yukarı olsa da fiyat 15 dakikalık EMA50'den uzaklaşmış ve 161,045 saatlik tepesine yakın; yapısal stopla bu dirence kadar en az 1,5 getiri/risk oranı oluşmuyor. Yen müdahalesi riski de varken direnç üzerinde kalıcılık ve başarılı yeniden test veya daha uygun geri çekilme beklemek daha sağlıklı.
--   claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - Trend yukarı ama fiyat 15dk tepesinde, 161.04 direncinin hemen altında ve geri çekilme girişi kaçmış durumda. Bessent-Katayama görüşmesi sonrası 160 üstünde müdahale riski, stopun kayarak çalışabileceği asimetrik bir aşağı yön tehlikesi yaratıyor.
--   deepseek: long guven=0.70 stop=%0.25 hedef=%0.5 - 1 saatlik trend yukarı, 15 dakikalık EMA50'ye geri çekilme sonrası yukarı dönüş var. Dolar güçlü ve USD/JPY 160 üzerinde tutunarak 164 hedefliyor.
-- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=long
+- USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
