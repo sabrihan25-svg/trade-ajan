@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **04.12.2026 16:22** (Turkiye saati)
+Son kontrol: **04.12.2026 17:08** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: onemli ABD verisi yakin (Average Hourly Earnings m/m)
+- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
 
 ## Golge (kagit) hesap
 
@@ -22,9 +22,9 @@ Son kontrol: **04.12.2026 16:22** (Turkiye saati)
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 37 | 1 | 11 | 25 | 0 | 3 | 6 | -1.195 |
+| claude | 37 | 1 | 11 | 25 | 0 | 3 | 9 | -4.195 |
 | gpt | 37 | 0 | 0 | 37 | 0 | 0 | 0 | 0.0 |
-| deepseek | 37 | 14 | 17 | 6 | 0 | 14 | 14 | 11.987 |
+| deepseek | 37 | 14 | 17 | 6 | 0 | 14 | 17 | 8.987 |
 
 ## Son golge islemler
 

@@ -34,8 +34,8 @@
    "bekle": 25,
    "cevapsiz": 0,
    "kazanan": 3,
-   "kaybeden": 6,
-   "toplam_R": -1.195
+   "kaybeden": 9,
+   "toplam_R": -4.195
   },
   "gpt": {
    "toplanti": 37,
@@ -54,82 +54,9 @@
    "bekle": 6,
    "cevapsiz": 0,
    "kazanan": 14,
-   "kaybeden": 14,
-   "toplam_R": 11.987
+   "kaybeden": 17,
+   "toplam_R": 8.987
   }
  },
- "hayaletler": [
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.0814199999999998,
-   "stop": 1.0835829999999997,
-   "hedef": 1.0779591999999998,
-   "rr": 1.5999999999999999,
-   "acilis": "2026-12-03T14:00:13.422087+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1796389200
-  },
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 160.88,
-   "stop": 160.47782999999998,
-   "hedef": 161.68434,
-   "rr": 2.0,
-   "acilis": "2026-12-04T00:09:03.514142+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796389200
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.0812199999999998,
-   "stop": 1.0825175599999999,
-   "hedef": 1.0791655299999998,
-   "rr": 1.5833333333333335,
-   "acilis": "2026-12-04T00:30:46.995203+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796389200
-  },
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.29406,
-   "stop": 1.29574246,
-   "hedef": 1.2914716,
-   "rr": 1.5384615384615385,
-   "acilis": "2026-12-04T07:01:06.241356+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1796389200
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.08062,
-   "stop": 1.0819168399999999,
-   "hedef": 1.0785666699999998,
-   "rr": 1.5833333333333335,
-   "acilis": "2026-12-04T07:05:50.069780+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1796389200
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.08062,
-   "stop": 1.0833217499999999,
-   "hedef": 1.0762972,
-   "rr": 1.6,
-   "acilis": "2026-12-04T07:05:50.069780+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796389200
-  }
- ]
+ "hayaletler": []
 }
