@@ -1,12 +1,11 @@
 {
- "guncelleme": "2026-12-04T07:01:06.241356+00:00",
+ "guncelleme": "2026-12-04T07:05:50.069780+00:00",
  "rapor": [
-  "EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
-  "FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.2944) asagi kirildi. Kurul toplaniyor.",
-  "  gpt: wait guven=0.82 stop=%0.0 hedef=%0.0 - Trend ve verilen haberler short yönünü destekliyor; ancak dip altındaki kapanış yalnızca 1,34 pip ve 1,4 piplik spread'den küçük, bu yüzden kırılım teyidi zayıf. 15dk RSI 29,2 iken düşüşü kovalamak yerine 1,29443 seviyesinin yeniden testinde direnç olarak çalışmasını ve aşağı yönlü devam teyidini bekle.",
-  "  claude: short guven=0.58 stop=%0.13 hedef=%0.2 - 1s ve 15dk trend aşağı, 20 mumluk dip kırıldı ve haberler dolar gücünü destekliyor; NFP'ye 6 saatten fazla var. RSI aşırı satımda olduğu için stop, kırılım öncesi konsolidasyonun üstüne (yaklaşık 1.2960) geniş konuldu.",
-  "  deepseek: short guven=0.60 stop=%0.08 hedef=%0.16 - 15dk dip kırılımı, 1s ve 15dk trend aşağı, güçlü dolar haberleriyle uyumlu short. Stop kırılım seviyesi üzerinde, hedef/stop oranı 2.",
-  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=short"
+  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
+  "  claude: short guven=0.57 stop=%0.12 hedef=%0.19 - 1s ve 15dk trend aşağı, EMA50'ye geri çekilme sonrası fiyat yeni dip kapanışı yaptı ve dolar haber akışı güçlü; stop 15dk son tepe olan 1.0820 üzerinde, fikrin bozulduğu yerde. NFP 13:30'da olduğu için pozisyon veriden önce kapatılmalı, hedef bu yüzden mütevazı tutuldu.",
+  "  gpt: wait guven=0.79 stop=%0.0 hedef=%0.0 - Saatlik trend ve haber akışı short yönünü destekliyor; ancak fiyat 15dk EMA50'nin yaklaşık 2,4 ATR altında ve son dipte olduğundan mevcut giriş düşüşü kovalamak olur. Spread de 15dk ATR'nin %21,6'sıyken, kırılan seviyeye geri dönüşün satışla karşılandığını görmeden işlem açma.",
+  "  deepseek: short guven=0.60 stop=%0.25 hedef=%0.4 - 1 saatlik ve 15 dakikalık trend aşağı, fiyat 15d dip altına sarktı; dolar güçlü haber akışı kısa pozisyonu destekliyor. Stop 1 saatlik EMA50 üzerinde, hedef 0.4% ile makul risk/ödül.",
+  "KARAR: islem yok: modeller ayni yonde degil: claude=short, gpt=wait, deepseek=short"
  ],
  "tarama": [
   {
@@ -96,7 +95,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.851,
+   "fiyat": 160.879,
    "trend": "yukari",
    "h1": {
     "ema50": 160.70409,
@@ -177,7 +176,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2942,
+   "fiyat": 1.2944,
    "trend": "asagi",
    "h1": {
     "ema50": 1.298625,
@@ -271,15 +270,15 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 5,
-  "toplam": 36,
+  "bugun": 6,
+  "toplam": 37,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 36,
+   "toplanti": 37,
    "long": 1,
-   "short": 10,
+   "short": 11,
    "bekle": 25,
    "cevapsiz": 0,
    "kazanan": 1,
@@ -287,19 +286,19 @@
    "toplam_R": -4.462
   },
   "gpt": {
-   "toplanti": 36,
+   "toplanti": 37,
    "long": 0,
    "short": 0,
-   "bekle": 36,
+   "bekle": 37,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 36,
+   "toplanti": 37,
    "long": 14,
-   "short": 16,
+   "short": 17,
    "bekle": 6,
    "cevapsiz": 0,
    "kazanan": 12,
@@ -308,42 +307,6 @@
   }
  },
  "son_kurullar": [
-  {
-   "zaman": "2026-12-03T09:16:58.362898+00:00",
-   "sembol": "GBPUSD",
-   "firsat": "seviye_kirilimi",
-   "kod_yonu": "short",
-   "oylar": {
-    "claude": {
-     "yon": "short",
-     "guven": 0.6,
-     "stop_yuzde": 0.2,
-     "hedef_yuzde": 0.32,
-     "gecerlilik_dk": 45,
-     "gerekce": "1s trend aşağı, fiyat EMA'ların altında ve 20 mumluk dip kırıldı; dolar gücü haberleri de aynı yönü destekliyor. Stop, 15dk konsolidasyon tepesi 1.2980 üzerine konuldu, fikir orada geçersiz olur.",
-     "hizmet_eden_model": "claude-fable-5-2"
-    },
-    "gpt": {
-     "yon": "wait",
-     "guven": 0.8,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Saatlik düşüş trendi ve dolar lehine haberler short yönünü destekliyor; ancak son 15 dakikalık düşüş yaklaşık 2,3 ATR ve spread 0,25 ATR olduğundan kırılımı kovalamak elverişsiz. 1.29579 seviyesine geri testin reddedilmesini ve seviye altında kalıcılığı bekle.",
-     "hizmet_eden_model": "gpt-6-astra"
-    },
-    "deepseek": {
-     "yon": "short",
-     "guven": 0.6,
-     "stop_yuzde": 0.19,
-     "hedef_yuzde": 0.43,
-     "gecerlilik_dk": 30,
-     "gerekce": "1 saatlik ve 15 dakikalık trend aşağı, 15 dakikalık son 20 barın dibi kırıldı; dolar güçlü ve kısa yönlü kırılım devam edebilir.",
-     "hizmet_eden_model": "deepseek-v4-pro"
-    }
-   },
-   "sonuc": "islem yok: modeller ayni yonde degil: claude=short, gpt=wait, deepseek=short"
-  },
   {
    "zaman": "2026-12-03T14:00:13.422087+00:00",
    "sembol": "EURUSD",
@@ -595,6 +558,42 @@
     }
    },
    "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=short"
+  },
+  {
+   "zaman": "2026-12-04T07:05:50.069780+00:00",
+   "sembol": "EURUSD",
+   "firsat": "geri_cekilme_bitti",
+   "kod_yonu": "short",
+   "oylar": {
+    "claude": {
+     "yon": "short",
+     "guven": 0.57,
+     "stop_yuzde": 0.12,
+     "hedef_yuzde": 0.19,
+     "gecerlilik_dk": 30,
+     "gerekce": "1s ve 15dk trend aşağı, EMA50'ye geri çekilme sonrası fiyat yeni dip kapanışı yaptı ve dolar haber akışı güçlü; stop 15dk son tepe olan 1.0820 üzerinde, fikrin bozulduğu yerde. NFP 13:30'da olduğu için pozisyon veriden önce kapatılmalı, hedef bu yüzden mütevazı tutuldu.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.79,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Saatlik trend ve haber akışı short yönünü destekliyor; ancak fiyat 15dk EMA50'nin yaklaşık 2,4 ATR altında ve son dipte olduğundan mevcut giriş düşüşü kovalamak olur. Spread de 15dk ATR'nin %21,6'sıyken, kırılan seviyeye geri dönüşün satışla karşılandığını görmeden işlem açma.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "deepseek": {
+     "yon": "short",
+     "guven": 0.6,
+     "stop_yuzde": 0.25,
+     "hedef_yuzde": 0.4,
+     "gecerlilik_dk": 60,
+     "gerekce": "1 saatlik ve 15 dakikalık trend aşağı, fiyat 15d dip altına sarktı; dolar güçlü haber akışı kısa pozisyonu destekliyor. Stop 1 saatlik EMA50 üzerinde, hedef 0.4% ile makul risk/ödül.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: modeller ayni yonde degil: claude=short, gpt=wait, deepseek=short"
   }
  ],
  "aktif_sinyal": null,
