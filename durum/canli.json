@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-04T19:11:53.289256+00:00",
+ "guncelleme": "2026-12-04T19:14:56.038048+00:00",
  "rapor": [
   "Islem yok: Cuma aksami: hafta sonuna islem tasinmaz"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0835,
+   "fiyat": 1.0834,
    "trend": null,
    "h1": {
     "ema50": 1.083025,
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.648,
+   "fiyat": 160.656,
    "trend": null,
    "h1": {
     "ema50": 160.730636,
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2995,
+   "fiyat": 1.2994,
    "trend": null,
    "h1": {
     "ema50": 1.298041,
