@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **04.12.2026 08:58** (Turkiye saati)
+Son kontrol: **04.12.2026 09:01** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
@@ -25,7 +24,7 @@ Son kontrol: **04.12.2026 08:58** (Turkiye saati)
 |---|---|---|---|---|---|---|---|---|
 | claude | 35 | 1 | 9 | 25 | 0 | 1 | 6 | -4.462 |
 | gpt | 35 | 0 | 0 | 35 | 0 | 0 | 0 | 0.0 |
-| deepseek | 35 | 14 | 15 | 6 | 0 | 12 | 12 | 10.782 |
+| deepseek | 35 | 14 | 15 | 6 | 0 | 12 | 13 | 9.782 |
 
 ## Son golge islemler
 
