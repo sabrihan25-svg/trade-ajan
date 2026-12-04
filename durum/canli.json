@@ -1,8 +1,7 @@
 {
- "guncelleme": "2026-12-04T17:02:50.801448+00:00",
+ "guncelleme": "2026-12-04T17:06:05.605708+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
@@ -88,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.586,
+   "fiyat": 160.585,
    "trend": null,
    "h1": {
     "ema50": 160.738077,
@@ -169,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3005,
+   "fiyat": 1.3007,
    "trend": null,
    "h1": {
     "ema50": 1.297925,
