@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T07:14:10.257450+00:00",
+ "guncelleme": "2026-12-04T07:17:12.861195+00:00",
  "rapor": [
   "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
@@ -15,14 +15,13 @@
     "atr": 0.000873
    },
    "m15": {
-    "ema50": 1.081638,
-    "rsi": 38.0,
-    "atr": 0.000371,
+    "ema50": 1.081594,
+    "rsi": 35.2,
+    "atr": 0.000378,
     "tepe": 1.082017,
-    "dip": 1.080964
+    "dip": 1.080731
    },
    "kapanislar": [
-    1.08272,
     1.082251,
     1.081783,
     1.082134,
@@ -81,7 +80,8 @@
     1.081549,
     1.081432,
     1.080964,
-    1.080731
+    1.080731,
+    1.080497
    ],
    "firsat": {
     "tur": "geri_cekilme_bitti",
@@ -91,7 +91,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.82,
+   "fiyat": 160.846,
    "trend": "yukari",
    "h1": {
     "ema50": 160.70409,
@@ -100,14 +100,13 @@
     "atr": 0.183347
    },
    "m15": {
-    "ema50": 160.813812,
-    "rsi": 51.0,
-    "atr": 0.089444,
-    "tepe": 161.132004,
+    "ema50": 160.813702,
+    "rsi": 49.3,
+    "atr": 0.089627,
+    "tepe": 161.108994,
     "dip": 160.654999
    },
    "kapanislar": [
-    160.789001,
     160.908997,
     160.916,
     160.865005,
@@ -166,7 +165,8 @@
     160.811005,
     160.742996,
     160.850998,
-    160.834
+    160.834,
+    160.811005
    ],
    "firsat": null
   },
@@ -181,14 +181,13 @@
     "atr": 0.001077
    },
    "m15": {
-    "ema50": 1.29622,
-    "rsi": 29.2,
-    "atr": 0.000473,
+    "ema50": 1.296137,
+    "rsi": 27.8,
+    "atr": 0.000482,
     "tepe": 1.296748,
-    "dip": 1.294431
+    "dip": 1.294297
    },
    "kapanislar": [
-    1.297488,
     1.296966,
     1.296596,
     1.297202,
@@ -247,12 +246,13 @@
     1.295286,
     1.294867,
     1.294834,
-    1.294297
+    1.294297,
+    1.294113
    ],
    "firsat": {
     "tur": "seviye_kirilimi",
     "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.2944) asagi kirildi"
+    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.2943) asagi kirildi"
    }
   }
  ],
@@ -277,9 +277,9 @@
    "short": 11,
    "bekle": 25,
    "cevapsiz": 0,
-   "kazanan": 1,
+   "kazanan": 2,
    "kaybeden": 6,
-   "toplam_R": -4.462
+   "toplam_R": -2.862
   },
   "gpt": {
    "toplanti": 37,
@@ -297,9 +297,9 @@
    "short": 17,
    "bekle": 6,
    "cevapsiz": 0,
-   "kazanan": 12,
+   "kazanan": 13,
    "kaybeden": 13,
-   "toplam_R": 9.782
+   "toplam_R": 11.32
   }
  },
  "son_kurullar": [
