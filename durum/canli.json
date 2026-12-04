@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T13:16:43.502924+00:00",
+ "guncelleme": "2026-12-04T13:19:46.115862+00:00",
  "rapor": [
   "Islem yok: onemli ABD verisi yakin (Average Hourly Earnings m/m)"
  ],
@@ -91,7 +91,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.072,
+   "fiyat": 161.042,
    "trend": "yukari",
    "h1": {
     "ema50": 160.776104,
@@ -172,7 +172,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2949,
+   "fiyat": 1.2951,
    "trend": "asagi",
    "h1": {
     "ema50": 1.297597,
