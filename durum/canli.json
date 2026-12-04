@@ -1,7 +1,8 @@
 {
- "guncelleme": "2026-12-04T10:56:23.593076+00:00",
+ "guncelleme": "2026-12-04T10:59:26.101606+00:00",
  "rapor": [
-  "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
+  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
+  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
  ],
  "tarama": [
   {
@@ -91,7 +92,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.078,
+   "fiyat": 161.082,
    "trend": "yukari",
    "h1": {
     "ema50": 160.74009,
@@ -589,31 +590,5 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": [
-  {
-   "zaman": "2026-12-04T13:30:00+00:00",
-   "ulke": "CAD",
-   "olay": "Employment Change"
-  },
-  {
-   "zaman": "2026-12-04T13:30:00+00:00",
-   "ulke": "CAD",
-   "olay": "Unemployment Rate"
-  },
-  {
-   "zaman": "2026-12-04T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "Average Hourly Earnings m/m"
-  },
-  {
-   "zaman": "2026-12-04T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "Non-Farm Employment Change"
-  },
-  {
-   "zaman": "2026-12-04T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "Unemployment Rate"
-  }
- ]
+ "yakin_haberler": []
 }
