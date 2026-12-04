@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **04.12.2026 07:12** (Turkiye saati)
+Son kontrol: **04.12.2026 07:15** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
