@@ -33,9 +33,9 @@
    "short": 11,
    "bekle": 25,
    "cevapsiz": 0,
-   "kazanan": 2,
+   "kazanan": 3,
    "kaybeden": 6,
-   "toplam_R": -2.862
+   "toplam_R": -1.195
   },
   "gpt": {
    "toplanti": 37,
@@ -53,24 +53,12 @@
    "short": 17,
    "bekle": 6,
    "cevapsiz": 0,
-   "kazanan": 13,
+   "kazanan": 14,
    "kaybeden": 13,
-   "toplam_R": 11.32
+   "toplam_R": 12.987
   }
  },
  "hayaletler": [
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.0831199999999999,
-   "stop": 1.0847448,
-   "hedef": 1.080412,
-   "rr": 1.6666666666666667,
-   "acilis": "2026-12-03T01:21:05.951668+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1796367600
-  },
   {
    "sembol": "EURUSD",
    "yon": "short",
@@ -81,19 +69,7 @@
    "acilis": "2026-12-03T14:00:13.422087+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796367600
-  },
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.29726,
-   "stop": 1.2992061000000001,
-   "hedef": 1.2940165000000001,
-   "rr": 1.6666666666666667,
-   "acilis": "2026-12-03T16:16:44.362937+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796367600
+   "son_mum_t": 1796371200
   },
   {
    "sembol": "USDJPY",
@@ -105,7 +81,7 @@
    "acilis": "2026-12-04T00:09:03.514142+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796367600
+   "son_mum_t": 1796371200
   },
   {
    "sembol": "EURUSD",
@@ -117,7 +93,7 @@
    "acilis": "2026-12-04T00:30:46.995203+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796367600
+   "son_mum_t": 1796371200
   },
   {
    "sembol": "GBPUSD",
@@ -128,7 +104,8 @@
    "rr": 1.5384615384615385,
    "acilis": "2026-12-04T07:01:06.241356+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1796371200
   },
   {
    "sembol": "GBPUSD",
@@ -139,7 +116,8 @@
    "rr": 2.0,
    "acilis": "2026-12-04T07:01:06.241356+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796371200
   },
   {
    "sembol": "EURUSD",
@@ -150,7 +128,8 @@
    "rr": 1.5833333333333335,
    "acilis": "2026-12-04T07:05:50.069780+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1796371200
   },
   {
    "sembol": "EURUSD",
@@ -161,7 +140,8 @@
    "rr": 1.6,
    "acilis": "2026-12-04T07:05:50.069780+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796371200
   }
  ]
 }
