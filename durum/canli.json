@@ -1,8 +1,7 @@
 {
- "guncelleme": "2026-12-04T10:59:26.101606+00:00",
+ "guncelleme": "2026-12-04T11:02:40.888668+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
@@ -10,20 +9,19 @@
    "fiyat": 1.0798,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.083114,
-    "ema200": 1.089678,
-    "rsi": 42.2,
-    "atr": 0.000933
+    "ema50": 1.082988,
+    "ema200": 1.089581,
+    "rsi": 35.7,
+    "atr": 0.000966
    },
    "m15": {
-    "ema50": 1.081197,
-    "rsi": 40.1,
-    "atr": 0.000602,
+    "ema50": 1.081147,
+    "rsi": 42.3,
+    "atr": 0.000592,
     "tepe": 1.0819,
-    "dip": 1.080264
+    "dip": 1.079564
    },
    "kapanislar": [
-    1.082017,
     1.081666,
     1.081666,
     1.081432,
@@ -82,33 +80,29 @@
     1.080964,
     1.080264,
     1.080731,
-    1.07968
+    1.07968,
+    1.079914
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.082,
+   "fiyat": 161.085,
    "trend": "yukari",
    "h1": {
-    "ema50": 160.74009,
-    "ema200": 160.081423,
-    "rsi": 59.1,
-    "atr": 0.175044
+    "ema50": 160.753498,
+    "ema200": 160.091379,
+    "rsi": 60.1,
+    "atr": 0.171827
    },
    "m15": {
-    "ema50": 160.90331,
-    "rsi": 60.1,
-    "atr": 0.086525,
+    "ema50": 160.910317,
+    "rsi": 61.1,
+    "atr": 0.083844,
     "tepe": 161.106003,
     "dip": 160.654999
    },
    "kapanislar": [
-    160.770004,
     160.811996,
     160.794998,
     160.824997,
@@ -167,29 +161,29 @@
     161.052994,
     161.078003,
     161.018005,
-    161.067993
+    161.067993,
+    161.082001
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2931,
+   "fiyat": 1.2932,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.298,
-    "ema200": 1.304832,
-    "rsi": 25.2,
-    "atr": 0.001204
+    "ema50": 1.297807,
+    "ema200": 1.304715,
+    "rsi": 29.3,
+    "atr": 0.001215
    },
    "m15": {
-    "ema50": 1.294924,
-    "rsi": 39.8,
-    "atr": 0.000699,
-    "tepe": 1.295673,
+    "ema50": 1.294851,
+    "rsi": 42.0,
+    "atr": 0.000672,
+    "tepe": 1.295588,
     "dip": 1.291923
    },
    "kapanislar": [
-    1.297488,
     1.29705,
     1.29695,
     1.296748,
@@ -248,7 +242,8 @@
     1.292658,
     1.292207,
     1.293159,
-    1.292842
+    1.292842,
+    1.293076
    ],
    "firsat": null
   }
@@ -590,5 +585,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-04T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "Employment Change"
+  },
+  {
+   "zaman": "2026-12-04T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "Unemployment Rate"
+  },
+  {
+   "zaman": "2026-12-04T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Average Hourly Earnings m/m"
+  },
+  {
+   "zaman": "2026-12-04T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Non-Farm Employment Change"
+  },
+  {
+   "zaman": "2026-12-04T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Unemployment Rate"
+  }
+ ]
 }
