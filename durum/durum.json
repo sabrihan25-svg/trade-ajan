@@ -8,7 +8,7 @@
   "mola_bitis": null,
   "olu": false,
   "gun": {
-   "tarih": "2026-12-03",
+   "tarih": "2026-12-04",
    "bakiye": 100.0
   },
   "hafta": {
@@ -17,39 +17,39 @@
   }
  },
  "kurul": {
-  "tarih": "2026-12-03",
-  "bugun": 6,
-  "toplam": 31,
+  "tarih": "2026-12-04",
+  "bugun": 1,
+  "toplam": 32,
   "son_tetik": {
-   "USDJPY:long": "2026-12-03T06:32:57.674862+00:00",
+   "USDJPY:long": "2026-12-04T00:09:03.514142+00:00",
    "EURUSD:short": "2026-12-03T14:00:13.422087+00:00",
    "GBPUSD:short": "2026-12-03T16:16:44.362937+00:00"
   }
  },
  "karne": {
   "claude": {
-   "toplanti": 31,
+   "toplanti": 32,
    "long": 1,
    "short": 9,
-   "bekle": 21,
+   "bekle": 22,
    "cevapsiz": 0,
    "kazanan": 1,
    "kaybeden": 6,
    "toplam_R": -4.462
   },
   "gpt": {
-   "toplanti": 31,
+   "toplanti": 32,
    "long": 0,
    "short": 0,
-   "bekle": 31,
+   "bekle": 32,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 31,
-   "long": 12,
+   "toplanti": 32,
+   "long": 13,
    "short": 13,
    "bekle": 6,
    "cevapsiz": 0,
@@ -69,7 +69,7 @@
    "acilis": "2026-12-03T01:21:05.951668+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796336100
+   "son_mum_t": 1796338800
   },
   {
    "sembol": "EURUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-03T14:00:13.422087+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796336100
+   "son_mum_t": 1796338800
   },
   {
    "sembol": "GBPUSD",
@@ -93,7 +93,7 @@
    "acilis": "2026-12-03T16:16:44.362937+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796336100
+   "son_mum_t": 1796338800
   },
   {
    "sembol": "GBPUSD",
@@ -105,7 +105,18 @@
    "acilis": "2026-12-03T16:16:44.362937+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796336100
+   "son_mum_t": 1796338800
+  },
+  {
+   "sembol": "USDJPY",
+   "yon": "long",
+   "giris": 160.88,
+   "stop": 160.47782999999998,
+   "hedef": 161.68434,
+   "rr": 2.0,
+   "acilis": "2026-12-04T00:09:03.514142+00:00",
+   "kaynak": "hayalet",
+   "model": "deepseek"
   }
  ]
 }
