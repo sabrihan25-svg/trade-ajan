@@ -1,16 +1,13 @@
 {
- "guncelleme": "2026-12-04T04:05:39.108971+00:00",
+ "guncelleme": "2026-12-04T04:09:44.791806+00:00",
  "rapor": [
-  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
-  "  claude: wait guven=0.40 stop=%0.0 hedef=%0.0 - Trend aşağı ve dolar güçlü olsa da Asya seansında fiyat dar bantta yatay, spread ATR'nin %22'si ve dip 1.0807'ye mesafe sınırlı. NFP günü öncesi düşük oynaklıkta net bir kırılım olmadan risk almaya değmez.",
-  "  gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik düşüş trendi ve dolar lehine haberler short yönünü desteklese de 15 dakikada RSI nötr ve aşağı dönüş teyidi zayıf. Stopu 1,082368 tepesinin üzerine koyunca 1,080731 desteğine kadar getiri/risk 1,5'in altında kalıyor; spread de 15 dakikalık ATR'nin %22'si olduğundan daha temiz yapı beklemek uygun.",
-  "  deepseek: short guven=0.65 stop=%0.065 hedef=%0.1 - 1 saatlik trend aşağı, fiyat 15d EMA50'ye geri çekilip düşüşe döndü; dolar güçlü haber akışı kısa pozisyonu destekliyor.",
-  "KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short"
+  "EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0817,
+   "fiyat": 1.0815,
    "trend": "asagi",
    "h1": {
     "ema50": 1.083738,
@@ -95,7 +92,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.827,
+   "fiyat": 160.832,
    "trend": "yukari",
    "h1": {
     "ema50": 160.695039,
@@ -176,7 +173,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2961,
+   "fiyat": 1.296,
    "trend": "asagi",
    "h1": {
     "ema50": 1.299106,

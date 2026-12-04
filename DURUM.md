@@ -1,14 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **04.12.2026 07:05** (Turkiye saati)
+Son kontrol: **04.12.2026 07:09** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
--   claude: wait guven=0.40 stop=%0.0 hedef=%0.0 - Trend aşağı ve dolar güçlü olsa da Asya seansında fiyat dar bantta yatay, spread ATR'nin %22'si ve dip 1.0807'ye mesafe sınırlı. NFP günü öncesi düşük oynaklıkta net bir kırılım olmadan risk almaya değmez.
--   gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik düşüş trendi ve dolar lehine haberler short yönünü desteklese de 15 dakikada RSI nötr ve aşağı dönüş teyidi zayıf. Stopu 1,082368 tepesinin üzerine koyunca 1,080731 desteğine kadar getiri/risk 1,5'in altında kalıyor; spread de 15 dakikalık ATR'nin %22'si olduğundan daha temiz yapı beklemek uygun.
--   deepseek: short guven=0.65 stop=%0.065 hedef=%0.1 - 1 saatlik trend aşağı, fiyat 15d EMA50'ye geri çekilip düşüşe döndü; dolar güçlü haber akışı kısa pozisyonu destekliyor.
-- KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short
+- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
