@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-04T09:45:08.231356+00:00",
+ "guncelleme": "2026-12-04T09:48:10.705435+00:00",
  "rapor": [
   "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0803,
+   "fiyat": 1.0805,
    "trend": "asagi",
    "h1": {
     "ema50": 1.083202,
@@ -15,9 +15,9 @@
     "atr": 0.000923
    },
    "m15": {
-    "ema50": 1.081346,
-    "rsi": 43.7,
-    "atr": 0.000527,
+    "ema50": 1.081337,
+    "rsi": 41.8,
+    "atr": 0.000544,
     "tepe": 1.0819,
     "dip": 1.080264
    },
@@ -81,13 +81,17 @@
     1.080264,
     1.081198,
     1.080614,
-    1.080497
+    1.080264
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.048,
+   "fiyat": 161.05,
    "trend": "yukari",
    "h1": {
     "ema50": 160.727315,
@@ -177,9 +181,9 @@
     "atr": 0.001199
    },
    "m15": {
-    "ema50": 1.295313,
-    "rsi": 34.2,
-    "atr": 0.000677,
+    "ema50": 1.295305,
+    "rsi": 33.1,
+    "atr": 0.000681,
     "tepe": 1.296025,
     "dip": 1.292725
    },
@@ -243,7 +247,7 @@
     1.292725,
     1.293594,
     1.292825,
-    1.292708
+    1.292507
    ],
    "firsat": {
     "tur": "seviye_kirilimi",
