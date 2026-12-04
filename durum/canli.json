@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T20:16:08.069775+00:00",
+ "guncelleme": "2026-12-04T20:19:21.848173+00:00",
  "rapor": [
   "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
   "Islem yok: Cuma aksami: hafta sonuna islem tasinmaz"
@@ -169,7 +169,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2995,
+   "fiyat": 1.2996,
    "trend": null,
    "h1": {
     "ema50": 1.298093,
