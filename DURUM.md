@@ -1,6 +1,6 @@
 # Ajan durumu
 
-Son kontrol: **06.12.2026 07:28** (Turkiye saati)
+Son kontrol: **06.12.2026 08:28** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
