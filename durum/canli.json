@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T05:28:45.843542+00:00",
+ "guncelleme": "2026-12-06T06:21:32.648682+00:00",
  "rapor": [
   "Islem yok: piyasa kapali"
  ],
@@ -585,5 +585,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-07T13:30:00+00:00",
+   "ulke": "EUR",
+   "olay": "ECB President-Designate Hernandez de Cos Speaks"
+  },
+  {
+   "zaman": "2026-12-08T03:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "Cash Rate"
+  },
+  {
+   "zaman": "2026-12-08T03:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "RBA Rate Statement"
+  },
+  {
+   "zaman": "2026-12-08T04:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "RBA Press Conference"
+  },
+  {
+   "zaman": "2026-12-09T01:00:00+00:00",
+   "ulke": "NZD",
+   "olay": "Official Cash Rate"
+  }
+ ]
 }

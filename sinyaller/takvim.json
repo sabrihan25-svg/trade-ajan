@@ -1,20 +1,45 @@
 {
- "guncelleme": "2026-12-06T05:28:45.843542+00:00",
+ "guncelleme": "2026-12-06T06:21:32.648682+00:00",
  "haber_yasaklari": [
   {
-   "baslangic": "2026-12-04T13:00:00+00:00",
-   "bitis": "2026-12-04T14:00:00+00:00",
-   "olay": "Average Hourly Earnings m/m"
+   "baslangic": "2026-12-09T18:30:00+00:00",
+   "bitis": "2026-12-09T19:30:00+00:00",
+   "olay": "Federal Funds Rate"
   },
   {
-   "baslangic": "2026-12-04T13:00:00+00:00",
-   "bitis": "2026-12-04T14:00:00+00:00",
-   "olay": "Non-Farm Employment Change"
+   "baslangic": "2026-12-09T18:30:00+00:00",
+   "bitis": "2026-12-09T19:30:00+00:00",
+   "olay": "FOMC Economic Projections"
   },
   {
-   "baslangic": "2026-12-04T13:00:00+00:00",
-   "bitis": "2026-12-04T14:00:00+00:00",
-   "olay": "Unemployment Rate"
+   "baslangic": "2026-12-09T18:30:00+00:00",
+   "bitis": "2026-12-09T19:30:00+00:00",
+   "olay": "FOMC Statement"
+  },
+  {
+   "baslangic": "2026-12-09T19:00:00+00:00",
+   "bitis": "2026-12-09T20:00:00+00:00",
+   "olay": "FOMC Press Conference"
+  },
+  {
+   "baslangic": "2026-12-10T13:00:00+00:00",
+   "bitis": "2026-12-10T14:00:00+00:00",
+   "olay": "Core CPI m/m"
+  },
+  {
+   "baslangic": "2026-12-10T13:00:00+00:00",
+   "bitis": "2026-12-10T14:00:00+00:00",
+   "olay": "Core CPI y/y"
+  },
+  {
+   "baslangic": "2026-12-10T13:00:00+00:00",
+   "bitis": "2026-12-10T14:00:00+00:00",
+   "olay": "CPI m/m"
+  },
+  {
+   "baslangic": "2026-12-10T13:00:00+00:00",
+   "bitis": "2026-12-10T14:00:00+00:00",
+   "olay": "CPI y/y"
   }
  ]
 }
