@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T05:00:03.269639+00:00",
+ "guncelleme": "2026-12-07T05:03:06.283826+00:00",
  "rapor": [
   "EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
@@ -92,7 +92,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.915,
+   "fiyat": 160.897,
    "trend": "yukari",
    "h1": {
     "ema50": 160.753158,
@@ -176,15 +176,15 @@
    "fiyat": 1.2982,
    "trend": null,
    "h1": {
-    "ema50": 1.298199,
+    "ema50": 1.298198,
     "ema200": 1.303755,
-    "rsi": 52.1,
-    "atr": 0.001124
+    "rsi": 51.9,
+    "atr": 0.001127
    },
    "m15": {
-    "ema50": 1.298359,
-    "rsi": 44.4,
-    "atr": 0.000363,
+    "ema50": 1.298358,
+    "rsi": 43.9,
+    "atr": 0.000365,
     "tepe": 1.299444,
     "dip": 1.297724
    },
@@ -248,7 +248,7 @@
     1.298752,
     1.298617,
     1.298432,
-    1.298196
+    1.298162
    ],
    "firsat": null
   }
