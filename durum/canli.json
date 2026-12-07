@@ -1,13 +1,12 @@
 {
- "guncelleme": "2026-12-07T13:04:59.965410+00:00",
+ "guncelleme": "2026-12-07T13:08:14.070275+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0862,
+   "fiyat": 1.0867,
    "trend": null,
    "h1": {
     "ema50": 1.08354,
@@ -88,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.443,
+   "fiyat": 160.416,
    "trend": null,
    "h1": {
     "ema50": 160.688541,
@@ -169,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2979,
+   "fiyat": 1.2984,
    "trend": null,
    "h1": {
     "ema50": 1.298567,
@@ -586,5 +585,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-07T13:30:00+00:00",
+   "ulke": "EUR",
+   "olay": "ECB President-Designate Hernandez de Cos Speaks"
+  },
+  {
+   "zaman": "2026-12-08T03:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "Cash Rate"
+  },
+  {
+   "zaman": "2026-12-08T03:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "RBA Rate Statement"
+  },
+  {
+   "zaman": "2026-12-08T04:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "RBA Press Conference"
+  },
+  {
+   "zaman": "2026-12-09T01:00:00+00:00",
+   "ulke": "NZD",
+   "olay": "Official Cash Rate"
+  }
+ ]
 }
