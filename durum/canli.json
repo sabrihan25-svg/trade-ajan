@@ -1,12 +1,16 @@
 {
- "guncelleme": "2026-12-08T05:12:24.542640+00:00",
+ "guncelleme": "2026-12-08T05:15:27.265433+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.2981) asagi kirildi. Kurul toplaniyor.",
+  "  gpt: wait guven=0.88 stop=%0.0 hedef=%0.0 - Saatlik trend aşağı olsa da 15 dakikalık dip kırılımı yalnızca 0,33 pip; 1,4 piplik spread ve hemen alttaki 1,297943 saatlik dip nedeniyle teyit zayıf. Saatlik dip altında kalıcılık ve başarısız geri testi beklemek daha uygun; haberler GBPUSD satışını doğrudan teyit etmiyor.",
+  "  claude: wait guven=0.42 stop=%0.0 hedef=%0.0 - 1s trend aşağı ve dolar güçlü, ancak 15dk kırılımı çok marjinal, 1s dibi 1.29794 hemen altta ve Asya seansında spread ATR'nin %36'sı. Londra açılışı öncesi sahte kırılım riski yüksek; 1.2979 altında net bir kapanış görmeden girmiyorum.",
+  "  deepseek: wait guven=0.20 stop=%0.0 hedef=%0.0 - Kırılım spread içinde kaldı, 15d RSI 34.7 ve destekte sahte kırılım riski yüksek; teyit için 1.2980 altında saatlik kapanış bekliyorum.",
+  "KARAR: islem yok: uc model de 'bekle' dedi"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0865,
+   "fiyat": 1.0864,
    "trend": null,
    "h1": {
     "ema50": 1.085238,
@@ -15,14 +19,13 @@
     "atr": 0.000909
    },
    "m15": {
-    "ema50": 1.086909,
-    "rsi": 40.5,
-    "atr": 0.000338,
+    "ema50": 1.086888,
+    "rsi": 38.8,
+    "atr": 0.000331,
     "tepe": 1.087903,
-    "dip": 1.086484
+    "dip": 1.086248
    },
    "kapanislar": [
-    1.086838,
     1.086602,
     1.086602,
     1.086602,
@@ -81,13 +84,14 @@
     1.087193,
     1.086838,
     1.086484,
-    1.086484
+    1.086484,
+    1.086366
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.526,
+   "fiyat": 160.525,
    "trend": null,
    "h1": {
     "ema50": 160.531695,
@@ -96,14 +100,13 @@
     "atr": 0.147548
    },
    "m15": {
-    "ema50": 160.390254,
-    "rsi": 63.7,
-    "atr": 0.072417,
-    "tepe": 160.542999,
+    "ema50": 160.395891,
+    "rsi": 65.0,
+    "atr": 0.069673,
+    "tepe": 160.554993,
     "dip": 160.141998
    },
    "kapanislar": [
-    160.410004,
     160.376999,
     160.339996,
     160.287003,
@@ -162,13 +165,14 @@
     160.438995,
     160.483002,
     160.520996,
-    160.518005
+    160.518005,
+    160.533997
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2981,
+   "fiyat": 1.298,
    "trend": "asagi",
    "h1": {
     "ema50": 1.298931,
@@ -177,14 +181,13 @@
     "atr": 0.001049
    },
    "m15": {
-    "ema50": 1.299222,
-    "rsi": 36.7,
-    "atr": 0.000396,
+    "ema50": 1.299176,
+    "rsi": 34.7,
+    "atr": 0.000389,
     "tepe": 1.300052,
-    "dip": 1.298196
+    "dip": 1.298094
    },
    "kapanislar": [
-    1.298735,
     1.298533,
     1.298836,
     1.299495,
@@ -243,9 +246,14 @@
     1.299039,
     1.298735,
     1.29833,
-    1.298229
+    1.298229,
+    1.298061
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "seviye_kirilimi",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.2981) asagi kirildi"
+   }
   }
  ],
  "golge": {
@@ -258,36 +266,36 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 0,
-  "toplam": 39,
+  "bugun": 1,
+  "toplam": 40,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 39,
+   "toplanti": 40,
    "long": 1,
    "short": 12,
-   "bekle": 26,
+   "bekle": 27,
    "cevapsiz": 0,
    "kazanan": 3,
    "kaybeden": 10,
    "toplam_R": -5.195
   },
   "gpt": {
-   "toplanti": 39,
+   "toplanti": 40,
    "long": 0,
    "short": 0,
-   "bekle": 39,
+   "bekle": 40,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 39,
+   "toplanti": 40,
    "long": 14,
    "short": 19,
-   "bekle": 6,
+   "bekle": 7,
    "cevapsiz": 0,
    "kazanan": 14,
    "kaybeden": 19,
@@ -295,42 +303,6 @@
   }
  },
  "son_kurullar": [
-  {
-   "zaman": "2026-12-04T00:09:03.514142+00:00",
-   "sembol": "USDJPY",
-   "firsat": "geri_cekilme_bitti",
-   "kod_yonu": "long",
-   "oylar": {
-    "gpt": {
-     "yon": "wait",
-     "guven": 0.8,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Trend yukarı olsa da fiyat 15 dakikalık EMA50'den uzaklaşmış ve 161,045 saatlik tepesine yakın; yapısal stopla bu dirence kadar en az 1,5 getiri/risk oranı oluşmuyor. Yen müdahalesi riski de varken direnç üzerinde kalıcılık ve başarılı yeniden test veya daha uygun geri çekilme beklemek daha sağlıklı.",
-     "hizmet_eden_model": "gpt-6-astra"
-    },
-    "claude": {
-     "yon": "wait",
-     "guven": 0.62,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 30,
-     "gerekce": "Trend yukarı ama fiyat 15dk tepesinde, 161.04 direncinin hemen altında ve geri çekilme girişi kaçmış durumda. Bessent-Katayama görüşmesi sonrası 160 üstünde müdahale riski, stopun kayarak çalışabileceği asimetrik bir aşağı yön tehlikesi yaratıyor.",
-     "hizmet_eden_model": "claude-fable-5-2"
-    },
-    "deepseek": {
-     "yon": "long",
-     "guven": 0.7,
-     "stop_yuzde": 0.25,
-     "hedef_yuzde": 0.5,
-     "gecerlilik_dk": 30,
-     "gerekce": "1 saatlik trend yukarı, 15 dakikalık EMA50'ye geri çekilme sonrası yukarı dönüş var. Dolar güçlü ve USD/JPY 160 üzerinde tutunarak 164 hedefliyor.",
-     "hizmet_eden_model": "deepseek-v4-pro"
-    }
-   },
-   "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=long"
-  },
   {
    "zaman": "2026-12-04T00:30:46.995203+00:00",
    "sembol": "EURUSD",
@@ -582,6 +554,42 @@
     }
    },
    "sonuc": "islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short"
+  },
+  {
+   "zaman": "2026-12-08T05:15:27.265433+00:00",
+   "sembol": "GBPUSD",
+   "firsat": "seviye_kirilimi",
+   "kod_yonu": "short",
+   "oylar": {
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.88,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Saatlik trend aşağı olsa da 15 dakikalık dip kırılımı yalnızca 0,33 pip; 1,4 piplik spread ve hemen alttaki 1,297943 saatlik dip nedeniyle teyit zayıf. Saatlik dip altında kalıcılık ve başarısız geri testi beklemek daha uygun; haberler GBPUSD satışını doğrudan teyit etmiyor.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "claude": {
+     "yon": "wait",
+     "guven": 0.42,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "1s trend aşağı ve dolar güçlü, ancak 15dk kırılımı çok marjinal, 1s dibi 1.29794 hemen altta ve Asya seansında spread ATR'nin %36'sı. Londra açılışı öncesi sahte kırılım riski yüksek; 1.2979 altında net bir kapanış görmeden girmiyorum.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "deepseek": {
+     "yon": "wait",
+     "guven": 0.2,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 30,
+     "gerekce": "Kırılım spread içinde kaldı, 15d RSI 34.7 ve destekte sahte kırılım riski yüksek; teyit için 1.2980 altında saatlik kapanış bekliyorum.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: uc model de 'bekle' dedi"
   }
  ],
  "aktif_sinyal": null,
