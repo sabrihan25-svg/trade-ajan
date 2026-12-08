@@ -1,14 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **08.12.2026 15:02** (Turkiye saati)
+Son kontrol: **08.12.2026 15:06** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da son 20 mumun tepesi (160.61) yukari kirildi. Kurul toplaniyor.
--   gpt: wait guven=0.79 stop=%0.0 hedef=%0.0 - Saatlik trend yukarı olsa da 160,61–160,63 bölgesindeki kırılımın kalıcılığı henüz teyit edilmedi; spread 15 dakikalık ATR'nin yaklaşık %20'si. Müdahale riski başlıkları ve Fed öncesi belirsizlik nedeniyle kırılan bölgenin destek olarak çalışmasını ve önemli veri saatlerinin doğrulanmasını bekle.
--   claude: long guven=0.56 stop=%0.1 hedef=%0.16 - 1s trend yukarı, fiyat 160.61-160.63 direncini kırdı ve dolar Fed öncesi güçlü; yapı ve haberler long yönünde uyumlu. Stop, fikrin bozulduğu 160.50 altına (15dk konsolidasyon dibi ve EMA50) kondu; müdahale riski ve Fed öncesi dalgalanma nedeniyle güven orta.
--   deepseek: long guven=0.70 stop=%0.12 hedef=%0.25 - 15dk'da 20 mumun tepesi kırıldı, 1 saat trend yukarı ve fiyat EMA'ların üzerinde. Stop son dip altına, hedef psikolojik 161 seviyesine göre belirlendi.
-- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=long, deepseek=long
+- USDJPY: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
