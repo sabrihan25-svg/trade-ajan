@@ -1,13 +1,12 @@
 {
- "guncelleme": "2026-12-08T04:02:55.566708+00:00",
+ "guncelleme": "2026-12-08T04:06:09.986402+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0868,
+   "fiyat": 1.0871,
    "trend": null,
    "h1": {
     "ema50": 1.085187,
@@ -88,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.455,
+   "fiyat": 160.472,
    "trend": null,
    "h1": {
     "ema50": 160.532254,
@@ -169,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2988,
+   "fiyat": 1.2991,
    "trend": null,
    "h1": {
     "ema50": 1.29896,
@@ -586,5 +585,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-08T04:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "RBA Press Conference"
+  },
+  {
+   "zaman": "2026-12-09T01:00:00+00:00",
+   "ulke": "NZD",
+   "olay": "Official Cash Rate"
+  },
+  {
+   "zaman": "2026-12-09T01:00:00+00:00",
+   "ulke": "NZD",
+   "olay": "RBNZ Monetary Policy Statement"
+  },
+  {
+   "zaman": "2026-12-09T01:00:00+00:00",
+   "ulke": "NZD",
+   "olay": "RBNZ Rate Statement"
+  },
+  {
+   "zaman": "2026-12-09T02:00:00+00:00",
+   "ulke": "NZD",
+   "olay": "RBNZ Press Conference"
+  }
+ ]
 }
