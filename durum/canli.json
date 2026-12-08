@@ -1,16 +1,16 @@
 {
- "guncelleme": "2026-12-08T15:28:55.087689+00:00",
+ "guncelleme": "2026-12-08T15:32:59.711635+00:00",
  "rapor": [
-  "FIRSAT: USDJPY long - 1s trend yukari; 15dk'da son 20 mumun tepesi (160.75) yukari kirildi. Kurul toplaniyor.",
-  "  claude: long guven=0.56 stop=%0.17 hedef=%0.26 - 1s trend yukarı, 15dk ve 1s tepeleri kırıldı, dolar güçlü ve getiriler yükseliyor; stop kırılım öncesi konsolidasyonun (160.52) altına yakın konuldu. Müdahale riski ve Fed öncesi temkin nedeniyle güven orta düzeyde.",
-  "  gpt: wait guven=0.76 stop=%0.0 hedef=%0.0 - Saatlik trend yukarı olsa da 160,75 üzerindeki kırılma yalnızca yaklaşık 0,36 ATR derinliğinde ve henüz yeniden testle desteklenmedi. Spreadin 15 dakikalık ATR'nin %16,7'sine ulaşması ve müdahale riski başlığı nedeniyle seviye üzerinde kalıcılık görmeden kırılmayı kovalamıyorum.",
-  "  deepseek: long guven=0.60 stop=%0.15 hedef=%0.3 - 15dk'da 20 bar tepesi yukarı kırıldı, 1s ve 15dk trend yukarı, RSI destekliyor; Fed öncesi dolar güçlü.",
-  "KARAR: islem yok: modeller ayni yonde degil: claude=long, gpt=wait, deepseek=long"
+  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
+  "  gpt: wait guven=0.83 stop=%0.0 hedef=%0.0 - 15dk satış yönünü desteklese de son saatlik kapanış EMA50 üzerinde; aşağı yönlü teyit tam değil. 1,083893 desteğine kalan mesafe, geri çekilme tepesi üzerine konacak yapısal stopa kıyasla yetersiz; desteğin kırılıp aşağı yönde yeniden test edilmesini bekle.",
+  "  claude: wait guven=0.60 stop=%0.0 hedef=%0.0 - 1s trend aşağı ve dolar güçlü olsa da dönüş mumundan sonra fiyat üç mum düştü; mantıklı stop 1.0870 üstünde (%0.19) kalırken son dip 1.0839 yalnızca %0.10 uzakta, yani risk/ödül yetersiz. Fed kararı öncesi fiyat 1s EMA50 çevresinde yatay sıkışıyor, 1.0839 altı net kırılım ya da 1.0860'a doğru yeni bir geri çekilme beklemek daha güvenli.",
+  "  deepseek: short guven=0.65 stop=%0.19 hedef=%0.29 - 1 saatlik trend aşağı, 15 dakikalıkta EMA50 direncinden dönüş var; ABD doları güçlü ve Fed öncesi EURUSD baskı altında.",
+  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0851,
+   "fiyat": 1.0852,
    "trend": "asagi",
    "h1": {
     "ema50": 1.08542,
@@ -19,14 +19,13 @@
     "atr": 0.001093
    },
    "m15": {
-    "ema50": 1.085925,
-    "rsi": 47.8,
-    "atr": 0.000572,
+    "ema50": 1.085886,
+    "rsi": 43.5,
+    "atr": 0.000565,
     "tepe": 1.086957,
     "dip": 1.083893
    },
    "kapanislar": [
-    1.087784,
     1.087311,
     1.087429,
     1.087193,
@@ -85,13 +84,18 @@
     1.086838,
     1.086012,
     1.085776,
-    1.085423
+    1.085423,
+    1.084952
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.8,
+   "fiyat": 160.829,
    "trend": "yukari",
    "h1": {
     "ema50": 160.55536,
@@ -100,14 +104,13 @@
     "atr": 0.135581
    },
    "m15": {
-    "ema50": 160.565429,
-    "rsi": 66.9,
-    "atr": 0.071696,
-    "tepe": 160.748993,
+    "ema50": 160.575255,
+    "rsi": 69.6,
+    "atr": 0.070432,
+    "tepe": 160.783997,
     "dip": 160.518005
    },
    "kapanislar": [
-    160.171005,
     160.278,
     160.304993,
     160.354004,
@@ -166,17 +169,18 @@
     160.617004,
     160.656006,
     160.707001,
-    160.774994
+    160.774994,
+    160.815994
    ],
    "firsat": {
     "tur": "seviye_kirilimi",
     "yon": "long",
-    "aciklama": "1s trend yukari; 15dk'da son 20 mumun tepesi (160.75) yukari kirildi"
+    "aciklama": "1s trend yukari; 15dk'da son 20 mumun tepesi (160.78) yukari kirildi"
    }
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2987,
+   "fiyat": 1.2988,
    "trend": null,
    "h1": {
     "ema50": 1.299057,
@@ -185,14 +189,13 @@
     "atr": 0.001196
    },
    "m15": {
-    "ema50": 1.299298,
-    "rsi": 43.4,
-    "atr": 0.000604,
+    "ema50": 1.299271,
+    "rsi": 43.0,
+    "atr": 0.000593,
     "tepe": 1.30105,
     "dip": 1.298044
    },
    "kapanislar": [
-    1.299849,
     1.299376,
     1.299258,
     1.299224,
@@ -251,7 +254,8 @@
     1.300001,
     1.299545,
     1.299326,
-    1.298651
+    1.298651,
+    1.2986
    ],
    "firsat": null
   }
@@ -266,35 +270,35 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 4,
-  "toplam": 43,
+  "bugun": 5,
+  "toplam": 44,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 43,
+   "toplanti": 44,
    "long": 3,
    "short": 12,
-   "bekle": 28,
+   "bekle": 29,
    "cevapsiz": 0,
    "kazanan": 3,
    "kaybeden": 10,
    "toplam_R": -5.195
   },
   "gpt": {
-   "toplanti": 43,
+   "toplanti": 44,
    "long": 0,
    "short": 0,
-   "bekle": 43,
+   "bekle": 44,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 43,
+   "toplanti": 44,
    "long": 16,
-   "short": 19,
+   "short": 20,
    "bekle": 8,
    "cevapsiz": 0,
    "kazanan": 14,
@@ -303,42 +307,6 @@
   }
  },
  "son_kurullar": [
-  {
-   "zaman": "2026-12-04T07:01:06.241356+00:00",
-   "sembol": "GBPUSD",
-   "firsat": "seviye_kirilimi",
-   "kod_yonu": "short",
-   "oylar": {
-    "gpt": {
-     "yon": "wait",
-     "guven": 0.82,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Trend ve verilen haberler short yönünü destekliyor; ancak dip altındaki kapanış yalnızca 1,34 pip ve 1,4 piplik spread'den küçük, bu yüzden kırılım teyidi zayıf. 15dk RSI 29,2 iken düşüşü kovalamak yerine 1,29443 seviyesinin yeniden testinde direnç olarak çalışmasını ve aşağı yönlü devam teyidini bekle.",
-     "hizmet_eden_model": "gpt-6-astra"
-    },
-    "claude": {
-     "yon": "short",
-     "guven": 0.58,
-     "stop_yuzde": 0.13,
-     "hedef_yuzde": 0.2,
-     "gecerlilik_dk": 30,
-     "gerekce": "1s ve 15dk trend aşağı, 20 mumluk dip kırıldı ve haberler dolar gücünü destekliyor; NFP'ye 6 saatten fazla var. RSI aşırı satımda olduğu için stop, kırılım öncesi konsolidasyonun üstüne (yaklaşık 1.2960) geniş konuldu.",
-     "hizmet_eden_model": "claude-fable-5-2"
-    },
-    "deepseek": {
-     "yon": "short",
-     "guven": 0.6,
-     "stop_yuzde": 0.08,
-     "hedef_yuzde": 0.16,
-     "gecerlilik_dk": 30,
-     "gerekce": "15dk dip kırılımı, 1s ve 15dk trend aşağı, güçlü dolar haberleriyle uyumlu short. Stop kırılım seviyesi üzerinde, hedef/stop oranı 2.",
-     "hizmet_eden_model": "deepseek-v4-pro"
-    }
-   },
-   "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=short"
-  },
   {
    "zaman": "2026-12-04T07:05:50.069780+00:00",
    "sembol": "EURUSD",
@@ -590,6 +558,42 @@
     }
    },
    "sonuc": "islem yok: modeller ayni yonde degil: claude=long, gpt=wait, deepseek=long"
+  },
+  {
+   "zaman": "2026-12-08T15:32:59.711635+00:00",
+   "sembol": "EURUSD",
+   "firsat": "geri_cekilme_bitti",
+   "kod_yonu": "short",
+   "oylar": {
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.83,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "15dk satış yönünü desteklese de son saatlik kapanış EMA50 üzerinde; aşağı yönlü teyit tam değil. 1,083893 desteğine kalan mesafe, geri çekilme tepesi üzerine konacak yapısal stopa kıyasla yetersiz; desteğin kırılıp aşağı yönde yeniden test edilmesini bekle.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "claude": {
+     "yon": "wait",
+     "guven": 0.6,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 30,
+     "gerekce": "1s trend aşağı ve dolar güçlü olsa da dönüş mumundan sonra fiyat üç mum düştü; mantıklı stop 1.0870 üstünde (%0.19) kalırken son dip 1.0839 yalnızca %0.10 uzakta, yani risk/ödül yetersiz. Fed kararı öncesi fiyat 1s EMA50 çevresinde yatay sıkışıyor, 1.0839 altı net kırılım ya da 1.0860'a doğru yeni bir geri çekilme beklemek daha güvenli.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "deepseek": {
+     "yon": "short",
+     "guven": 0.65,
+     "stop_yuzde": 0.19,
+     "hedef_yuzde": 0.29,
+     "gecerlilik_dk": 60,
+     "gerekce": "1 saatlik trend aşağı, 15 dakikalıkta EMA50 direncinden dönüş var; ABD doları güçlü ve Fed öncesi EURUSD baskı altında.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short"
   }
  ],
  "aktif_sinyal": null,

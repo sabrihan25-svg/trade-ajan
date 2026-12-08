@@ -1,14 +1,14 @@
 # Ajan durumu
 
-Son kontrol: **08.12.2026 18:28** (Turkiye saati)
+Son kontrol: **08.12.2026 18:32** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da son 20 mumun tepesi (160.75) yukari kirildi. Kurul toplaniyor.
--   claude: long guven=0.56 stop=%0.17 hedef=%0.26 - 1s trend yukarı, 15dk ve 1s tepeleri kırıldı, dolar güçlü ve getiriler yükseliyor; stop kırılım öncesi konsolidasyonun (160.52) altına yakın konuldu. Müdahale riski ve Fed öncesi temkin nedeniyle güven orta düzeyde.
--   gpt: wait guven=0.76 stop=%0.0 hedef=%0.0 - Saatlik trend yukarı olsa da 160,75 üzerindeki kırılma yalnızca yaklaşık 0,36 ATR derinliğinde ve henüz yeniden testle desteklenmedi. Spreadin 15 dakikalık ATR'nin %16,7'sine ulaşması ve müdahale riski başlığı nedeniyle seviye üzerinde kalıcılık görmeden kırılmayı kovalamıyorum.
--   deepseek: long guven=0.60 stop=%0.15 hedef=%0.3 - 15dk'da 20 bar tepesi yukarı kırıldı, 1s ve 15dk trend yukarı, RSI destekliyor; Fed öncesi dolar güçlü.
-- KARAR: islem yok: modeller ayni yonde degil: claude=long, gpt=wait, deepseek=long
+- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
+-   gpt: wait guven=0.83 stop=%0.0 hedef=%0.0 - 15dk satış yönünü desteklese de son saatlik kapanış EMA50 üzerinde; aşağı yönlü teyit tam değil. 1,083893 desteğine kalan mesafe, geri çekilme tepesi üzerine konacak yapısal stopa kıyasla yetersiz; desteğin kırılıp aşağı yönde yeniden test edilmesini bekle.
+-   claude: wait guven=0.60 stop=%0.0 hedef=%0.0 - 1s trend aşağı ve dolar güçlü olsa da dönüş mumundan sonra fiyat üç mum düştü; mantıklı stop 1.0870 üstünde (%0.19) kalırken son dip 1.0839 yalnızca %0.10 uzakta, yani risk/ödül yetersiz. Fed kararı öncesi fiyat 1s EMA50 çevresinde yatay sıkışıyor, 1.0839 altı net kırılım ya da 1.0860'a doğru yeni bir geri çekilme beklemek daha güvenli.
+-   deepseek: short guven=0.65 stop=%0.19 hedef=%0.29 - 1 saatlik trend aşağı, 15 dakikalıkta EMA50 direncinden dönüş var; ABD doları güçlü ve Fed öncesi EURUSD baskı altında.
+- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short
 
 ## Golge (kagit) hesap
 
@@ -19,16 +19,16 @@ Son kontrol: **08.12.2026 18:28** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 4 / 6
-- Toplam toplanti: 43
+- Bugun toplanan: 5 / 6
+- Toplam toplanti: 44
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 43 | 3 | 12 | 28 | 0 | 3 | 10 | -5.195 |
-| gpt | 43 | 0 | 0 | 43 | 0 | 0 | 0 | 0.0 |
-| deepseek | 43 | 16 | 19 | 8 | 0 | 14 | 19 | 6.987 |
+| claude | 44 | 3 | 12 | 29 | 0 | 3 | 10 | -5.195 |
+| gpt | 44 | 0 | 0 | 44 | 0 | 0 | 0 | 0.0 |
+| deepseek | 44 | 16 | 20 | 8 | 0 | 14 | 19 | 6.987 |
 
 ## Son golge islemler
 
