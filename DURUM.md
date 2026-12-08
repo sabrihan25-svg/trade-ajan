@@ -1,14 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **08.12.2026 11:32** (Turkiye saati)
+Son kontrol: **08.12.2026 11:36** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
--   claude: wait guven=0.30 stop=%0.0 hedef=%0.0 - 1s fiyat EMA50 üstünde ve RSI 54 ile yükselen dipler yapıyor, 15dk EMA'lar iç içe ve fiyat sıkışık; aşağı trend teyidi zayıf. Spread ATR'nin %28'i ve Fed öncesi yönsüz piyasada net avantaj yok, beklemek daha güvenli.
--   gpt: wait guven=0.86 stop=%0.0 hedef=%0.0 - Saatlik trend aşağı etiketlense de kapanış EMA50 üzerinde ve son kapanışlar yükseliyor; 15 dakikada EMA200 desteğindeki tek düşüş mumu short için yeterli teyit değil. Spread 15 dakikalık ATR'nin %28,2'siyle maliyetli; haberler net teyit sağlamazken boş takvim önemli veri olmadığını doğrulamıyor.
--   deepseek: wait guven=0.35 stop=%0.0 hedef=%0.0 - 1 saatlik trend aşağı görünse de fiyat EMA50 üzerinde ve son saatlik kapanışlar yükseliyor; 15 dakikalık geri çekilme bitişi yeterince teyit edilmemiş, spread maliyeti de kısa stopa göre yüksek.
-- KARAR: islem yok: uc model de 'bekle' dedi
+- GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
