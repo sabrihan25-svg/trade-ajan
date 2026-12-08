@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T12:06:08.080038+00:00",
+ "guncelleme": "2026-12-08T12:09:10.240846+00:00",
  "rapor": [
   "USDJPY: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
@@ -7,7 +7,7 @@
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0845,
+   "fiyat": 1.0847,
    "trend": null,
    "h1": {
     "ema50": 1.085423,
@@ -88,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.628,
+   "fiyat": 160.607,
    "trend": "yukari",
    "h1": {
     "ema50": 160.541191,
@@ -173,7 +173,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2988,
+   "fiyat": 1.299,
    "trend": null,
    "h1": {
     "ema50": 1.299024,
