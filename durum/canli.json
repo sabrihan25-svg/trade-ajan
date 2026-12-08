@@ -1,7 +1,11 @@
 {
- "guncelleme": "2026-12-08T08:29:54.702773+00:00",
+ "guncelleme": "2026-12-08T08:32:57.340579+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
+  "  claude: wait guven=0.30 stop=%0.0 hedef=%0.0 - 1s fiyat EMA50 üstünde ve RSI 54 ile yükselen dipler yapıyor, 15dk EMA'lar iç içe ve fiyat sıkışık; aşağı trend teyidi zayıf. Spread ATR'nin %28'i ve Fed öncesi yönsüz piyasada net avantaj yok, beklemek daha güvenli.",
+  "  gpt: wait guven=0.86 stop=%0.0 hedef=%0.0 - Saatlik trend aşağı etiketlense de kapanış EMA50 üzerinde ve son kapanışlar yükseliyor; 15 dakikada EMA200 desteğindeki tek düşüş mumu short için yeterli teyit değil. Spread 15 dakikalık ATR'nin %28,2'siyle maliyetli; haberler net teyit sağlamazken boş takvim önemli veri olmadığını doğrulamıyor.",
+  "  deepseek: wait guven=0.35 stop=%0.0 hedef=%0.0 - 1 saatlik trend aşağı görünse de fiyat EMA50 üzerinde ve son saatlik kapanışlar yükseliyor; 15 dakikalık geri çekilme bitişi yeterince teyit edilmemiş, spread maliyeti de kısa stopa göre yüksek.",
+  "KARAR: islem yok: uc model de 'bekle' dedi"
  ],
  "tarama": [
   {
@@ -15,14 +19,13 @@
     "atr": 0.00095
    },
    "m15": {
-    "ema50": 1.086998,
-    "rsi": 44.7,
-    "atr": 0.000411,
+    "ema50": 1.086978,
+    "rsi": 41.7,
+    "atr": 0.000416,
     "tepe": 1.087903,
-    "dip": 1.086248
+    "dip": 1.08613
    },
    "kapanislar": [
-    1.086838,
     1.087075,
     1.087311,
     1.087193,
@@ -81,13 +84,14 @@
     1.087784,
     1.087075,
     1.086484,
-    1.08672
+    1.08672,
+    1.086484
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 160.547,
+   "fiyat": 160.539,
    "trend": null,
    "h1": {
     "ema50": 160.532172,
@@ -96,14 +100,13 @@
     "atr": 0.151938
    },
    "m15": {
-    "ema50": 160.433134,
-    "rsi": 53.0,
-    "atr": 0.072145,
+    "ema50": 160.437482,
+    "rsi": 58.0,
+    "atr": 0.073134,
     "tepe": 160.630005,
     "dip": 160.356003
    },
    "kapanislar": [
-    160.328003,
     160.319,
     160.253998,
     160.324005,
@@ -162,13 +165,14 @@
     160.406006,
     160.466003,
     160.533997,
-    160.485001
+    160.485001,
+    160.544006
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.299,
+   "fiyat": 1.2989,
    "trend": "asagi",
    "h1": {
     "ema50": 1.298954,
@@ -177,14 +181,13 @@
     "atr": 0.001033
    },
    "m15": {
-    "ema50": 1.299211,
-    "rsi": 59.0,
-    "atr": 0.000467,
+    "ema50": 1.299204,
+    "rsi": 48.6,
+    "atr": 0.000497,
     "tepe": 1.299832,
     "dip": 1.29801
    },
    "kapanislar": [
-    1.299224,
     1.299646,
     1.299765,
     1.299731,
@@ -243,9 +246,14 @@
     1.299782,
     1.299326,
     1.299562,
-    1.299798
+    1.299798,
+    1.299039
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   }
  ],
  "golge": {
@@ -258,36 +266,36 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 1,
-  "toplam": 40,
+  "bugun": 2,
+  "toplam": 41,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 40,
+   "toplanti": 41,
    "long": 1,
    "short": 12,
-   "bekle": 27,
+   "bekle": 28,
    "cevapsiz": 0,
    "kazanan": 3,
    "kaybeden": 10,
    "toplam_R": -5.195
   },
   "gpt": {
-   "toplanti": 40,
+   "toplanti": 41,
    "long": 0,
    "short": 0,
-   "bekle": 40,
+   "bekle": 41,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 40,
+   "toplanti": 41,
    "long": 14,
    "short": 19,
-   "bekle": 7,
+   "bekle": 8,
    "cevapsiz": 0,
    "kazanan": 14,
    "kaybeden": 19,
@@ -295,42 +303,6 @@
   }
  },
  "son_kurullar": [
-  {
-   "zaman": "2026-12-04T00:30:46.995203+00:00",
-   "sembol": "EURUSD",
-   "firsat": "geri_cekilme_bitti",
-   "kod_yonu": "short",
-   "oylar": {
-    "gpt": {
-     "yon": "wait",
-     "guven": 0.85,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Saatlik trend ve dolar lehine haberler short yönünü destekliyor; ancak fiyat 15 dakikalık dibinde ve 1,081081 saatlik desteğinin hemen üzerinde olduğundan düşüşü kovalamak uygun değil. Spread 15 dakikalık ATR'nin yaklaşık %20'siyken, desteğin altında kapanış ve ardından başarısız bir geri test beklemek daha sağlıklı.",
-     "hizmet_eden_model": "gpt-6-astra"
-    },
-    "claude": {
-     "yon": "wait",
-     "guven": 0.4,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Trend ve dolar haberleri short yönünde, ancak fiyat 12 saatlik dar bandın dibinde (1.0811 desteğinin hemen üstünde) ve spread ATR'nin %20'si kadar. NFP günü sakin Asya seansında dipten satış için ödül/risk zayıf, kırılım ya da daha iyi bir geri çekilme beklenmeli.",
-     "hizmet_eden_model": "claude-fable-5-2"
-    },
-    "deepseek": {
-     "yon": "short",
-     "guven": 0.7,
-     "stop_yuzde": 0.12,
-     "hedef_yuzde": 0.19,
-     "gecerlilik_dk": 45,
-     "gerekce": "1 saatlik trend aşağı, 15 dk'da EMA50'ye geri çekilme sonrası düşüş mumu ve fiyat günlük dip seviyesinde; dolar güçlü, EURUSD'de kısa pozisyon için uygun.",
-     "hizmet_eden_model": "deepseek-v4-pro"
-    }
-   },
-   "sonuc": "islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short"
-  },
   {
    "zaman": "2026-12-04T04:05:39.108971+00:00",
    "sembol": "EURUSD",
@@ -578,6 +550,42 @@
      "hedef_yuzde": 0.0,
      "gecerlilik_dk": 30,
      "gerekce": "Kırılım spread içinde kaldı, 15d RSI 34.7 ve destekte sahte kırılım riski yüksek; teyit için 1.2980 altında saatlik kapanış bekliyorum.",
+     "hizmet_eden_model": "deepseek-v4-pro"
+    }
+   },
+   "sonuc": "islem yok: uc model de 'bekle' dedi"
+  },
+  {
+   "zaman": "2026-12-08T08:32:57.340579+00:00",
+   "sembol": "GBPUSD",
+   "firsat": "geri_cekilme_bitti",
+   "kod_yonu": "short",
+   "oylar": {
+    "claude": {
+     "yon": "wait",
+     "guven": 0.3,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "1s fiyat EMA50 üstünde ve RSI 54 ile yükselen dipler yapıyor, 15dk EMA'lar iç içe ve fiyat sıkışık; aşağı trend teyidi zayıf. Spread ATR'nin %28'i ve Fed öncesi yönsüz piyasada net avantaj yok, beklemek daha güvenli.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.86,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Saatlik trend aşağı etiketlense de kapanış EMA50 üzerinde ve son kapanışlar yükseliyor; 15 dakikada EMA200 desteğindeki tek düşüş mumu short için yeterli teyit değil. Spread 15 dakikalık ATR'nin %28,2'siyle maliyetli; haberler net teyit sağlamazken boş takvim önemli veri olmadığını doğrulamıyor.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "deepseek": {
+     "yon": "wait",
+     "guven": 0.35,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 30,
+     "gerekce": "1 saatlik trend aşağı görünse de fiyat EMA50 üzerinde ve son saatlik kapanışlar yükseliyor; 15 dakikalık geri çekilme bitişi yeterince teyit edilmemiş, spread maliyeti de kısa stopa göre yüksek.",
      "hizmet_eden_model": "deepseek-v4-pro"
     }
    },
