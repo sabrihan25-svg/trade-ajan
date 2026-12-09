@@ -69,7 +69,7 @@
    "acilis": "2026-12-09T02:17:46.427969+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796807700
+   "son_mum_t": 1796808600
   },
   {
    "sembol": "USDJPY",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-09T07:04:46.157694+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796807700
+   "son_mum_t": 1796808600
   }
  ]
 }
