@@ -1,8 +1,7 @@
 {
- "guncelleme": "2026-12-09T16:39:01.519093+00:00",
+ "guncelleme": "2026-12-09T16:42:15.885590+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
@@ -88,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.176,
+   "fiyat": 161.161,
    "trend": "yukari",
    "h1": {
     "ema50": 160.853848,
@@ -586,5 +585,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-09T19:00:00+00:00",
+   "ulke": "USD",
+   "olay": "Federal Funds Rate"
+  },
+  {
+   "zaman": "2026-12-09T19:00:00+00:00",
+   "ulke": "USD",
+   "olay": "FOMC Economic Projections"
+  },
+  {
+   "zaman": "2026-12-09T19:00:00+00:00",
+   "ulke": "USD",
+   "olay": "FOMC Statement"
+  },
+  {
+   "zaman": "2026-12-09T19:30:00+00:00",
+   "ulke": "USD",
+   "olay": "FOMC Press Conference"
+  },
+  {
+   "zaman": "2026-12-10T08:30:00+00:00",
+   "ulke": "CHF",
+   "olay": "SNB Monetary Policy Assessment"
+  }
+ ]
 }
