@@ -1,7 +1,8 @@
 {
- "guncelleme": "2026-12-09T16:42:15.885590+00:00",
+ "guncelleme": "2026-12-09T16:45:18.208855+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
+  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
  ],
  "tarama": [
   {
@@ -15,14 +16,13 @@
     "atr": 0.000964
    },
    "m15": {
-    "ema50": 1.08757,
-    "rsi": 51.7,
-    "atr": 0.000522,
+    "ema50": 1.087578,
+    "rsi": 47.9,
+    "atr": 0.000519,
     "tepe": 1.089443,
     "dip": 1.086366
    },
    "kapanislar": [
-    1.086602,
     1.086957,
     1.086957,
     1.08672,
@@ -81,13 +81,14 @@
     1.088613,
     1.088495,
     1.088139,
-    1.088139
+    1.088139,
+    1.087784
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.161,
+   "fiyat": 161.164,
    "trend": "yukari",
    "h1": {
     "ema50": 160.853848,
@@ -96,14 +97,13 @@
     "atr": 0.129501
    },
    "m15": {
-    "ema50": 161.139542,
-    "rsi": 47.2,
-    "atr": 0.067975,
+    "ema50": 161.140658,
+    "rsi": 47.6,
+    "atr": 0.067334,
     "tepe": 161.315994,
     "dip": 161.085999
    },
    "kapanislar": [
-    160.869003,
     160.897995,
     160.977005,
     160.938004,
@@ -162,13 +162,14 @@
     161.100006,
     161.162003,
     161.164993,
-    161.164993
+    161.164993,
+    161.167999
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3042,
+   "fiyat": 1.3043,
    "trend": null,
    "h1": {
     "ema50": 1.301304,
@@ -177,14 +178,13 @@
     "atr": 0.001154
    },
    "m15": {
-    "ema50": 1.303459,
-    "rsi": 53.6,
-    "atr": 0.000654,
+    "ema50": 1.30349,
+    "rsi": 50.2,
+    "atr": 0.00064,
     "tepe": 1.306233,
-    "dip": 1.301795
+    "dip": 1.301897
    },
    "kapanislar": [
-    1.301778,
     1.30205,
     1.30205,
     1.301965,
@@ -243,7 +243,8 @@
     1.304836,
     1.305125,
     1.304546,
-    1.304665
+    1.304665,
+    1.304257
    ],
    "firsat": null
   }
@@ -585,31 +586,5 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": [
-  {
-   "zaman": "2026-12-09T19:00:00+00:00",
-   "ulke": "USD",
-   "olay": "Federal Funds Rate"
-  },
-  {
-   "zaman": "2026-12-09T19:00:00+00:00",
-   "ulke": "USD",
-   "olay": "FOMC Economic Projections"
-  },
-  {
-   "zaman": "2026-12-09T19:00:00+00:00",
-   "ulke": "USD",
-   "olay": "FOMC Statement"
-  },
-  {
-   "zaman": "2026-12-09T19:30:00+00:00",
-   "ulke": "USD",
-   "olay": "FOMC Press Conference"
-  },
-  {
-   "zaman": "2026-12-10T08:30:00+00:00",
-   "ulke": "CHF",
-   "olay": "SNB Monetary Policy Assessment"
-  }
- ]
+ "yakin_haberler": []
 }
