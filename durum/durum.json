@@ -33,9 +33,9 @@
    "short": 12,
    "bekle": 30,
    "cevapsiz": 0,
-   "kazanan": 5,
+   "kazanan": 6,
    "kaybeden": 10,
-   "toplam_R": -2.066
+   "toplam_R": -0.504
   },
   "gpt": {
    "toplanti": 47,
@@ -62,18 +62,6 @@
   {
    "sembol": "USDJPY",
    "yon": "long",
-   "giris": 160.95,
-   "stop": 160.6924992,
-   "hedef": 161.35234499999999,
-   "rr": 1.5625,
-   "acilis": "2026-12-09T02:17:46.427969+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1796841900
-  },
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
    "giris": 161.258,
    "stop": 160.935508,
    "hedef": 161.741738,
@@ -81,7 +69,7 @@
    "acilis": "2026-12-09T07:04:46.157694+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796841900
+   "son_mum_t": 1796842800
   }
  ]
 }
