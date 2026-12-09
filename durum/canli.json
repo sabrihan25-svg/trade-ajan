@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-09T18:54:18.947993+00:00",
+ "guncelleme": "2026-12-09T18:57:21.951152+00:00",
  "rapor": [
   "Islem yok: onemli ABD verisi yakin (Federal Funds Rate)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0872,
+   "fiyat": 1.0874,
    "trend": null,
    "h1": {
     "ema50": 1.086624,
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.32,
+   "fiyat": 161.255,
    "trend": "yukari",
    "h1": {
     "ema50": 160.876828,
@@ -172,7 +172,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3037,
+   "fiyat": 1.3041,
    "trend": null,
    "h1": {
     "ema50": 1.301536,
