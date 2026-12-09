@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **09.12.2026 03:58** (Turkiye saati)
+Son kontrol: **09.12.2026 04:01** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
@@ -23,7 +22,7 @@ Son kontrol: **09.12.2026 03:58** (Turkiye saati)
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 45 | 3 | 12 | 30 | 0 | 3 | 10 | -5.195 |
+| claude | 45 | 3 | 12 | 30 | 0 | 4 | 10 | -3.595 |
 | gpt | 45 | 0 | 0 | 45 | 0 | 0 | 0 | 0.0 |
 | deepseek | 45 | 17 | 20 | 8 | 0 | 15 | 20 | 7.987 |
 
