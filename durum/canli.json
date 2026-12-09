@@ -1,28 +1,27 @@
 {
- "guncelleme": "2026-12-09T18:57:21.951152+00:00",
+ "guncelleme": "2026-12-09T19:00:24.671648+00:00",
  "rapor": [
   "Islem yok: onemli ABD verisi yakin (Federal Funds Rate)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0874,
+   "fiyat": 1.0857,
    "trend": null,
    "h1": {
-    "ema50": 1.086624,
-    "ema200": 1.087711,
+    "ema50": 1.08666,
+    "ema200": 1.087709,
     "rsi": 53.2,
-    "atr": 0.000928
+    "atr": 0.000896
    },
    "m15": {
     "ema50": 1.08756,
-    "rsi": 41.0,
-    "atr": 0.000447,
+    "rsi": 47.5,
+    "atr": 0.000448,
     "tepe": 1.089443,
-    "dip": 1.087193
+    "dip": 1.087075
    },
    "kapanislar": [
-    1.086602,
     1.086602,
     1.08672,
     1.086838,
@@ -81,29 +80,29 @@
     1.087548,
     1.087311,
     1.087311,
-    1.087075
+    1.087075,
+    1.087548
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.255,
+   "fiyat": 161.391,
    "trend": "yukari",
    "h1": {
-    "ema50": 160.876828,
-    "ema200": 160.441794,
-    "rsi": 61.6,
-    "atr": 0.130176
+    "ema50": 160.890443,
+    "ema200": 160.449577,
+    "rsi": 63.4,
+    "atr": 0.133092
    },
    "m15": {
-    "ema50": 161.158515,
-    "rsi": 61.4,
-    "atr": 0.065735,
-    "tepe": 161.300995,
+    "ema50": 161.161083,
+    "rsi": 52.4,
+    "atr": 0.069326,
+    "tepe": 161.315994,
     "dip": 161.074005
    },
    "kapanislar": [
-    160.869003,
     160.910004,
     160.975006,
     160.942001,
@@ -162,33 +161,29 @@
     161.186996,
     161.179993,
     161.253998,
-    161.307007
+    161.307007,
+    161.223999
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "long",
-    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3041,
+   "fiyat": 1.3022,
    "trend": null,
    "h1": {
-    "ema50": 1.301536,
-    "ema200": 1.302501,
-    "rsi": 62.3,
-    "atr": 0.001101
+    "ema50": 1.301637,
+    "ema200": 1.302517,
+    "rsi": 60.5,
+    "atr": 0.001083
    },
    "m15": {
-    "ema50": 1.303658,
-    "rsi": 42.6,
-    "atr": 0.000541,
+    "ema50": 1.303676,
+    "rsi": 49.4,
+    "atr": 0.000547,
     "tepe": 1.306233,
-    "dip": 1.303764
+    "dip": 1.303458
    },
    "kapanislar": [
-    1.301846,
     1.301812,
     1.301914,
     1.30205,
@@ -247,7 +242,8 @@
     1.304308,
     1.303951,
     1.303866,
-    1.303475
+    1.303475,
+    1.304104
    ],
    "firsat": null
   }
@@ -591,21 +587,6 @@
  "aktif_sinyal": null,
  "yakin_haberler": [
   {
-   "zaman": "2026-12-09T19:00:00+00:00",
-   "ulke": "USD",
-   "olay": "Federal Funds Rate"
-  },
-  {
-   "zaman": "2026-12-09T19:00:00+00:00",
-   "ulke": "USD",
-   "olay": "FOMC Economic Projections"
-  },
-  {
-   "zaman": "2026-12-09T19:00:00+00:00",
-   "ulke": "USD",
-   "olay": "FOMC Statement"
-  },
-  {
    "zaman": "2026-12-09T19:30:00+00:00",
    "ulke": "USD",
    "olay": "FOMC Press Conference"
@@ -614,6 +595,21 @@
    "zaman": "2026-12-10T08:30:00+00:00",
    "ulke": "CHF",
    "olay": "SNB Monetary Policy Assessment"
+  },
+  {
+   "zaman": "2026-12-10T08:30:00+00:00",
+   "ulke": "CHF",
+   "olay": "SNB Policy Rate"
+  },
+  {
+   "zaman": "2026-12-10T09:00:00+00:00",
+   "ulke": "CHF",
+   "olay": "SNB Press Conference"
+  },
+  {
+   "zaman": "2026-12-10T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Core CPI m/m"
   }
  ]
 }
