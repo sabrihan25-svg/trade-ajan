@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **09.12.2026 22:15** (Turkiye saati)
+Son kontrol: **09.12.2026 23:00** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: onemli ABD verisi yakin (Federal Funds Rate)
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
