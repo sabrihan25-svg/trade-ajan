@@ -1,13 +1,12 @@
 {
- "guncelleme": "2026-12-09T09:45:08.584426+00:00",
+ "guncelleme": "2026-12-09T09:48:22.929979+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0867,
+   "fiyat": 1.0868,
    "trend": null,
    "h1": {
     "ema50": 1.086094,
@@ -88,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.216,
+   "fiyat": 161.22,
    "trend": "yukari",
    "h1": {
     "ema50": 160.736121,
@@ -169,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3027,
+   "fiyat": 1.3026,
    "trend": null,
    "h1": {
     "ema50": 1.300364,
@@ -586,5 +585,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-09T14:45:00+00:00",
+   "ulke": "CAD",
+   "olay": "BOC Rate Statement"
+  },
+  {
+   "zaman": "2026-12-09T14:45:00+00:00",
+   "ulke": "CAD",
+   "olay": "Overnight Rate"
+  },
+  {
+   "zaman": "2026-12-09T15:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "BOC Press Conference"
+  },
+  {
+   "zaman": "2026-12-09T19:00:00+00:00",
+   "ulke": "USD",
+   "olay": "Federal Funds Rate"
+  },
+  {
+   "zaman": "2026-12-09T19:00:00+00:00",
+   "ulke": "USD",
+   "olay": "FOMC Economic Projections"
+  }
+ ]
 }
