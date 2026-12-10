@@ -1,6 +1,6 @@
 # Ajan durumu
 
-Son kontrol: **10.12.2026 04:13** (Turkiye saati)
+Son kontrol: **10.12.2026 04:16** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
@@ -22,7 +22,7 @@ Son kontrol: **10.12.2026 04:13** (Turkiye saati)
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 47 | 5 | 12 | 30 | 0 | 6 | 10 | -0.504 |
+| claude | 47 | 5 | 12 | 30 | 0 | 6 | 11 | -1.504 |
 | gpt | 47 | 0 | 0 | 47 | 0 | 0 | 0 | 0.0 |
 | deepseek | 47 | 18 | 20 | 9 | 0 | 17 | 21 | 11.07 |
 
