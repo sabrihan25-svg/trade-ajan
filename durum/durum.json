@@ -68,7 +68,8 @@
    "rr": 1.5555555555555554,
    "acilis": "2026-12-10T18:00:02.277704+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1796928300
   },
   {
    "sembol": "GBPUSD",
@@ -79,7 +80,8 @@
    "rr": 2.0,
    "acilis": "2026-12-10T18:00:02.277704+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796928300
   }
  ]
 }
