@@ -1,14 +1,14 @@
 # Ajan durumu
 
-Son kontrol: **10.12.2026 14:27** (Turkiye saati)
+Son kontrol: **10.12.2026 14:31** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.
--   claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - 1s trend yukarı olsa da fiyat 15dk tepesinin (161.227) hemen altında, saatlikte yatay sıkışmada ve 13:30 ABD CPI verisine yaklaşık 2 saat var; hedefe ulaşmadan veri oynaklığına yakalanma riski yüksek. Veri sonrası netleşen yönü beklemek hesabı korur.
--   gpt: wait guven=0.82 stop=%0.0 hedef=%0.0 - Saatlik trend ve Fed başlıkları long yönünü destekliyor, ancak 161,227 direncine kalan mesafe bir 15 dakikalık ATR'den küçük; mevcut girişte ilk dirence kadar yeterli getiri/risk yok. Long için direncin üzerinde 15 dakikalık kapanış ve ardından bu seviyenin destek olarak korunduğunu görmek daha uygun.
--   deepseek: long guven=0.65 stop=%0.09 hedef=%0.18 - 1 saatlik trend yukarı, 15 dakikalık EMA50'ye geri çekilme sonrası yukarı dönüş; dolar güçlü. Direnç ve CPI öncesi temkinli.
-- KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=long
+- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
+-   claude: wait guven=0.40 stop=%0.0 hedef=%0.0 - 1s trend zayıf ve fiyat EMA50/EMA200 arasında sıkışmış, net bir yapı yok; ayrıca 2 saat sonra ABD TÜFE verisi var ve işlem veri öncesi hedefe ulaşamadan yüksek oynaklık riskine girer. Dolar lehine haberler short'u desteklese de teknik teyit yetersiz, beklemek daha güvenli.
+-   gpt: wait guven=0.72 stop=%0.0 hedef=%0.0 - Saatlik trend aşağı olsa da son iki saatlik kapanış toparlanıyor ve son kapanış EMA50 üzerinde; 15 dakikadaki tek aşağı dönüş kapanışı henüz güçlü teyit değil. Doları destekleyen haberlere rağmen short için 1,0866 altında kapanış ve geri testte reddedilme beklemek daha temkinli.
+-   deepseek: short guven=0.60 stop=%0.1 hedef=%0.15 - 1 saatlik trend aşağı, 15 dakikada EMA50'ye geri çekilme sonrası düşüş başladı. Fed sonrası dolar güçlü, kısa yön destekli.
+- KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short
 
 ## Golge (kagit) hesap
 
@@ -19,16 +19,16 @@ Son kontrol: **10.12.2026 14:27** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 2 / 6
-- Toplam toplanti: 49
+- Bugun toplanan: 3 / 6
+- Toplam toplanti: 50
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 49 | 5 | 12 | 32 | 0 | 6 | 11 | -1.504 |
-| gpt | 49 | 0 | 0 | 49 | 0 | 0 | 0 | 0.0 |
-| deepseek | 49 | 20 | 20 | 9 | 0 | 18 | 21 | 12.626 |
+| claude | 50 | 5 | 12 | 33 | 0 | 6 | 11 | -1.504 |
+| gpt | 50 | 0 | 0 | 50 | 0 | 0 | 0 | 0.0 |
+| deepseek | 50 | 20 | 21 | 9 | 0 | 18 | 21 | 12.626 |
 
 ## Son golge islemler
 
