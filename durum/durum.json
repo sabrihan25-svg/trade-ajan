@@ -68,7 +68,8 @@
    "rr": 2.0,
    "acilis": "2026-12-10T11:27:11.118332+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1796902200
   },
   {
    "sembol": "EURUSD",
