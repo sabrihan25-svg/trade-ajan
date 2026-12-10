@@ -1,14 +1,12 @@
 # Ajan durumu
 
-Son kontrol: **10.12.2026 18:00** (Turkiye saati)
+Son kontrol: **10.12.2026 18:05** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
--   claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - Trend ve haberler aşağı yönü destekliyor ancak fiyat EMA50'nin 60 pip altında, RSI 15dk'da 21 ve 1s'te 24 ile aşırı satımda; bu bir geri çekilme sonu değil, uzamış bir düşüşün dibinden kovalama olur. EMA'ya doğru bir tepki yükselişi sonrası short için daha iyi bir giriş beklenmeli.
--   gpt: wait guven=0.91 stop=%0.0 hedef=%0.0 - Düşüş trendi ve dolar lehine haberler short yönünü desteklese de fiyat 15dk EMA50'nin yaklaşık 5,7 ATR altında; mevcut veriler yeni tamamlanmış bir geri çekilmeyi doğrulamıyor. RSI değerleri ve sert son düşüş, hareketi kovalama riskini artırıyor; yeni geri çekilme ve aşağı dönüş teyidi beklenmeli.
--   deepseek: wait guven=0.20 stop=%0.0 hedef=%0.0 - RSI aşırı satımda ve fiyat EMA50'nin çok altında; kısa giriş için geri çekilme yok, kovalamak riskli. Taze veri sonrası piyasa aşırı uçta, beklemek daha güvenli.
-- KARAR: islem yok: uc model de 'bekle' dedi
+- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
