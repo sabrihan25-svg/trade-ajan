@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-10T13:09:12.686209+00:00",
+ "guncelleme": "2026-12-10T13:12:15.363123+00:00",
  "rapor": [
   "Islem yok: onemli ABD verisi yakin (Core CPI m/m)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0859,
+   "fiyat": 1.086,
    "trend": "asagi",
    "h1": {
     "ema50": 1.087268,
@@ -91,7 +91,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.189,
+   "fiyat": 161.185,
    "trend": "yukari",
    "h1": {
     "ema50": 160.986949,
@@ -176,7 +176,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.3015,
+   "fiyat": 1.3016,
    "trend": "asagi",
    "h1": {
     "ema50": 1.30258,
