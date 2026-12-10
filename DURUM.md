@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **10.12.2026 14:54** (Turkiye saati)
+Son kontrol: **10.12.2026 16:00** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Firsat yok, kurul toplanmadi.
+- Islem yok: onemli ABD verisi yakin (Core CPI m/m)
 
 ## Golge (kagit) hesap
 
