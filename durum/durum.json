@@ -53,23 +53,10 @@
    "short": 20,
    "bekle": 9,
    "cevapsiz": 0,
-   "kazanan": 17,
+   "kazanan": 18,
    "kaybeden": 21,
-   "toplam_R": 11.07
+   "toplam_R": 12.626
   }
  },
- "hayaletler": [
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 160.977,
-   "stop": 160.8321315,
-   "hedef": 161.202351,
-   "rr": 1.5555555555555558,
-   "acilis": "2026-12-10T05:12:34.386049+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796886900
-  }
- ]
+ "hayaletler": []
 }
