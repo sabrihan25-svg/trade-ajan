@@ -18,70 +18,45 @@
  },
  "kurul": {
   "tarih": "2026-12-10",
-  "bugun": 3,
-  "toplam": 50,
+  "bugun": 4,
+  "toplam": 51,
   "son_tetik": {
    "USDJPY:long": "2026-12-10T11:27:11.118332+00:00",
    "EURUSD:short": "2026-12-10T11:31:46.363976+00:00",
-   "GBPUSD:short": "2026-12-08T08:32:57.340579+00:00"
+   "GBPUSD:short": "2026-12-10T14:53:22.035737+00:00"
   }
  },
  "karne": {
   "claude": {
-   "toplanti": 50,
+   "toplanti": 51,
    "long": 5,
    "short": 12,
-   "bekle": 33,
+   "bekle": 34,
    "cevapsiz": 0,
    "kazanan": 6,
    "kaybeden": 11,
    "toplam_R": -1.504
   },
   "gpt": {
-   "toplanti": 50,
+   "toplanti": 51,
    "long": 0,
    "short": 0,
-   "bekle": 50,
+   "bekle": 51,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 50,
+   "toplanti": 51,
    "long": 20,
    "short": 21,
-   "bekle": 9,
+   "bekle": 10,
    "cevapsiz": 0,
-   "kazanan": 18,
-   "kaybeden": 21,
-   "toplam_R": 12.626
+   "kazanan": 19,
+   "kaybeden": 22,
+   "toplam_R": 13.126
   }
  },
- "hayaletler": [
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 161.187,
-   "stop": 161.0419425,
-   "hedef": 161.477115,
-   "rr": 2.0,
-   "acilis": "2026-12-10T11:27:11.118332+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796907600
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.0869199999999999,
-   "stop": 1.088007,
-   "hedef": 1.0852894999999998,
-   "rr": 1.4999999999999998,
-   "acilis": "2026-12-10T11:31:46.363976+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1796907600
-  }
- ]
+ "hayaletler": []
 }
