@@ -1,34 +1,31 @@
 {
- "guncelleme": "2026-12-11T03:06:36.183776+00:00",
+ "guncelleme": "2026-12-11T04:26:59.954236+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.",
+  "  claude: long guven=0.58 stop=%0.2 hedef=%0.3 - 1s trend yukarı, 15dk EMA50'den dönüş ve şahin Fed sonrası dolar gücü long yönünü destekliyor. Stop 15dk son dibin ve EMA50'nin altına (~161.32) kondu; 161.74 direnci ve müdahale riski nedeniyle güven orta.",
+  "  gpt: wait guven=0.86 stop=%0.0 hedef=%0.0 - Trend ve verilen haberler long yönünü destekliyor; ancak fiyat 161,654–161,743 direnç bölgesine çok yakın ve geri çekilme dibinin altındaki yapısal stopla direnç öncesinde yeterli getiri/risk alanı yok. Direnç üzerinde kalıcılık ve başarılı yeniden test veya desteğe daha uygun bir geri çekilme beklenmeli.",
+  "  deepseek: CEVAP YOK (AttributeError: 'NoneType' object has no attribute 'choices')",
+  "KARAR: islem yok: deepseek cevap vermedi: AttributeError: 'NoneType' object has no attribute 'choices'"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0776,
+   "fiyat": 1.0769,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.083387,
-    "ema200": 1.086534,
-    "rsi": 34.0,
-    "atr": 0.001384
+    "ema50": 1.083138,
+    "ema200": 1.086439,
+    "rsi": 33.3,
+    "atr": 0.001361
    },
    "m15": {
-    "ema50": 1.078986,
-    "rsi": 49.3,
-    "atr": 0.000504,
+    "ema50": 1.078532,
+    "rsi": 39.4,
+    "atr": 0.000436,
     "tepe": 1.0784,
-    "dip": 1.075847
+    "dip": 1.07631
    },
    "kapanislar": [
-    1.087193,
-    1.086484,
-    1.087193,
-    1.087311,
-    1.08672,
-    1.085894,
-    1.085658,
     1.086484,
     1.085069,
     1.084246,
@@ -69,7 +66,9 @@
     1.076774,
     1.076774,
     1.076542,
-    1.076542,
+    1.076658,
+    1.076774,
+    1.07631,
     1.077122,
     1.07689,
     1.077122,
@@ -81,35 +80,33 @@
     1.077819,
     1.077819,
     1.077819,
-    1.077702
+    1.077702,
+    1.07747,
+    1.077238,
+    1.077122,
+    1.077238,
+    1.07689
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.521,
+   "fiyat": 161.671,
    "trend": "yukari",
    "h1": {
-    "ema50": 161.23804,
-    "ema200": 160.685282,
-    "rsi": 58.0,
-    "atr": 0.194
+    "ema50": 161.252616,
+    "ema200": 160.694482,
+    "rsi": 60.1,
+    "atr": 0.190105
    },
    "m15": {
-    "ema50": 161.512762,
-    "rsi": 49.1,
-    "atr": 0.101095,
-    "tepe": 161.723999,
-    "dip": 161.315994
+    "ema50": 161.530437,
+    "rsi": 56.6,
+    "atr": 0.09002,
+    "tepe": 161.654007,
+    "dip": 161.365997
    },
    "kapanislar": [
-    161.132996,
-    161.195007,
-    161.151993,
-    161.141006,
-    161.162994,
-    161.210007,
-    161.199005,
     161.139999,
     161.175995,
     161.274002,
@@ -150,7 +147,9 @@
     161.524002,
     161.556,
     161.615997,
-    161.612,
+    161.580994,
+    161.563995,
+    161.613998,
     161.529007,
     161.473007,
     161.477005,
@@ -162,35 +161,37 @@
     161.557007,
     161.632004,
     161.593994,
-    161.556
+    161.556,
+    161.516006,
+    161.589005,
+    161.585999,
+    161.608002,
+    161.641998
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "long",
+    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
+   }
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2907,
+   "fiyat": 1.2901,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.29826,
-    "ema200": 1.3014,
-    "rsi": 25.4,
-    "atr": 0.001488
+    "ema50": 1.297933,
+    "ema200": 1.301285,
+    "rsi": 25.3,
+    "atr": 0.001478
    },
    "m15": {
-    "ema50": 1.293319,
-    "rsi": 36.1,
-    "atr": 0.00055,
+    "ema50": 1.29264,
+    "rsi": 29.6,
+    "atr": 0.000506,
     "tepe": 1.291906,
-    "dip": 1.290372
+    "dip": 1.29009
    },
    "kapanislar": [
-    1.302745,
-    1.301982,
-    1.302185,
-    1.302711,
-    1.302083,
-    1.30127,
-    1.301422,
     1.302575,
     1.300915,
     1.300255,
@@ -231,7 +232,9 @@
     1.291289,
     1.290822,
     1.291089,
-    1.291106,
+    1.291189,
+    1.291372,
+    1.290656,
     1.291406,
     1.290872,
     1.291306,
@@ -243,9 +246,18 @@
     1.291106,
     1.290972,
     1.290889,
-    1.290706
+    1.290706,
+    1.290689,
+    1.290572,
+    1.290389,
+    1.290306,
+    1.289807
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "seviye_kirilimi",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.2901) asagi kirildi"
+   }
   }
  ],
  "golge": {
@@ -258,14 +270,14 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 1,
-  "toplam": 54,
+  "bugun": 2,
+  "toplam": 55,
   "sinir": 6
  },
  "karne": {
   "claude": {
-   "toplanti": 54,
-   "long": 6,
+   "toplanti": 55,
+   "long": 7,
    "short": 13,
    "bekle": 35,
    "cevapsiz": 0,
@@ -274,63 +286,27 @@
    "toplam_R": -1.504
   },
   "gpt": {
-   "toplanti": 54,
+   "toplanti": 55,
    "long": 0,
    "short": 0,
-   "bekle": 54,
+   "bekle": 55,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 54,
+   "toplanti": 55,
    "long": 21,
    "short": 22,
    "bekle": 11,
-   "cevapsiz": 0,
+   "cevapsiz": 1,
    "kazanan": 19,
    "kaybeden": 22,
    "toplam_R": 13.126
   }
  },
  "son_kurullar": [
-  {
-   "zaman": "2026-12-09T07:04:46.157694+00:00",
-   "sembol": "USDJPY",
-   "firsat": "seviye_kirilimi",
-   "kod_yonu": "long",
-   "oylar": {
-    "claude": {
-     "yon": "long",
-     "guven": 0.56,
-     "stop_yuzde": 0.2,
-     "hedef_yuzde": 0.3,
-     "gecerlilik_dk": 30,
-     "gerekce": "1s trend yukarı, 15dk tepe kırılımı ve zayıflayan yen haberi uyumlu; FOMC'ye 12 saat var. RSI aşırı alımda olduğu için stop kırılım seviyesinin ve son 15dk konsolidasyonunun altına geniş kondu, güven orta.",
-     "hizmet_eden_model": "claude-fable-5-2"
-    },
-    "gpt": {
-     "yon": "wait",
-     "guven": 0.79,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "Trend ve paylaşılan dolar/yen haberleri long yönünü destekliyor; ancak iki zaman diliminde RSI 75 civarında ve kırılım, 161,19 seviyesinin yalnızca yaklaşık yarım ATR üzerinde. Yükselişi kovalamak yerine kırılan seviyenin yeniden testinde destek olarak korunduğunu görmeyi bekle.",
-     "hizmet_eden_model": "gpt-6-astra"
-    },
-    "deepseek": {
-     "yon": "wait",
-     "guven": 0.65,
-     "stop_yuzde": 0.0,
-     "hedef_yuzde": 0.0,
-     "gecerlilik_dk": 15,
-     "gerekce": "RSI 1s/15dk 75 üzerinde aşırı alımda ve kırılma henüz marjinal; Fed kararı öncesi dolar hareketi temkinli olmayı gerektiriyor. Daha iyi risk/ödül için 160.90-161.10 bölgesine geri çekilme beklenebilir.",
-     "hizmet_eden_model": "deepseek-v4-pro"
-    }
-   },
-   "sonuc": "islem yok: modeller ayni yonde degil: claude=long, gpt=wait, deepseek=wait"
-  },
   {
    "zaman": "2026-12-10T05:12:34.386049+00:00",
    "sembol": "USDJPY",
@@ -582,6 +558,36 @@
     }
    },
    "sonuc": "islem yok: modeller ayni yonde degil: claude=long, gpt=wait, deepseek=long"
+  },
+  {
+   "zaman": "2026-12-11T04:26:59.954236+00:00",
+   "sembol": "USDJPY",
+   "firsat": "geri_cekilme_bitti",
+   "kod_yonu": "long",
+   "oylar": {
+    "claude": {
+     "yon": "long",
+     "guven": 0.58,
+     "stop_yuzde": 0.2,
+     "hedef_yuzde": 0.3,
+     "gecerlilik_dk": 45,
+     "gerekce": "1s trend yukarı, 15dk EMA50'den dönüş ve şahin Fed sonrası dolar gücü long yönünü destekliyor. Stop 15dk son dibin ve EMA50'nin altına (~161.32) kondu; 161.74 direnci ve müdahale riski nedeniyle güven orta.",
+     "hizmet_eden_model": "claude-fable-5-2"
+    },
+    "gpt": {
+     "yon": "wait",
+     "guven": 0.86,
+     "stop_yuzde": 0.0,
+     "hedef_yuzde": 0.0,
+     "gecerlilik_dk": 15,
+     "gerekce": "Trend ve verilen haberler long yönünü destekliyor; ancak fiyat 161,654–161,743 direnç bölgesine çok yakın ve geri çekilme dibinin altındaki yapısal stopla direnç öncesinde yeterli getiri/risk alanı yok. Direnç üzerinde kalıcılık ve başarılı yeniden test veya desteğe daha uygun bir geri çekilme beklenmeli.",
+     "hizmet_eden_model": "gpt-6-astra"
+    },
+    "deepseek": {
+     "hata": "AttributeError: 'NoneType' object has no attribute 'choices'"
+    }
+   },
+   "sonuc": "islem yok: deepseek cevap vermedi: AttributeError: 'NoneType' object has no attribute 'choices'"
   }
  ],
  "aktif_sinyal": null,
