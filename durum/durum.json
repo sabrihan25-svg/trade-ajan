@@ -69,7 +69,7 @@
    "acilis": "2026-12-10T18:00:02.277704+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796962500
+   "son_mum_t": 1796963400
   },
   {
    "sembol": "GBPUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-10T18:00:02.277704+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796962500
+   "son_mum_t": 1796963400
   },
   {
    "sembol": "USDJPY",
@@ -93,7 +93,7 @@
    "acilis": "2026-12-11T01:01:02.036958+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1796962500
+   "son_mum_t": 1796963400
   },
   {
    "sembol": "USDJPY",
@@ -105,7 +105,7 @@
    "acilis": "2026-12-11T01:01:02.036958+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1796962500
+   "son_mum_t": 1796963400
   },
   {
    "sembol": "USDJPY",
@@ -116,7 +116,8 @@
    "rr": 1.4999999999999998,
    "acilis": "2026-12-11T04:26:59.954236+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1796963400
   }
  ]
 }
