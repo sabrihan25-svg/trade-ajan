@@ -34,8 +34,8 @@
    "bekle": 35,
    "cevapsiz": 0,
    "kazanan": 6,
-   "kaybeden": 13,
-   "toplam_R": -3.504
+   "kaybeden": 14,
+   "toplam_R": -4.504
   },
   "gpt": {
    "toplanti": 55,
@@ -58,18 +58,5 @@
    "toplam_R": 11.126
   }
  },
- "hayaletler": [
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.2931599999999999,
-   "stop": 1.2966519099999998,
-   "hedef": 1.2877281399999998,
-   "rr": 1.5555555555555554,
-   "acilis": "2026-12-10T18:00:02.277704+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1796977800
-  }
- ]
+ "hayaletler": []
 }
