@@ -1,9 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **11.12.2026 20:12** (Turkiye saati)
+Son kontrol: **11.12.2026 20:15** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
+- GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
