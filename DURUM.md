@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **11.12.2026 21:41** (Turkiye saati)
+Son kontrol: **11.12.2026 22:54** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Firsat yok, kurul toplanmadi.
+- Islem yok: Cuma aksami: hafta sonuna islem tasinmaz
 
 ## Golge (kagit) hesap
 
