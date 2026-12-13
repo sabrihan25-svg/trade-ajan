@@ -1,45 +1,25 @@
 {
- "guncelleme": "2026-12-13T05:32:46.112834+00:00",
+ "guncelleme": "2026-12-13T07:37:48.863227+00:00",
  "haber_yasaklari": [
   {
-   "baslangic": "2026-12-09T18:30:00+00:00",
-   "bitis": "2026-12-09T19:30:00+00:00",
-   "olay": "Federal Funds Rate"
+   "baslangic": "2026-12-15T13:00:00+00:00",
+   "bitis": "2026-12-15T14:00:00+00:00",
+   "olay": "Core PPI m/m"
   },
   {
-   "baslangic": "2026-12-09T18:30:00+00:00",
-   "bitis": "2026-12-09T19:30:00+00:00",
-   "olay": "FOMC Economic Projections"
+   "baslangic": "2026-12-15T13:00:00+00:00",
+   "bitis": "2026-12-15T14:00:00+00:00",
+   "olay": "PPI m/m"
   },
   {
-   "baslangic": "2026-12-09T18:30:00+00:00",
-   "bitis": "2026-12-09T19:30:00+00:00",
-   "olay": "FOMC Statement"
+   "baslangic": "2026-12-16T13:00:00+00:00",
+   "bitis": "2026-12-16T14:00:00+00:00",
+   "olay": "Core Retail Sales m/m"
   },
   {
-   "baslangic": "2026-12-09T19:00:00+00:00",
-   "bitis": "2026-12-09T20:00:00+00:00",
-   "olay": "FOMC Press Conference"
-  },
-  {
-   "baslangic": "2026-12-10T13:00:00+00:00",
-   "bitis": "2026-12-10T14:00:00+00:00",
-   "olay": "Core CPI m/m"
-  },
-  {
-   "baslangic": "2026-12-10T13:00:00+00:00",
-   "bitis": "2026-12-10T14:00:00+00:00",
-   "olay": "Core CPI y/y"
-  },
-  {
-   "baslangic": "2026-12-10T13:00:00+00:00",
-   "bitis": "2026-12-10T14:00:00+00:00",
-   "olay": "CPI m/m"
-  },
-  {
-   "baslangic": "2026-12-10T13:00:00+00:00",
-   "bitis": "2026-12-10T14:00:00+00:00",
-   "olay": "CPI y/y"
+   "baslangic": "2026-12-16T13:00:00+00:00",
+   "bitis": "2026-12-16T14:00:00+00:00",
+   "olay": "Retail Sales m/m"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T05:32:46.112834+00:00",
+ "guncelleme": "2026-12-13T07:37:48.863227+00:00",
  "rapor": [
   "Islem yok: piyasa kapali"
  ],
@@ -579,5 +579,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-14T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "CPI m/m"
+  },
+  {
+   "zaman": "2026-12-14T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "Median CPI y/y"
+  },
+  {
+   "zaman": "2026-12-14T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "Trimmed CPI y/y"
+  },
+  {
+   "zaman": "2026-12-15T07:00:00+00:00",
+   "ulke": "GBP",
+   "olay": "Unemployment Rate"
+  },
+  {
+   "zaman": "2026-12-15T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Core PPI m/m"
+  }
+ ]
 }
