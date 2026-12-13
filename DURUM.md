@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **13.12.2026 15:27** (Turkiye saati)
+Son kontrol: **13.12.2026 16:54** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429
 - Islem yok: piyasa kapali
 
 ## Golge (kagit) hesap
