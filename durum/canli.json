@@ -1,6 +1,7 @@
 {
- "guncelleme": "2026-12-13T11:04:11.497587+00:00",
+ "guncelleme": "2026-12-13T12:27:11.598566+00:00",
  "rapor": [
+  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
   "Islem yok: piyasa kapali"
  ],
  "tarama": [
@@ -96,7 +97,7 @@
     "atr": 0.151225
    },
    "m15": {
-    "ema50": 161.331563,
+    "ema50": 161.331602,
     "rsi": 55.8,
     "atr": 0.05785,
     "tepe": 161.423996,
@@ -579,31 +580,5 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": [
-  {
-   "zaman": "2026-12-14T13:30:00+00:00",
-   "ulke": "CAD",
-   "olay": "CPI m/m"
-  },
-  {
-   "zaman": "2026-12-14T13:30:00+00:00",
-   "ulke": "CAD",
-   "olay": "Median CPI y/y"
-  },
-  {
-   "zaman": "2026-12-14T13:30:00+00:00",
-   "ulke": "CAD",
-   "olay": "Trimmed CPI y/y"
-  },
-  {
-   "zaman": "2026-12-15T07:00:00+00:00",
-   "ulke": "GBP",
-   "olay": "Unemployment Rate"
-  },
-  {
-   "zaman": "2026-12-15T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "Core PPI m/m"
-  }
- ]
+ "yakin_haberler": []
 }
