@@ -1,38 +1,27 @@
 {
- "guncelleme": "2026-12-14T05:02:39.245615+00:00",
+ "guncelleme": "2026-12-14T06:54:48.778378+00:00",
  "rapor": [
-  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
-  "  gpt: wait guven=0.81 stop=%0.0 hedef=%0.0 - Saatlik trend ve dolar lehine haberler short yönünü desteklese de 15 dakikalık RSI 52,7 ve yatay fiyat yapısı geri çekilmenin bittiğini yeterince doğrulamıyor. Spread 15 dakikalık ATR'nin %23,6'sı olduğundan, 1,078283 altına kapanış ve ardından bu seviyenin altında kalıcılık görülmeden işlem açma.",
-  "  claude: short guven=0.56 stop=%0.08 hedef=%0.12 - 1s trend aşağı ve fiyat EMA50/EMA200 altında; 15dk'da EMA50'ye geri çekilme 1.0793 tepesinden reddedildi, dolar da 21 ayın zirvesine yakın güçlü duruyor. Stop 15dk tepesinin üstünde, hedef 1.0775 dibinin hemen üzerinde; Asya seansı durgun olduğu için güven orta.",
-  "  deepseek: wait guven=0.70 stop=%0.0 hedef=%0.0 - 1 saatlik trend aşağı olsa da 15 dakikalık fiyat yapısı net dönüş sinyali vermiyor, RSI nötr ve fiyat EMA50 civarında sıkışık; haber akışı dolar lehine ancak net tetikleyici yok, beklemek daha doğru.",
-  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=wait"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0787,
+   "fiyat": 1.0784,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.080889,
-    "ema200": 1.084995,
-    "rsi": 45.5,
-    "atr": 0.001087
+    "ema50": 1.080787,
+    "ema200": 1.084928,
+    "rsi": 42.5,
+    "atr": 0.001067
    },
    "m15": {
-    "ema50": 1.078966,
-    "rsi": 52.7,
-    "atr": 0.000339,
+    "ema50": 1.07886,
+    "rsi": 44.2,
+    "atr": 0.00033,
     "tepe": 1.079331,
     "dip": 1.077935
    },
    "kapanislar": [
-    1.082368,
-    1.082954,
-    1.082017,
-    1.081783,
-    1.081315,
-    1.080964,
-    1.080614,
     1.080614,
     1.080264,
     1.078981,
@@ -85,39 +74,35 @@
     1.078865,
     1.079214,
     1.078981,
-    1.078865
+    1.078865,
+    1.078865,
+    1.078981,
+    1.078749,
+    1.078283,
+    1.078283,
+    1.078283,
+    1.0784
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.413,
+   "fiyat": 161.591,
    "trend": "yukari",
    "h1": {
-    "ema50": 161.30417,
-    "ema200": 160.825691,
-    "rsi": 53.6,
-    "atr": 0.141162
+    "ema50": 161.314516,
+    "ema200": 160.833078,
+    "rsi": 63.2,
+    "atr": 0.144936
    },
    "m15": {
-    "ema50": 161.370104,
-    "rsi": 52.2,
-    "atr": 0.062836,
-    "tepe": 161.503006,
+    "ema50": 161.409594,
+    "rsi": 69.8,
+    "atr": 0.061781,
+    "tepe": 161.604996,
     "dip": 161.322006
    },
    "kapanislar": [
-    161.195007,
-    161.134995,
-    161.134003,
-    161.179001,
-    161.201004,
-    161.238998,
-    161.199005,
     161.173004,
     161.145996,
     161.141998,
@@ -170,35 +155,35 @@
     161.431,
     161.386002,
     161.395004,
-    161.403
+    161.403,
+    161.414001,
+    161.436996,
+    161.503998,
+    161.567993,
+    161.584,
+    161.595001,
+    161.585007
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.292,
+   "fiyat": 1.2914,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.294564,
-    "ema200": 1.299447,
-    "rsi": 45.1,
-    "atr": 0.001189
+    "ema50": 1.294441,
+    "ema200": 1.299367,
+    "rsi": 42.6,
+    "atr": 0.001175
    },
    "m15": {
-    "ema50": 1.291904,
-    "rsi": 56.9,
-    "atr": 0.000371,
-    "tepe": 1.29224,
+    "ema50": 1.291836,
+    "rsi": 47.9,
+    "atr": 0.000397,
+    "tepe": 1.292324,
     "dip": 1.290606
    },
    "kapanislar": [
-    1.295572,
-    1.296395,
-    1.295488,
-    1.295286,
-    1.294649,
-    1.2948,
-    1.294147,
     1.29423,
     1.293594,
     1.292307,
@@ -251,7 +236,14 @@
     1.291739,
     1.292123,
     1.29209,
-    1.291973
+    1.291973,
+    1.292107,
+    1.29224,
+    1.29204,
+    1.291439,
+    1.291206,
+    1.291056,
+    1.291489
    ],
    "firsat": null
   }
