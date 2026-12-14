@@ -1,16 +1,13 @@
 {
- "guncelleme": "2026-12-14T15:30:11.003836+00:00",
+ "guncelleme": "2026-12-14T15:34:14.857309+00:00",
  "rapor": [
-  "FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.2861) asagi kirildi. Kurul toplaniyor.",
-  "  claude: short guven=0.57 stop=%0.23 hedef=%0.36 - 1s ve 15dk trend aşağı, 20 mumluk dip kırıldı ve dolar 21 ayın zirvesine yakın güçlü; yön, yapı ve haber uyumlu. 1s RSI aşırı satımda ve kırılım henüz sığ olduğu için stopu son 15dk tepesi 1.2888'in üzerine geniş koyuyorum.",
-  "  gpt: wait guven=0.83 stop=%0.0 hedef=%0.0 - Ana trend aşağı olsa da 1,286141 altındaki kırılım mesafesi spread'den küçük; saatlik RSI 28,7 iken tepki yükselişi riski var. Doları destekleyen başlıklara rağmen satış için kırılan seviyenin yeniden testinde direnç olarak çalışmasını veya aşağı yönlü devam teyidini bekle.",
-  "  deepseek: short guven=0.65 stop=%0.27 hedef=%0.42 - 1 saat ve 15 dk trend aşağı, 15 dk 20'lik dip kırıldı. Dolar güçlü, fiyat yapısı destekliyor; stop son 20 tepesinin üzerine konularak kısa pozisyon alınabilir.",
-  "KARAR: islem yok: modeller ayni yonde degil: claude=short, gpt=wait, deepseek=short"
+  "GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi",
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0749,
+   "fiyat": 1.0753,
    "trend": "asagi",
    "h1": {
     "ema50": 1.079461,
@@ -91,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.887,
+   "fiyat": 161.859,
    "trend": "yukari",
    "h1": {
     "ema50": 161.465149,
@@ -172,7 +169,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2859,
+   "fiyat": 1.2865,
    "trend": "asagi",
    "h1": {
     "ema50": 1.29264,
@@ -181,8 +178,8 @@
     "atr": 0.001442
    },
    "m15": {
-    "ema50": 1.28903,
-    "rsi": 34.3,
+    "ema50": 1.289027,
+    "rsi": 33.9,
     "atr": 0.000771,
     "tepe": 1.289441,
     "dip": 1.286141
@@ -247,7 +244,7 @@
     1.287051,
     1.286488,
     1.28672,
-    1.286025
+    1.285942
    ],
    "firsat": {
     "tur": "seviye_kirilimi",

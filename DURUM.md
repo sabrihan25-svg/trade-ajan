@@ -1,14 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **14.12.2026 18:30** (Turkiye saati)
+Son kontrol: **14.12.2026 18:34** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.2861) asagi kirildi. Kurul toplaniyor.
--   claude: short guven=0.57 stop=%0.23 hedef=%0.36 - 1s ve 15dk trend aşağı, 20 mumluk dip kırıldı ve dolar 21 ayın zirvesine yakın güçlü; yön, yapı ve haber uyumlu. 1s RSI aşırı satımda ve kırılım henüz sığ olduğu için stopu son 15dk tepesi 1.2888'in üzerine geniş koyuyorum.
--   gpt: wait guven=0.83 stop=%0.0 hedef=%0.0 - Ana trend aşağı olsa da 1,286141 altındaki kırılım mesafesi spread'den küçük; saatlik RSI 28,7 iken tepki yükselişi riski var. Doları destekleyen başlıklara rağmen satış için kırılan seviyenin yeniden testinde direnç olarak çalışmasını veya aşağı yönlü devam teyidini bekle.
--   deepseek: short guven=0.65 stop=%0.27 hedef=%0.42 - 1 saat ve 15 dk trend aşağı, 15 dk 20'lik dip kırıldı. Dolar güçlü, fiyat yapısı destekliyor; stop son 20 tepesinin üzerine konularak kısa pozisyon alınabilir.
-- KARAR: islem yok: modeller ayni yonde degil: claude=short, gpt=wait, deepseek=short
+- GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
