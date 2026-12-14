@@ -1,14 +1,15 @@
 # Ajan durumu
 
-Son kontrol: **14.12.2026 12:25** (Turkiye saati)
+Son kontrol: **14.12.2026 12:29** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
--   gpt: wait guven=0.87 stop=%0.0 hedef=%0.0 - Saatlik düşüş trendi ve doların güçlü olduğuna ilişkin başlıklar short yönünü desteklese de fiyat 15dk EMA50'nin yaklaşık 3,8 ATR altında; mevcut seviyeden satış düşüşü kovalamak olur. RSI 30,7 iken verilen kapanışlar yeni bir EMA50 geri çekilmesinin tamamlandığını doğrulamıyor; daha elverişli bir geri çekilme ve aşağı dönüş teyidi beklenmeli.
--   claude: short guven=0.57 stop=%0.19 hedef=%0.29 - 1s ve 15dk trend aşağı, fiyat 1.0783-1.0790 sıkışmasını aşağı kırıp yeni dip yaptı ve dolar 21 ayın zirvesine yakın güçlü; yapı ve haberler short yönünde uyuşuyor. Stop, kırılan bölgenin ve 15dk EMA50'nin üzerinde (~1.0786); 15dk RSI 30.7 ile tepki riski olduğu için güven orta.
--   deepseek: short guven=0.60 stop=%0.28 hedef=%0.45 - 1 saatlik trend aşağı, 15 dakikalık grafikte EMA50'ye geri çekilme satışla reddedildi; doların güçlü seyrettiği haber akışı kısa yönlü işlemi destekliyor.
-- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=short
+- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da son 20 mumun tepesi (161.8) yukari kirildi. Kurul toplaniyor.
+-   claude: wait guven=0.60 stop=%0.0 hedef=%0.0 - Trend ve dolar haberleri yukarı yönlü olsa da 15dk RSI 86 ve 1s RSI 72 ile fiyat aşırı uzamış, EMA50'nin çok üzerinde kovalamak riskli. Merkez bankası haftası ve 162 civarı müdahale riski varken 161.65-161.70 bölgesine geri çekilme beklemek daha güvenli.
+-   gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik trend yukarı olsa da 15 dakikalık RSI 86,1 ve spread ATR'nin yaklaşık %20'si; 161,80 kırılımını şimdi kovalamak yerine seviyenin yeniden testinde tutunma beklemek daha uygun. Haberler genel dolar gücünü destekliyor ancak boş takvim önemli veri riskinin olmadığını doğrulamıyor.
+-   deepseek: long guven=0.60 stop=%0.061 hedef=%0.12 - 15dk seviye kırılımı ve 1 saatlik yukarı trend ile uyumlu; dolar güçlü. RSI aşırı alımda olsa da momentum sürebilir, stop kırılım seviyesi altına konuldu.
+- KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=long
 
 ## Golge (kagit) hesap
 
@@ -19,16 +20,16 @@ Son kontrol: **14.12.2026 12:25** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 2 / 6
-- Toplam toplanti: 59
+- Bugun toplanan: 3 / 6
+- Toplam toplanti: 60
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 59 | 7 | 17 | 35 | 0 | 9 | 14 | -2.536 |
-| gpt | 59 | 0 | 0 | 59 | 0 | 0 | 0 | 0.0 |
-| deepseek | 59 | 21 | 25 | 12 | 1 | 21 | 24 | 11.618 |
+| claude | 60 | 7 | 17 | 36 | 0 | 9 | 14 | -2.536 |
+| gpt | 60 | 0 | 0 | 60 | 0 | 0 | 0 | 0.0 |
+| deepseek | 60 | 22 | 25 | 12 | 1 | 21 | 24 | 11.618 |
 
 ## Son golge islemler
 
