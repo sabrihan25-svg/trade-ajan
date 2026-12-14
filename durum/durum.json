@@ -18,19 +18,19 @@
  },
  "kurul": {
   "tarih": "2026-12-14",
-  "bugun": 3,
-  "toplam": 60,
+  "bugun": 4,
+  "toplam": 61,
   "son_tetik": {
    "USDJPY:long": "2026-12-14T09:29:59.029612+00:00",
    "EURUSD:short": "2026-12-14T09:25:50.247722+00:00",
-   "GBPUSD:short": "2026-12-11T15:08:50.804857+00:00"
+   "GBPUSD:short": "2026-12-14T11:47:50.330393+00:00"
   }
  },
  "karne": {
   "claude": {
-   "toplanti": 60,
+   "toplanti": 61,
    "long": 7,
-   "short": 17,
+   "short": 18,
    "bekle": 36,
    "cevapsiz": 0,
    "kazanan": 9,
@@ -38,19 +38,19 @@
    "toplam_R": -2.536
   },
   "gpt": {
-   "toplanti": 60,
+   "toplanti": 61,
    "long": 0,
    "short": 0,
-   "bekle": 60,
+   "bekle": 61,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 60,
+   "toplanti": 61,
    "long": 22,
-   "short": 25,
+   "short": 26,
    "bekle": 12,
    "cevapsiz": 1,
    "kazanan": 21,
@@ -69,7 +69,7 @@
    "acilis": "2026-12-14T09:25:50.247722+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797246900
+   "son_mum_t": 1797247800
   },
   {
    "sembol": "EURUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-14T09:25:50.247722+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797246900
+   "son_mum_t": 1797247800
   },
   {
    "sembol": "USDJPY",
@@ -93,7 +93,29 @@
    "acilis": "2026-12-14T09:29:59.029612+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797246900
+   "son_mum_t": 1797247800
+  },
+  {
+   "sembol": "GBPUSD",
+   "yon": "short",
+   "giris": 1.28726,
+   "stop": 1.28906236,
+   "hedef": 1.28442772,
+   "rr": 1.5714285714285714,
+   "acilis": "2026-12-14T11:47:50.330393+00:00",
+   "kaynak": "hayalet",
+   "model": "claude"
+  },
+  {
+   "sembol": "GBPUSD",
+   "yon": "short",
+   "giris": 1.28726,
+   "stop": 1.28880488,
+   "hedef": 1.2846852,
+   "rr": 1.6666666666666667,
+   "acilis": "2026-12-14T11:47:50.330393+00:00",
+   "kaynak": "hayalet",
+   "model": "deepseek"
   }
  ]
 }
