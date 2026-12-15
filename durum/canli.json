@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-15T09:43:02.799158+00:00",
+ "guncelleme": "2026-12-15T09:46:05.557961+00:00",
  "rapor": [
   "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0732,
+   "fiyat": 1.0735,
    "trend": "asagi",
    "h1": {
     "ema50": 1.07677,
@@ -15,14 +15,13 @@
     "atr": 0.000824
    },
    "m15": {
-    "ema50": 1.074191,
+    "ema50": 1.07416,
     "rsi": 41.3,
-    "atr": 0.000437,
+    "atr": 0.000438,
     "tepe": 1.074691,
     "dip": 1.072846
    },
    "kapanislar": [
-    1.074576,
     1.074691,
     1.074807,
     1.07446,
@@ -81,17 +80,14 @@
     1.074691,
     1.074229,
     1.073998,
+    1.073422,
     1.073422
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.82,
+   "fiyat": 161.813,
    "trend": "yukari",
    "h1": {
     "ema50": 161.638836,
@@ -100,14 +96,13 @@
     "atr": 0.130412
    },
    "m15": {
-    "ema50": 161.813089,
-    "rsi": 53.2,
-    "atr": 0.063315,
+    "ema50": 161.813791,
+    "rsi": 51.0,
+    "atr": 0.063078,
     "tepe": 162.016998,
-    "dip": 161.740997
+    "dip": 161.748001
    },
    "kapanislar": [
-    161.824997,
     161.787994,
     161.778,
     161.809998,
@@ -166,17 +161,14 @@
     161.796005,
     161.800003,
     161.824005,
-    161.845001
+    161.845001,
+    161.830994
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "long",
-    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2822,
+   "fiyat": 1.2826,
    "trend": "asagi",
    "h1": {
     "ema50": 1.288413,
@@ -185,14 +177,13 @@
     "atr": 0.001186
    },
    "m15": {
-    "ema50": 1.284298,
-    "rsi": 34.9,
-    "atr": 0.000629,
+    "ema50": 1.284231,
+    "rsi": 38.3,
+    "atr": 0.000626,
     "tepe": 1.284852,
     "dip": 1.281608
    },
    "kapanislar": [
-    1.284835,
     1.285116,
     1.285033,
     1.284852,
@@ -251,13 +242,10 @@
     1.284389,
     1.283598,
     1.283186,
-    1.282331
+    1.282331,
+    1.282594
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   }
  ],
  "golge": {
