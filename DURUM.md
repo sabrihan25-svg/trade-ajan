@@ -1,10 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **15.12.2026 10:12** (Turkiye saati)
+Son kontrol: **15.12.2026 10:15** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
@@ -25,7 +26,7 @@ Son kontrol: **15.12.2026 10:12** (Turkiye saati)
 |---|---|---|---|---|---|---|---|---|
 | claude | 67 | 8 | 20 | 39 | 0 | 10 | 15 | -2.01 |
 | gpt | 67 | 0 | 0 | 67 | 0 | 0 | 0 | 0.0 |
-| deepseek | 67 | 25 | 29 | 12 | 1 | 22 | 26 | 11.118 |
+| deepseek | 67 | 25 | 29 | 12 | 1 | 23 | 26 | 12.707 |
 
 ## Son golge islemler
 
