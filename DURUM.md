@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **15.12.2026 16:23** (Turkiye saati)
+Son kontrol: **15.12.2026 17:44** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: onemli ABD verisi yakin (Core PPI m/m)
+- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
 
 ## Golge (kagit) hesap
 
