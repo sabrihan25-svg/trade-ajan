@@ -69,7 +69,7 @@
    "acilis": "2026-12-14T09:25:50.247722+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797318000
+   "son_mum_t": 1797318900
   },
   {
    "sembol": "GBPUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-14T15:30:11.003836+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797318000
+   "son_mum_t": 1797318900
   },
   {
    "sembol": "GBPUSD",
@@ -93,7 +93,7 @@
    "acilis": "2026-12-14T15:30:11.003836+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797318000
+   "son_mum_t": 1797318900
   },
   {
    "sembol": "USDJPY",
@@ -105,7 +105,7 @@
    "acilis": "2026-12-14T18:50:13.532605+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797318000
+   "son_mum_t": 1797318900
   },
   {
    "sembol": "EURUSD",
@@ -117,7 +117,7 @@
    "acilis": "2026-12-15T03:06:48.570858+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797318000
+   "son_mum_t": 1797318900
   },
   {
    "sembol": "USDJPY",
@@ -129,7 +129,7 @@
    "acilis": "2026-12-15T05:17:04.111978+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797318000
+   "son_mum_t": 1797318900
   },
   {
    "sembol": "GBPUSD",
@@ -140,7 +140,8 @@
    "rr": 1.5833333333333335,
    "acilis": "2026-12-15T07:08:14.296329+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1797318900
   },
   {
    "sembol": "GBPUSD",
@@ -151,7 +152,8 @@
    "rr": 1.5957446808510638,
    "acilis": "2026-12-15T07:08:14.296329+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1797318900
   }
  ]
 }
