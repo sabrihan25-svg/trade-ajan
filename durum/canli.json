@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T00:08:19.991026+00:00",
+ "guncelleme": "2026-12-15T00:11:34.143452+00:00",
  "rapor": [
   "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
   "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
@@ -88,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.812,
+   "fiyat": 161.801,
    "trend": "yukari",
    "h1": {
     "ema50": 161.563566,
