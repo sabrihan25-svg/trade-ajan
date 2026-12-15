@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T13:10:27.266804+00:00",
+ "guncelleme": "2026-12-15T13:13:29.367374+00:00",
  "rapor": [
   "Islem yok: onemli ABD verisi yakin (Core PPI m/m)"
  ],
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.039,
+   "fiyat": 162.057,
    "trend": "yukari",
    "h1": {
     "ema50": 161.681765,
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2826,
+   "fiyat": 1.2825,
    "trend": "asagi",
    "h1": {
     "ema50": 1.287619,
