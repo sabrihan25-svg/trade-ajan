@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T11:28:29.434069+00:00",
+ "guncelleme": "2026-12-15T11:31:43.722250+00:00",
  "rapor": [
   "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
   "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
@@ -16,14 +16,13 @@
     "atr": 0.000836
    },
    "m15": {
-    "ema50": 1.074225,
-    "rsi": 55.7,
-    "atr": 0.000456,
+    "ema50": 1.074216,
+    "rsi": 48.6,
+    "atr": 0.000457,
     "tepe": 1.074807,
-    "dip": 1.072846
+    "dip": 1.072961
    },
    "kapanislar": [
-    1.074691,
     1.074691,
     1.074691,
     1.07446,
@@ -82,13 +81,18 @@
     1.07446,
     1.074691,
     1.074345,
-    1.07446
+    1.07446,
+    1.073998
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.913,
+   "fiyat": 161.926,
    "trend": "yukari",
    "h1": {
     "ema50": 161.656502,
@@ -97,14 +101,13 @@
     "atr": 0.124712
    },
    "m15": {
-    "ema50": 161.826362,
-    "rsi": 56.8,
-    "atr": 0.059572,
+    "ema50": 161.829681,
+    "rsi": 59.9,
+    "atr": 0.058388,
     "tepe": 162.016998,
     "dip": 161.761002
    },
    "kapanislar": [
-    161.807999,
     161.832001,
     161.757996,
     161.759995,
@@ -163,7 +166,8 @@
     161.869995,
     161.845001,
     161.873001,
-    161.886002
+    161.886002,
+    161.910995
    ],
    "firsat": {
     "tur": "geri_cekilme_bitti",
@@ -182,14 +186,13 @@
     "atr": 0.001259
    },
    "m15": {
-    "ema50": 1.284141,
-    "rsi": 44.5,
-    "atr": 0.00066,
+    "ema50": 1.284082,
+    "rsi": 40.2,
+    "atr": 0.000657,
     "tepe": 1.284852,
     "dip": 1.281608
    },
    "kapanislar": [
-    1.284951,
     1.284736,
     1.284554,
     1.284439,
@@ -248,7 +251,8 @@
     1.284192,
     1.283631,
     1.283631,
-    1.28317
+    1.28317,
+    1.282627
    ],
    "firsat": {
     "tur": "geri_cekilme_bitti",
