@@ -1,14 +1,13 @@
 {
- "guncelleme": "2026-12-15T07:18:37.227138+00:00",
+ "guncelleme": "2026-12-15T07:21:39.254106+00:00",
  "rapor": [
-  "USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
-  "GBPUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi",
-  "Firsat yok, kurul toplanmadi."
+  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
+  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0737,
+   "fiyat": 1.0738,
    "trend": "asagi",
    "h1": {
     "ema50": 1.077006,
@@ -89,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.88,
+   "fiyat": 161.865,
    "trend": "yukari",
    "h1": {
     "ema50": 161.623492,
@@ -174,7 +173,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2829,
+   "fiyat": 1.2828,
    "trend": "asagi",
    "h1": {
     "ema50": 1.288839,
@@ -595,31 +594,5 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": [
-  {
-   "zaman": "2026-12-15T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "Core PPI m/m"
-  },
-  {
-   "zaman": "2026-12-15T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "PPI m/m"
-  },
-  {
-   "zaman": "2026-12-16T07:00:00+00:00",
-   "ulke": "GBP",
-   "olay": "CPI y/y"
-  },
-  {
-   "zaman": "2026-12-16T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "Core Retail Sales m/m"
-  },
-  {
-   "zaman": "2026-12-16T13:30:00+00:00",
-   "ulke": "USD",
-   "olay": "Retail Sales m/m"
-  }
- ]
+ "yakin_haberler": []
 }
