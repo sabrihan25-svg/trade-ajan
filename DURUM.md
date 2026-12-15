@@ -1,11 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **15.12.2026 16:07** (Turkiye saati)
+Son kontrol: **15.12.2026 16:10** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429
-- Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)
+- Islem yok: onemli ABD verisi yakin (Core PPI m/m)
 
 ## Golge (kagit) hesap
 
