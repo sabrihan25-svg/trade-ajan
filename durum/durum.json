@@ -54,8 +54,8 @@
    "bekle": 12,
    "cevapsiz": 1,
    "kazanan": 24,
-   "kaybeden": 29,
-   "toplam_R": 11.263
+   "kaybeden": 30,
+   "toplam_R": 10.263
   }
  },
  "hayaletler": [
@@ -69,7 +69,7 @@
    "acilis": "2026-12-14T09:25:50.247722+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797355800
+   "son_mum_t": 1797356700
   },
   {
    "sembol": "GBPUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-14T15:30:11.003836+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797355800
+   "son_mum_t": 1797356700
   },
   {
    "sembol": "GBPUSD",
@@ -93,7 +93,7 @@
    "acilis": "2026-12-14T15:30:11.003836+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797355800
+   "son_mum_t": 1797356700
   },
   {
    "sembol": "USDJPY",
@@ -105,19 +105,7 @@
    "acilis": "2026-12-15T05:17:04.111978+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797355800
-  },
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 161.848,
-   "stop": 161.68616400000002,
-   "hedef": 162.25259000000003,
-   "rr": 2.5,
-   "acilis": "2026-12-15T09:36:01.011228+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1797355800
+   "son_mum_t": 1797356700
   }
  ]
 }
