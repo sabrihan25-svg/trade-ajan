@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T20:40:55.395833+00:00",
+ "guncelleme": "2026-12-16T20:43:57.540867+00:00",
  "rapor": [
   "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.2,
+   "fiyat": 162.21,
    "trend": "yukari",
    "h1": {
     "ema50": 161.911191,
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.276,
+   "fiyat": 1.2761,
    "trend": "asagi",
    "h1": {
     "ema50": 1.281473,
