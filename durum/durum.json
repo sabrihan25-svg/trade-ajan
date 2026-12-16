@@ -18,39 +18,39 @@
  },
  "kurul": {
   "tarih": "2026-12-16",
-  "bugun": 1,
-  "toplam": 70,
+  "bugun": 2,
+  "toplam": 71,
   "son_tetik": {
    "USDJPY:long": "2026-12-15T09:36:01.011228+00:00",
-   "EURUSD:short": "2026-12-15T09:32:01.111718+00:00",
+   "EURUSD:short": "2026-12-16T02:31:09.673408+00:00",
    "GBPUSD:short": "2026-12-16T01:36:43.758588+00:00"
   }
  },
  "karne": {
   "claude": {
-   "toplanti": 70,
+   "toplanti": 71,
    "long": 8,
    "short": 21,
-   "bekle": 41,
+   "bekle": 42,
    "cevapsiz": 0,
    "kazanan": 10,
    "kaybeden": 17,
    "toplam_R": -4.01
   },
   "gpt": {
-   "toplanti": 70,
+   "toplanti": 71,
    "long": 0,
    "short": 0,
-   "bekle": 70,
+   "bekle": 71,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 70,
+   "toplanti": 71,
    "long": 26,
-   "short": 31,
+   "short": 32,
    "bekle": 12,
    "cevapsiz": 1,
    "kazanan": 24,
@@ -69,7 +69,7 @@
    "acilis": "2026-12-14T09:25:50.247722+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797385500
+   "son_mum_t": 1797387300
   },
   {
    "sembol": "GBPUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-14T15:30:11.003836+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797385500
+   "son_mum_t": 1797387300
   },
   {
    "sembol": "GBPUSD",
@@ -93,7 +93,7 @@
    "acilis": "2026-12-14T15:30:11.003836+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797385500
+   "son_mum_t": 1797387300
   },
   {
    "sembol": "USDJPY",
@@ -105,7 +105,7 @@
    "acilis": "2026-12-15T05:17:04.111978+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797385500
+   "son_mum_t": 1797387300
   },
   {
    "sembol": "GBPUSD",
@@ -117,7 +117,18 @@
    "acilis": "2026-12-16T01:36:43.758588+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797385500
+   "son_mum_t": 1797387300
+  },
+  {
+   "sembol": "EURUSD",
+   "yon": "short",
+   "giris": 1.07462,
+   "stop": 1.0763395199999999,
+   "hedef": 1.07118096,
+   "rr": 2.0,
+   "acilis": "2026-12-16T02:31:09.673408+00:00",
+   "kaynak": "hayalet",
+   "model": "deepseek"
   }
  ]
 }
