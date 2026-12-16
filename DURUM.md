@@ -1,14 +1,15 @@
 # Ajan durumu
 
-Son kontrol: **16.12.2026 05:31** (Turkiye saati)
+Son kontrol: **16.12.2026 05:35** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
--   gpt: wait guven=0.88 stop=%0.0 hedef=%0.0 - Saatlik trend aşağı olsa da 15 dakikalık fiyat EMA50'nin yaklaşık 3,6 ATR altında ve RSI 24,6; mevcut seviyeden short açmak sert düşüşü kovalamak olur. Haberler dolar lehine net teyit vermediğinden, kırılan 1,074922 seviyesine geri test ve aşağı yönlü reddedilme beklemek daha uygun.
--   claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - 1s trend aşağı olsa da 15dk'da fiyat son iki mumda sert düşüp EMA50'den uzaklaştı ve RSI 24.6 ile aşırı satımda; buradan short açmak hareketi kovalamak olur. Mantıklı stop 1.0765 üstünde kalırken 1.5 katı hedef 1s dibinin (1.0728) altına düşüyor, Asya seansının düşük likiditesinde risk/ödül zayıf; EMA50'ye yeni bir geri çekilme bekliyorum.
--   deepseek: short guven=0.60 stop=%0.16 hedef=%0.32 - 1 saatlik trend aşağı, 15 dk'da EMA50'ye çekilme sonrası düşüş sürüyor. Stop, çekilme zirvesi 1.0764 üzerinde.
-- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=wait, deepseek=short
+- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.
+-   claude: wait guven=0.30 stop=%0.0 hedef=%0.0 - 1s kapanış EMA50 altında, RSI 45 ve fiyat dar bir yatay bantta; trend onayı zayıf ve dolar rallisi durmuş durumda. BoJ kararı haftasında 161.99-162.14 direnci hemen üstte, risk/ödül yetersiz olduğundan beklemek daha doğru.
+-   gpt: wait guven=0.81 stop=%0.0 hedef=%0.0 - Saatlik kapanış EMA50 altında ve RSI 44,8; 15 dakikada EMA50 üzerine dönüş henüz güçlü bir trend devamı teyidi vermiyor. Karışık ABD enflasyon haberleri de long yönünü net desteklemediğinden, 161,829 üzerindeki 15 dakikalık kapanışla yapının güçlenmesini beklemek daha uygun.
+-   deepseek: long guven=0.55 stop=%0.09 hedef=%0.18 - 1s trend yukari ve 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu olusmus. Stop son dip altina, hedef son tepe bolgesine yerlestirilmistir.
+- KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=long
 
 ## Golge (kagit) hesap
 
@@ -19,16 +20,16 @@ Son kontrol: **16.12.2026 05:31** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 2 / 6
-- Toplam toplanti: 71
+- Bugun toplanan: 3 / 6
+- Toplam toplanti: 72
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 71 | 8 | 21 | 42 | 0 | 10 | 17 | -4.01 |
-| gpt | 71 | 0 | 0 | 71 | 0 | 0 | 0 | 0.0 |
-| deepseek | 71 | 26 | 32 | 12 | 1 | 24 | 30 | 10.263 |
+| claude | 72 | 8 | 21 | 43 | 0 | 10 | 17 | -4.01 |
+| gpt | 72 | 0 | 0 | 72 | 0 | 0 | 0 | 0.0 |
+| deepseek | 72 | 27 | 32 | 12 | 1 | 24 | 30 | 10.263 |
 
 ## Son golge islemler
 
