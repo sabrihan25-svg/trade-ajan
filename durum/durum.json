@@ -33,9 +33,9 @@
    "short": 21,
    "bekle": 44,
    "cevapsiz": 0,
-   "kazanan": 10,
+   "kazanan": 11,
    "kaybeden": 17,
-   "toplam_R": -4.01
+   "toplam_R": -2.445
   },
   "gpt": {
    "toplanti": 73,
@@ -53,9 +53,9 @@
    "short": 32,
    "bekle": 13,
    "cevapsiz": 1,
-   "kazanan": 24,
+   "kazanan": 26,
    "kaybeden": 30,
-   "toplam_R": 10.263
+   "toplam_R": 13.381
   }
  },
  "hayaletler": [
@@ -69,31 +69,7 @@
    "acilis": "2026-12-14T09:25:50.247722+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797400800
-  },
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.28576,
-   "stop": 1.28871757,
-   "hedef": 1.28113076,
-   "rr": 1.5652173913043477,
-   "acilis": "2026-12-14T15:30:11.003836+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1797400800
-  },
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.28576,
-   "stop": 1.28923193,
-   "hedef": 1.28035922,
-   "rr": 1.5555555555555554,
-   "acilis": "2026-12-14T15:30:11.003836+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1797400800
+   "son_mum_t": 1797404400
   },
   {
    "sembol": "USDJPY",
@@ -105,19 +81,7 @@
    "acilis": "2026-12-15T05:17:04.111978+00:00",
    "kaynak": "hayalet",
    "model": "claude",
-   "son_mum_t": 1797400800
-  },
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.28326,
-   "stop": 1.2853134400000001,
-   "hedef": 1.2800515000000001,
-   "rr": 1.5625,
-   "acilis": "2026-12-16T01:36:43.758588+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1797400800
+   "son_mum_t": 1797404400
   },
   {
    "sembol": "EURUSD",
@@ -129,7 +93,7 @@
    "acilis": "2026-12-16T02:31:09.673408+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797400800
+   "son_mum_t": 1797404400
   },
   {
    "sembol": "USDJPY",
@@ -141,7 +105,7 @@
    "acilis": "2026-12-16T02:35:29.150041+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797400800
+   "son_mum_t": 1797404400
   }
  ]
 }
