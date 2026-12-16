@@ -34,8 +34,8 @@
    "bekle": 45,
    "cevapsiz": 0,
    "kazanan": 12,
-   "kaybeden": 17,
-   "toplam_R": -0.907
+   "kaybeden": 18,
+   "toplam_R": -1.907
   },
   "gpt": {
    "toplanti": 75,
@@ -58,18 +58,5 @@
    "toplam_R": 17.988
   }
  },
- "hayaletler": [
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 162.168,
-   "stop": 161.84368800000001,
-   "hedef": 162.654468,
-   "rr": 1.4999999999999998,
-   "acilis": "2026-12-16T08:22:41.930014+00:00",
-   "kaynak": "hayalet",
-   "model": "claude",
-   "son_mum_t": 1797430500
-  }
- ]
+ "hayaletler": []
 }
