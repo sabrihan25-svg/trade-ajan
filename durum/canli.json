@@ -1,13 +1,12 @@
 {
- "guncelleme": "2026-12-16T15:32:48.406499+00:00",
+ "guncelleme": "2026-12-16T15:36:02.932645+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0695,
+   "fiyat": 1.0692,
    "trend": "asagi",
    "h1": {
     "ema50": 1.074809,
@@ -92,7 +91,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.052,
+   "fiyat": 162.048,
    "trend": "yukari",
    "h1": {
     "ema50": 161.845655,
@@ -177,7 +176,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2765,
+   "fiyat": 1.2761,
    "trend": "asagi",
    "h1": {
     "ema50": 1.283076,
@@ -594,5 +593,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-16T21:45:00+00:00",
+   "ulke": "NZD",
+   "olay": "GDP q/q"
+  },
+  {
+   "zaman": "2026-12-17T00:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "Employment Change"
+  },
+  {
+   "zaman": "2026-12-17T00:30:00+00:00",
+   "ulke": "AUD",
+   "olay": "Unemployment Rate"
+  },
+  {
+   "zaman": "2026-12-17T12:00:00+00:00",
+   "ulke": "GBP",
+   "olay": "Monetary Policy Summary"
+  },
+  {
+   "zaman": "2026-12-17T12:00:00+00:00",
+   "ulke": "GBP",
+   "olay": "MPC Official Bank Rate Votes"
+  }
+ ]
 }
