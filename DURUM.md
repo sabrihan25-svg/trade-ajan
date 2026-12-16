@@ -1,14 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **16.12.2026 11:30** (Turkiye saati)
+Son kontrol: **16.12.2026 11:34** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.0734) asagi kirildi. Kurul toplaniyor.
--   claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - Trend aşağı ama kırılım tam Alman PMI açıklanma anında geldi, 15dk RSI 27 ile aşırı satımda ve 1s dibi 1.0728 hemen altta; hedef alanı dar. Veri sonrası geri çekilme ya da 1.0728 altında net kapanış görmeden satışa girmek gereksiz risk.
--   gpt: wait guven=0.90 stop=%0.0 hedef=%0.0 - Trend aşağı olsa da 15dk RSI 27,4 ve yakın 1,072846 desteği, kırılımı hemen short ile takip etmenin risk/getirisini zayıflatıyor. Alman PMI açıklaması şu ana denk geliyor ve sonuçlar pakette yok; veri sonrası fiyatın sakinleşmesini ve kırılan 1,073422 seviyesinin direnç olarak teyidini bekle.
--   deepseek: wait guven=0.15 stop=%0.0 hedef=%0.0 - 15dk RSI 27.4 aşırı satımda ve fiyat 1 saatlik dip desteğine çok yakın; ayrıca Alman PMI verisi tam şu anda açıklanıyor, belirsizlik yüksek.
-- KARAR: islem yok: uc model de 'bekle' dedi
+- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
 
 ## Golge (kagit) hesap
 

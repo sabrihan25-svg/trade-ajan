@@ -1,16 +1,12 @@
 {
- "guncelleme": "2026-12-16T08:30:14.871639+00:00",
+ "guncelleme": "2026-12-16T08:34:39.616284+00:00",
  "rapor": [
-  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da son 20 mumun dibi (1.0734) asagi kirildi. Kurul toplaniyor.",
-  "  claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - Trend aşağı ama kırılım tam Alman PMI açıklanma anında geldi, 15dk RSI 27 ile aşırı satımda ve 1s dibi 1.0728 hemen altta; hedef alanı dar. Veri sonrası geri çekilme ya da 1.0728 altında net kapanış görmeden satışa girmek gereksiz risk.",
-  "  gpt: wait guven=0.90 stop=%0.0 hedef=%0.0 - Trend aşağı olsa da 15dk RSI 27,4 ve yakın 1,072846 desteği, kırılımı hemen short ile takip etmenin risk/getirisini zayıflatıyor. Alman PMI açıklaması şu ana denk geliyor ve sonuçlar pakette yok; veri sonrası fiyatın sakinleşmesini ve kırılan 1,073422 seviyesinin direnç olarak teyidini bekle.",
-  "  deepseek: wait guven=0.15 stop=%0.0 hedef=%0.0 - 15dk RSI 27.4 aşırı satımda ve fiyat 1 saatlik dip desteğine çok yakın; ayrıca Alman PMI verisi tam şu anda açıklanıyor, belirsizlik yüksek.",
-  "KARAR: islem yok: uc model de 'bekle' dedi"
+  "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0731,
+   "fiyat": 1.0726,
    "trend": "asagi",
    "h1": {
     "ema50": 1.075941,
@@ -19,8 +15,8 @@
     "atr": 0.000826
    },
    "m15": {
-    "ema50": 1.074961,
-    "rsi": 27.4,
+    "ema50": 1.074956,
+    "rsi": 26.4,
     "atr": 0.000388,
     "tepe": 1.074922,
     "dip": 1.073422
@@ -85,7 +81,7 @@
     1.074345,
     1.074229,
     1.073422,
-    1.073192
+    1.073076
    ],
    "firsat": {
     "tur": "seviye_kirilimi",
@@ -95,7 +91,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.136,
+   "fiyat": 162.111,
    "trend": "yukari",
    "h1": {
     "ema50": 161.791056,
@@ -176,7 +172,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2776,
+   "fiyat": 1.2771,
    "trend": "asagi",
    "h1": {
     "ema50": 1.285153,
@@ -185,8 +181,8 @@
     "atr": 0.001192
    },
    "m15": {
-    "ema50": 1.281922,
-    "rsi": 21.7,
+    "ema50": 1.281915,
+    "rsi": 19.2,
     "atr": 0.000648,
     "tepe": 1.282676,
     "dip": 1.27696
@@ -251,7 +247,7 @@
     1.278674,
     1.278135,
     1.27696,
-    1.277743
+    1.277563
    ],
    "firsat": null
   }
