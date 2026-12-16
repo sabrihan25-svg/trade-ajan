@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-16T18:14:21.989553+00:00",
+ "guncelleme": "2026-12-16T18:17:24.172534+00:00",
  "rapor": [
   "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0669,
+   "fiyat": 1.0668,
    "trend": "asagi",
    "h1": {
     "ema50": 1.074006,
@@ -15,14 +15,13 @@
     "atr": 0.001202
    },
    "m15": {
-    "ema50": 1.070833,
+    "ema50": 1.070678,
     "rsi": 28.9,
-    "atr": 0.000661,
+    "atr": 0.00063,
     "tepe": 1.071582,
-    "dip": 1.067464
+    "dip": 1.066894
    },
    "kapanislar": [
-    1.074691,
     1.074576,
     1.074345,
     1.074576,
@@ -81,17 +80,14 @@
     1.068034,
     1.067578,
     1.067464,
+    1.066894,
     1.066894
    ],
-   "firsat": {
-    "tur": "seviye_kirilimi",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.0675) asagi kirildi"
-   }
+   "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.234,
+   "fiyat": 162.219,
    "trend": "yukari",
    "h1": {
     "ema50": 161.883436,
@@ -100,14 +96,13 @@
     "atr": 0.155363
    },
    "m15": {
-    "ema50": 162.050952,
-    "rsi": 63.0,
-    "atr": 0.082693,
-    "tepe": 162.25,
+    "ema50": 162.057973,
+    "rsi": 61.7,
+    "atr": 0.080001,
+    "tepe": 162.264008,
     "dip": 161.817993
    },
    "kapanislar": [
-    161.938995,
     161.953995,
     161.942993,
     161.938995,
@@ -166,17 +161,14 @@
     162.158997,
     162.220001,
     162.233994,
-    162.242004
+    162.242004,
+    162.229996
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "long",
-    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2738,
+   "fiyat": 1.2739,
    "trend": "asagi",
    "h1": {
     "ema50": 1.282046,
@@ -185,14 +177,13 @@
     "atr": 0.001619
    },
    "m15": {
-    "ema50": 1.276974,
-    "rsi": 37.7,
-    "atr": 0.000907,
+    "ema50": 1.276851,
+    "rsi": 40.1,
+    "atr": 0.000881,
     "tepe": 1.27771,
     "dip": 1.27288
    },
    "kapanislar": [
-    1.282512,
     1.282479,
     1.282133,
     1.282314,
@@ -251,7 +242,8 @@
     1.275136,
     1.274356,
     1.27421,
-    1.273496
+    1.273496,
+    1.273837
    ],
    "firsat": null
   }
