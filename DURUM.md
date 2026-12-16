@@ -1,10 +1,11 @@
 # Ajan durumu
 
-Son kontrol: **17.12.2026 01:06** (Turkiye saati)
+Son kontrol: **17.12.2026 01:09** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
+- Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429
+- Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)
 
 ## Golge (kagit) hesap
 
