@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **16.12.2026 15:30** (Turkiye saati)
+Son kontrol: **16.12.2026 16:27** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
+- Islem yok: onemli ABD verisi yakin (Core Retail Sales m/m)
 
 ## Golge (kagit) hesap
 
