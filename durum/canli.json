@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-16T13:39:43.599578+00:00",
+ "guncelleme": "2026-12-16T13:42:45.709656+00:00",
  "rapor": [
   "Islem yok: onemli ABD verisi yakin (Core Retail Sales m/m)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0704,
+   "fiyat": 1.0708,
    "trend": "asagi",
    "h1": {
     "ema50": 1.075136,
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.08,
+   "fiyat": 162.045,
    "trend": "yukari",
    "h1": {
     "ema50": 161.836102,
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2761,
+   "fiyat": 1.2763,
    "trend": "asagi",
    "h1": {
     "ema50": 1.283593,
