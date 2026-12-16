@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T23:33:21.441484+00:00",
+ "guncelleme": "2026-12-16T23:36:23.498278+00:00",
  "rapor": [
   "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.276,
+   "fiyat": 1.2761,
    "trend": "asagi",
    "h1": {
     "ema50": 1.280807,
