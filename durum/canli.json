@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T12:27:51.612544+00:00",
+ "guncelleme": "2026-12-16T12:30:54.181879+00:00",
  "rapor": [
   "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
@@ -15,14 +15,13 @@
     "atr": 0.000981
    },
    "m15": {
-    "ema50": 1.07338,
-    "rsi": 21.9,
-    "atr": 0.000424,
+    "ema50": 1.073256,
+    "rsi": 19.9,
+    "atr": 0.000451,
     "tepe": 1.074922,
     "dip": 1.070435
    },
    "kapanislar": [
-    1.077586,
     1.076658,
     1.076658,
     1.076774,
@@ -81,13 +80,18 @@
     1.070778,
     1.070664,
     1.070664,
-    1.070549
+    1.070549,
+    1.070205
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "seviye_kirilimi",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.0704) asagi kirildi"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.051,
+   "fiyat": 162.034,
    "trend": "yukari",
    "h1": {
     "ema50": 161.829657,
@@ -96,14 +100,13 @@
     "atr": 0.136995
    },
    "m15": {
-    "ema50": 161.993785,
-    "rsi": 46.1,
-    "atr": 0.073304,
+    "ema50": 161.995636,
+    "rsi": 50.4,
+    "atr": 0.074138,
     "tepe": 162.203995,
     "dip": 161.921005
    },
    "kapanislar": [
-    161.757996,
     161.798996,
     161.800995,
     161.768005,
@@ -162,13 +165,18 @@
     162.078003,
     162.039993,
     161.966003,
-    162.007004
+    162.007004,
+    162.041
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "long",
+    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
+   }
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2744,
+   "fiyat": 1.2741,
    "trend": "asagi",
    "h1": {
     "ema50": 1.283899,
@@ -177,14 +185,13 @@
     "atr": 0.001353
    },
    "m15": {
-    "ema50": 1.279581,
-    "rsi": 18.1,
-    "atr": 0.000662,
-    "tepe": 1.280967,
-    "dip": 1.275152
+    "ema50": 1.279372,
+    "rsi": 16.8,
+    "atr": 0.00067,
+    "tepe": 1.280082,
+    "dip": 1.274649
    },
    "kapanislar": [
-    1.284934,
     1.284439,
     1.284307,
     1.284521,
@@ -243,12 +250,13 @@
     1.276259,
     1.276406,
     1.275152,
-    1.274649
+    1.274649,
+    1.274242
    ],
    "firsat": {
     "tur": "seviye_kirilimi",
     "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.2752) asagi kirildi"
+    "aciklama": "1s trend asagi; 15dk'da son 20 mumun dibi (1.2746) asagi kirildi"
    }
   }
  ],
