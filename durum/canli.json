@@ -1,16 +1,12 @@
 {
- "guncelleme": "2026-12-17T02:13:00.082346+00:00",
+ "guncelleme": "2026-12-17T02:17:45.224333+00:00",
  "rapor": [
-  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
-  "  claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - 1s trend aşağı olsa da RSI 28 ile aşırı satımda, fiyat dipten yükselen tepeler/dipler yapıyor ve 20 barlık dibe mesafe stop için gereken risk/ödülü karşılamıyor. Asya seansının düşük likiditesi ve bugünkü ECB faiz kararı (artırım beklentisi) öncesi dipte short açmak gereksiz risk.",
-  "  gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik trend aşağı olsa da RSI 28,1 ve son kapanışlardaki toparlanma, short girişinde erken davranma riskini artırıyor. Verilen 15 dakikalık son tepe EMA50'nin altında olduğundan iddia edilen EMA50 testi doğrulanmıyor; spread de ATR'nin %21,9'u iken daha net aşağı yönlü yapı teyidi beklenmeli.",
-  "  deepseek: wait guven=0.30 stop=%0.0 hedef=%0.0 - 1S RSI 28 aşırı satımda, 15D geri çekilme EMA50'ye tam ulaşmadı; kısa için daha net teyit bekleniyor.",
-  "KARAR: islem yok: uc model de 'bekle' dedi"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0685,
+   "fiyat": 1.0684,
    "trend": "asagi",
    "h1": {
     "ema50": 1.07256,
@@ -19,14 +15,13 @@
     "atr": 0.000955
    },
    "m15": {
-    "ema50": 1.068718,
-    "rsi": 50.3,
-    "atr": 0.000364,
+    "ema50": 1.068709,
+    "rsi": 59.8,
+    "atr": 0.000395,
     "tepe": 1.068262,
     "dip": 1.066553
    },
    "kapanislar": [
-    1.072386,
     1.071811,
     1.072271,
     1.072271,
@@ -85,17 +80,14 @@
     1.06792,
     1.06792,
     1.068148,
-    1.067806
+    1.067806,
+    1.06849
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.052,
+   "fiyat": 162.083,
    "trend": "yukari",
    "h1": {
     "ema50": 161.94552,
@@ -104,14 +96,13 @@
     "atr": 0.133262
    },
    "m15": {
-    "ema50": 162.116275,
-    "rsi": 44.8,
-    "atr": 0.061784,
+    "ema50": 162.11399,
+    "rsi": 38.6,
+    "atr": 0.063156,
     "tepe": 162.264008,
     "dip": 161.998001
    },
    "kapanislar": [
-    162.078003,
     162.065002,
     162.084,
     162.080002,
@@ -170,13 +161,14 @@
     162.080994,
     162.061005,
     162.065994,
-    162.106003
+    162.106003,
+    162.057999
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2773,
+   "fiyat": 1.2772,
    "trend": "asagi",
    "h1": {
     "ema50": 1.280661,
@@ -185,14 +177,13 @@
     "atr": 0.001376
    },
    "m15": {
-    "ema50": 1.276153,
-    "rsi": 58.0,
-    "atr": 0.000507,
+    "ema50": 1.276198,
+    "rsi": 65.2,
+    "atr": 0.000535,
     "tepe": 1.276927,
-    "dip": 1.273788
+    "dip": 1.274194
    },
    "kapanislar": [
-    1.277302,
     1.277596,
     1.277743,
     1.278266,
@@ -251,7 +242,8 @@
     1.276178,
     1.276161,
     1.27678,
-    1.276422
+    1.276422,
+    1.277319
    ],
    "firsat": null
   }
