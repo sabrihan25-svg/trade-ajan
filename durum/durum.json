@@ -68,7 +68,8 @@
    "rr": 1.7999999999999998,
    "acilis": "2026-12-17T02:32:56.078506+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1797475500
   }
  ]
 }
