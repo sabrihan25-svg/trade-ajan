@@ -54,22 +54,9 @@
    "bekle": 14,
    "cevapsiz": 1,
    "kazanan": 29,
-   "kaybeden": 31,
-   "toplam_R": 17.988
+   "kaybeden": 32,
+   "toplam_R": 16.988
   }
  },
- "hayaletler": [
-  {
-   "sembol": "GBPUSD",
-   "yon": "short",
-   "giris": 1.27546,
-   "stop": 1.2767356,
-   "hedef": 1.2729088,
-   "rr": 2.0,
-   "acilis": "2026-12-17T00:32:55.666571+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1797470100
-  }
- ]
+ "hayaletler": []
 }
