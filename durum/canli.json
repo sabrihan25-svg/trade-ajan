@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-17T06:15:43.964025+00:00",
+ "guncelleme": "2026-12-17T06:18:46.052376+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
+  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0683,
+   "fiyat": 1.0685,
    "trend": "asagi",
    "h1": {
     "ema50": 1.071575,
@@ -87,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.099,
+   "fiyat": 162.089,
    "trend": "yukari",
    "h1": {
     "ema50": 161.983374,
@@ -168,7 +169,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.277,
+   "fiyat": 1.2772,
    "trend": "asagi",
    "h1": {
     "ema50": 1.279783,
@@ -177,8 +178,8 @@
     "atr": 0.001137
    },
    "m15": {
-    "ema50": 1.276532,
-    "rsi": 55.7,
+    "ema50": 1.276531,
+    "rsi": 55.3,
     "atr": 0.000371,
     "tepe": 1.277482,
     "dip": 1.275852
@@ -243,7 +244,7 @@
     1.276878,
     1.277123,
     1.276846,
-    1.277041
+    1.277009
    ],
    "firsat": null
   }
@@ -585,31 +586,5 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": [
-  {
-   "zaman": "2026-12-17T12:00:00+00:00",
-   "ulke": "GBP",
-   "olay": "Monetary Policy Summary"
-  },
-  {
-   "zaman": "2026-12-17T12:00:00+00:00",
-   "ulke": "GBP",
-   "olay": "MPC Official Bank Rate Votes"
-  },
-  {
-   "zaman": "2026-12-17T12:00:00+00:00",
-   "ulke": "GBP",
-   "olay": "Official Bank Rate"
-  },
-  {
-   "zaman": "2026-12-17T13:15:00+00:00",
-   "ulke": "EUR",
-   "olay": "Main Refinancing Rate"
-  },
-  {
-   "zaman": "2026-12-17T13:15:00+00:00",
-   "ulke": "EUR",
-   "olay": "Monetary Policy Statement"
-  }
- ]
+ "yakin_haberler": []
 }
