@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-17T13:06:15.783856+00:00",
+ "guncelleme": "2026-12-17T13:45:56.594918+00:00",
  "rapor": [
+  "GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0716,
+   "fiyat": 1.071,
    "trend": "asagi",
    "h1": {
     "ema50": 1.071218,
@@ -15,16 +16,13 @@
     "atr": 0.001064
    },
    "m15": {
-    "ema50": 1.069492,
-    "rsi": 69.6,
-    "atr": 0.000589,
-    "tepe": 1.071467,
-    "dip": 1.06792
+    "ema50": 1.069693,
+    "rsi": 55.4,
+    "atr": 0.000648,
+    "tepe": 1.072271,
+    "dip": 1.069176
    },
    "kapanislar": [
-    1.067578,
-    1.067692,
-    1.067236,
     1.067692,
     1.067122,
     1.06735,
@@ -81,13 +79,16 @@
     1.069976,
     1.07032,
     1.070893,
-    1.072156
+    1.072156,
+    1.071352,
+    1.071582,
+    1.070893
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.277,
+   "fiyat": 161.29,
    "trend": null,
    "h1": {
     "ema50": 161.958246,
@@ -96,16 +97,13 @@
     "atr": 0.178018
    },
    "m15": {
-    "ema50": 161.983843,
-    "rsi": 10.3,
-    "atr": 0.115697,
-    "tepe": 162.186996,
-    "dip": 161.679993
+    "ema50": 161.900061,
+    "rsi": 22.9,
+    "atr": 0.136743,
+    "tepe": 162.108994,
+    "dip": 161.039993
    },
    "kapanislar": [
-    162.143005,
-    162.128998,
-    162.134003,
     162.199005,
     162.197998,
     162.149994,
@@ -162,13 +160,16 @@
     161.903,
     161.832001,
     161.731995,
-    161.108002
+    161.108002,
+    161.209,
+    161.281998,
+    161.237
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2769,
+   "fiyat": 1.2766,
    "trend": "asagi",
    "h1": {
     "ema50": 1.279262,
@@ -177,16 +178,13 @@
     "atr": 0.001573
    },
    "m15": {
-    "ema50": 1.277111,
-    "rsi": 47.8,
-    "atr": 0.001103,
+    "ema50": 1.277147,
+    "rsi": 47.3,
+    "atr": 0.001085,
     "tepe": 1.279427,
     "dip": 1.2722
    },
    "kapanislar": [
-    1.27512,
-    1.275592,
-    1.275998,
     1.275413,
     1.275803,
     1.275852,
@@ -243,9 +241,16 @@
     1.274015,
     1.274925,
     1.275234,
-    1.276813
+    1.276813,
+    1.27758,
+    1.278004,
+    1.276748
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   }
  ],
  "golge": {
@@ -587,21 +592,6 @@
  "aktif_sinyal": null,
  "yakin_haberler": [
   {
-   "zaman": "2026-12-17T13:15:00+00:00",
-   "ulke": "EUR",
-   "olay": "Main Refinancing Rate"
-  },
-  {
-   "zaman": "2026-12-17T13:15:00+00:00",
-   "ulke": "EUR",
-   "olay": "Monetary Policy Statement"
-  },
-  {
-   "zaman": "2026-12-17T13:45:00+00:00",
-   "ulke": "EUR",
-   "olay": "ECB Press Conference"
-  },
-  {
    "zaman": "2026-12-18T03:30:00+00:00",
    "ulke": "JPY",
    "olay": "BOJ Policy Rate"
@@ -610,6 +600,11 @@
    "zaman": "2026-12-18T03:30:00+00:00",
    "ulke": "JPY",
    "olay": "Monetary Policy Statement"
+  },
+  {
+   "zaman": "2026-12-18T06:30:00+00:00",
+   "ulke": "JPY",
+   "olay": "BOJ Press Conference"
   }
  ]
 }
