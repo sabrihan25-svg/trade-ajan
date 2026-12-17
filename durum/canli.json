@@ -1,11 +1,8 @@
 {
- "guncelleme": "2026-12-17T05:15:37.941510+00:00",
+ "guncelleme": "2026-12-17T05:19:33.282041+00:00",
  "rapor": [
-  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
-  "  claude: wait guven=0.62 stop=%0.0 hedef=%0.0 - 1s trend aşağı olsa da fiyat Asya seansında dar bantta yatay, 15dk RSI nötr ve spread ATR'nin dörtte biri; net bir dönüş momentumu yok. ECB faiz kararı öncesi sıkışık piyasada dipten toparlanan fiyatı shortlamak için avantaj yetersiz.",
-  "  gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik trend ve dolar lehine haberler short yönünü desteklese de son saatlik kapanışlardaki toparlanma ve 15 dakikalık yatay yapı, geri çekilmenin bittiğini yeterince doğrulamıyor. Spread 15 dakikalık ATR'nin %24,6'sı olduğundan, aşağı yönlü belirgin kırılma ve devam teyidi olmadan işlem açmak avantajlı görünmüyor.",
-  "  deepseek: short guven=0.55 stop=%0.053 hedef=%0.096 - 1 saatlik trend aşağı, fiyat 15dk EMA50 direncine geri çekildi, dolar güçlü; kısa pozisyon denemesi.",
-  "KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short"
+  "EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
@@ -185,8 +182,8 @@
     "atr": 0.001196
    },
    "m15": {
-    "ema50": 1.276456,
-    "rsi": 54.4,
+    "ema50": 1.276455,
+    "rsi": 54.2,
     "atr": 0.000399,
     "tepe": 1.277482,
     "dip": 1.275543
@@ -251,7 +248,7 @@
     1.276846,
     1.277041,
     1.276976,
-    1.276878
+    1.276862
    ],
    "firsat": null
   }
