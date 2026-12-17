@@ -69,7 +69,7 @@
    "acilis": "2026-12-17T02:32:56.078506+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797486300
+   "son_mum_t": 1797487200
   },
   {
    "sembol": "EURUSD",
@@ -81,7 +81,7 @@
    "acilis": "2026-12-17T05:15:37.941510+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797486300
+   "son_mum_t": 1797487200
   }
  ]
 }
