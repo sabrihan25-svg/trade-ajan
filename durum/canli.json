@@ -1,24 +1,23 @@
 {
- "guncelleme": "2026-12-17T12:59:59.401378+00:00",
+ "guncelleme": "2026-12-17T13:03:13.648171+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0722,
+   "fiyat": 1.0718,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.071213,
-    "ema200": 1.078064,
-    "rsi": 67.1,
-    "atr": 0.001056
+    "ema50": 1.071218,
+    "ema200": 1.078065,
+    "rsi": 67.6,
+    "atr": 0.001064
    },
    "m15": {
-    "ema50": 1.069488,
-    "rsi": 69.0,
-    "atr": 0.000581,
+    "ema50": 1.069492,
+    "rsi": 69.6,
+    "atr": 0.000589,
     "tepe": 1.071467,
     "dip": 1.06792
    },
@@ -82,13 +81,13 @@
     1.069976,
     1.07032,
     1.070893,
-    1.072041
+    1.072156
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.099,
+   "fiyat": 161.204,
    "trend": null,
    "h1": {
     "ema50": 161.958246,
@@ -169,23 +168,22 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2768,
+   "fiyat": 1.2772,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.279249,
-    "ema200": 1.289174,
-    "rsi": 43.6,
+    "ema50": 1.279262,
+    "ema200": 1.289177,
+    "rsi": 45.3,
     "atr": 0.001573
    },
    "m15": {
-    "ema50": 1.277123,
-    "rsi": 37.9,
-    "atr": 0.001066,
+    "ema50": 1.277111,
+    "rsi": 47.8,
+    "atr": 0.001103,
     "tepe": 1.279427,
     "dip": 1.2722
    },
    "kapanislar": [
-    1.275673,
     1.27512,
     1.275592,
     1.275998,
@@ -244,7 +242,8 @@
     1.278511,
     1.274015,
     1.274925,
-    1.275234
+    1.275234,
+    1.276813
    ],
    "firsat": null
   }
@@ -291,8 +290,8 @@
    "bekle": 15,
    "cevapsiz": 1,
    "kazanan": 29,
-   "kaybeden": 34,
-   "toplam_R": 14.988
+   "kaybeden": 35,
+   "toplam_R": 13.988
   }
  },
  "son_kurullar": [
@@ -586,5 +585,31 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-17T13:15:00+00:00",
+   "ulke": "EUR",
+   "olay": "Main Refinancing Rate"
+  },
+  {
+   "zaman": "2026-12-17T13:15:00+00:00",
+   "ulke": "EUR",
+   "olay": "Monetary Policy Statement"
+  },
+  {
+   "zaman": "2026-12-17T13:45:00+00:00",
+   "ulke": "EUR",
+   "olay": "ECB Press Conference"
+  },
+  {
+   "zaman": "2026-12-18T03:30:00+00:00",
+   "ulke": "JPY",
+   "olay": "BOJ Policy Rate"
+  },
+  {
+   "zaman": "2026-12-18T03:30:00+00:00",
+   "ulke": "JPY",
+   "olay": "Monetary Policy Statement"
+  }
+ ]
 }

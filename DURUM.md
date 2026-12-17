@@ -1,11 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **17.12.2026 15:59** (Turkiye saati)
+Son kontrol: **17.12.2026 16:03** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429
-- Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
@@ -25,7 +24,7 @@ Son kontrol: **17.12.2026 15:59** (Turkiye saati)
 |---|---|---|---|---|---|---|---|---|
 | claude | 80 | 9 | 21 | 50 | 0 | 12 | 18 | -1.907 |
 | gpt | 80 | 0 | 0 | 80 | 0 | 0 | 0 | 0.0 |
-| deepseek | 80 | 29 | 35 | 15 | 1 | 29 | 34 | 14.988 |
+| deepseek | 80 | 29 | 35 | 15 | 1 | 29 | 35 | 13.988 |
 
 ## Son golge islemler
 
