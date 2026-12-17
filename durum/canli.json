@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-17T00:48:48.888590+00:00",
+ "guncelleme": "2026-12-17T00:51:51.835110+00:00",
  "rapor": [
   "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0672,
+   "fiyat": 1.0675,
    "trend": "asagi",
    "h1": {
     "ema50": 1.072956,
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.087,
+   "fiyat": 162.061,
    "trend": "yukari",
    "h1": {
     "ema50": 161.932846,
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2758,
+   "fiyat": 1.2759,
    "trend": "asagi",
    "h1": {
     "ema50": 1.281034,
