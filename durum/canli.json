@@ -1,7 +1,8 @@
 {
- "guncelleme": "2026-12-17T20:28:59.779290+00:00",
+ "guncelleme": "2026-12-17T20:32:01.879535+00:00",
  "rapor": [
-  "Firsat yok, kurul toplanmadi."
+  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
+  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
  ],
  "tarama": [
   {
@@ -15,14 +16,13 @@
     "atr": 0.001135
    },
    "m15": {
-    "ema50": 1.070871,
-    "rsi": 71.4,
-    "atr": 0.000508,
-    "tepe": 1.072961,
-    "dip": 1.069404
+    "ema50": 1.070958,
+    "rsi": 69.4,
+    "atr": 0.000488,
+    "tepe": 1.073307,
+    "dip": 1.069862
    },
    "kapanislar": [
-    1.06792,
     1.068148,
     1.068034,
     1.068262,
@@ -81,13 +81,14 @@
     1.072041,
     1.072616,
     1.072961,
-    1.073192
+    1.073192,
+    1.073076
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.494,
+   "fiyat": 161.48,
    "trend": null,
    "h1": {
     "ema50": 161.843076,
@@ -96,14 +97,13 @@
     "atr": 0.180839
    },
    "m15": {
-    "ema50": 161.641912,
-    "rsi": 45.3,
-    "atr": 0.088836,
+    "ema50": 161.636308,
+    "rsi": 46.6,
+    "atr": 0.086776,
     "tepe": 161.666,
     "dip": 161.395996
    },
    "kapanislar": [
-    162.080994,
     162.095001,
     162.108002,
     162.089005,
@@ -162,13 +162,14 @@
     161.464996,
     161.404999,
     161.451004,
-    161.485001
+    161.485001,
+    161.498993
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2796,
+   "fiyat": 1.2798,
    "trend": "asagi",
    "h1": {
     "ema50": 1.278614,
@@ -177,14 +178,13 @@
     "atr": 0.001877
    },
    "m15": {
-    "ema50": 1.277009,
-    "rsi": 66.6,
-    "atr": 0.000841,
-    "tepe": 1.279541,
-    "dip": 1.272346
+    "ema50": 1.277113,
+    "rsi": 65.4,
+    "atr": 0.000808,
+    "tepe": 1.280066,
+    "dip": 1.27241
    },
    "kapanislar": [
-    1.276878,
     1.277123,
     1.276846,
     1.277009,
@@ -243,7 +243,8 @@
     1.27807,
     1.279263,
     1.27946,
-    1.279771
+    1.279771,
+    1.27964
    ],
    "firsat": null
   }
@@ -585,21 +586,5 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": [
-  {
-   "zaman": "2026-12-18T03:30:00+00:00",
-   "ulke": "JPY",
-   "olay": "BOJ Policy Rate"
-  },
-  {
-   "zaman": "2026-12-18T03:30:00+00:00",
-   "ulke": "JPY",
-   "olay": "Monetary Policy Statement"
-  },
-  {
-   "zaman": "2026-12-18T06:30:00+00:00",
-   "ulke": "JPY",
-   "olay": "BOJ Press Conference"
-  }
- ]
+ "yakin_haberler": []
 }
