@@ -54,8 +54,8 @@
    "bekle": 15,
    "cevapsiz": 1,
    "kazanan": 29,
-   "kaybeden": 32,
-   "toplam_R": 16.988
+   "kaybeden": 33,
+   "toplam_R": 15.988
   }
  },
  "hayaletler": [
@@ -69,19 +69,7 @@
    "acilis": "2026-12-17T02:32:56.078506+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1797487200
-  },
-  {
-   "sembol": "EURUSD",
-   "yon": "short",
-   "giris": 1.06792,
-   "stop": 1.06848604,
-   "hedef": 1.06689472,
-   "rr": 1.8113207547169812,
-   "acilis": "2026-12-17T05:15:37.941510+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek",
-   "son_mum_t": 1797487200
+   "son_mum_t": 1797491700
   }
  ]
 }
