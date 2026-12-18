@@ -1,10 +1,9 @@
 # Ajan durumu
 
-Son kontrol: **18.12.2026 17:27** (Turkiye saati)
+Son kontrol: **18.12.2026 17:30** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- EURUSD: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
