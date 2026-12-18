@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T18:49:10.849853+00:00",
+ "guncelleme": "2026-12-18T18:52:13.103156+00:00",
  "rapor": [
   "GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
@@ -169,7 +169,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.278,
+   "fiyat": 1.2781,
    "trend": "asagi",
    "h1": {
     "ema50": 1.278891,
