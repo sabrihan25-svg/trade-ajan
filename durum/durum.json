@@ -18,40 +18,40 @@
  },
  "kurul": {
   "tarih": "2026-12-18",
-  "bugun": 0,
-  "toplam": 80,
+  "bugun": 1,
+  "toplam": 81,
   "son_tetik": {
    "USDJPY:long": "2026-12-17T02:32:56.078506+00:00",
-   "EURUSD:short": "2026-12-17T05:15:37.941510+00:00",
+   "EURUSD:short": "2026-12-18T13:47:22.336870+00:00",
    "GBPUSD:short": "2026-12-17T12:15:17.833745+00:00"
   }
  },
  "karne": {
   "claude": {
-   "toplanti": 80,
+   "toplanti": 81,
    "long": 9,
    "short": 21,
-   "bekle": 50,
+   "bekle": 51,
    "cevapsiz": 0,
    "kazanan": 12,
    "kaybeden": 18,
    "toplam_R": -1.907
   },
   "gpt": {
-   "toplanti": 80,
+   "toplanti": 81,
    "long": 0,
    "short": 0,
-   "bekle": 80,
+   "bekle": 81,
    "cevapsiz": 0,
    "kazanan": 0,
    "kaybeden": 0,
    "toplam_R": 0.0
   },
   "deepseek": {
-   "toplanti": 80,
+   "toplanti": 81,
    "long": 29,
    "short": 35,
-   "bekle": 15,
+   "bekle": 16,
    "cevapsiz": 1,
    "kazanan": 29,
    "kaybeden": 35,
