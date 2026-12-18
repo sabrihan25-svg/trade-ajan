@@ -1,13 +1,12 @@
 {
- "guncelleme": "2026-12-18T00:02:06.255080+00:00",
+ "guncelleme": "2026-12-18T00:05:20.515618+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0731,
+   "fiyat": 1.0732,
    "trend": null,
    "h1": {
     "ema50": 1.071419,
@@ -88,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.546,
+   "fiyat": 161.48,
    "trend": null,
    "h1": {
     "ema50": 161.806085,
@@ -169,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2787,
+   "fiyat": 1.2789,
    "trend": null,
    "h1": {
     "ema50": 1.278677,
@@ -259,7 +258,7 @@
   "gecmis": []
  },
  "kurul": {
-  "bugun": 5,
+  "bugun": 0,
   "toplam": 80,
   "sinir": 6
  },
@@ -586,5 +585,21 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-18T03:30:00+00:00",
+   "ulke": "JPY",
+   "olay": "BOJ Policy Rate"
+  },
+  {
+   "zaman": "2026-12-18T03:30:00+00:00",
+   "ulke": "JPY",
+   "olay": "Monetary Policy Statement"
+  },
+  {
+   "zaman": "2026-12-18T06:30:00+00:00",
+   "ulke": "JPY",
+   "olay": "BOJ Press Conference"
+  }
+ ]
 }
