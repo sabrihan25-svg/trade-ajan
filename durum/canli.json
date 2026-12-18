@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T12:18:45.684911+00:00",
+ "guncelleme": "2026-12-18T12:21:48.512037+00:00",
  "rapor": [
   "Firsat yok, kurul toplanmadi."
  ],
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.52,
+   "fiyat": 161.541,
    "trend": null,
    "h1": {
     "ema50": 161.592083,
@@ -168,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2794,
+   "fiyat": 1.2796,
    "trend": null,
    "h1": {
     "ema50": 1.278989,
