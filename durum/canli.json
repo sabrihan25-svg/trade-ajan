@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T19:19:00.782534+00:00",
+ "guncelleme": "2026-12-18T19:22:03.022594+00:00",
  "rapor": [
   "Islem yok: Cuma aksami: hafta sonuna islem tasinmaz"
  ],
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.618,
+   "fiyat": 161.629,
    "trend": "yukari",
    "h1": {
     "ema50": 161.599736,
