@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **21.12.2026 01:53** (Turkiye saati)
+Son kontrol: **21.12.2026 02:08** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: Pazar acilisi: ilk saat bekleniyor
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
@@ -15,7 +15,7 @@ Son kontrol: **21.12.2026 01:53** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 2 / 6
+- Bugun toplanan: 0 / 6
 - Toplam toplanti: 82
 
 ## Model karnesi
