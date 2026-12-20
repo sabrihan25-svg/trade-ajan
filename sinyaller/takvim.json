@@ -1,25 +1,15 @@
 {
- "guncelleme": "2026-12-20T05:00:18.131077+00:00",
+ "guncelleme": "2026-12-20T05:55:41.595770+00:00",
  "haber_yasaklari": [
   {
-   "baslangic": "2026-12-15T13:00:00+00:00",
-   "bitis": "2026-12-15T14:00:00+00:00",
-   "olay": "Core PPI m/m"
+   "baslangic": "2026-12-23T13:00:00+00:00",
+   "bitis": "2026-12-23T14:00:00+00:00",
+   "olay": "Core PCE Price Index m/m"
   },
   {
-   "baslangic": "2026-12-15T13:00:00+00:00",
-   "bitis": "2026-12-15T14:00:00+00:00",
-   "olay": "PPI m/m"
-  },
-  {
-   "baslangic": "2026-12-16T13:00:00+00:00",
-   "bitis": "2026-12-16T14:00:00+00:00",
-   "olay": "Core Retail Sales m/m"
-  },
-  {
-   "baslangic": "2026-12-16T13:00:00+00:00",
-   "bitis": "2026-12-16T14:00:00+00:00",
-   "olay": "Retail Sales m/m"
+   "baslangic": "2026-12-23T13:00:00+00:00",
+   "bitis": "2026-12-23T14:00:00+00:00",
+   "olay": "Final GDP q/q"
   }
  ]
 }
