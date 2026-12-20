@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **21.12.2026 00:31** (Turkiye saati)
+Son kontrol: **21.12.2026 01:29** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: piyasa kapali
+- Islem yok: Pazar acilisi: ilk saat bekleniyor
 
 ## Golge (kagit) hesap
 
