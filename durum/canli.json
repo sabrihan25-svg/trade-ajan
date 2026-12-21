@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T02:42:28.478463+00:00",
+ "guncelleme": "2026-12-21T02:45:42.586508+00:00",
  "rapor": [
   "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
   "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
@@ -7,7 +7,7 @@
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0683,
+   "fiyat": 1.0684,
    "trend": "asagi",
    "h1": {
     "ema50": 1.070621,
@@ -16,14 +16,13 @@
     "atr": 0.001148
    },
    "m15": {
-    "ema50": 1.069047,
-    "rsi": 53.4,
-    "atr": 0.000429,
+    "ema50": 1.069016,
+    "rsi": 46.2,
+    "atr": 0.000439,
     "tepe": 1.069404,
     "dip": 1.066667
    },
    "kapanislar": [
-    1.071926,
     1.072386,
     1.072041,
     1.071926,
@@ -82,13 +81,18 @@
     1.069061,
     1.069176,
     1.068947,
-    1.068833
+    1.068833,
+    1.068262
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "short",
+    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
+   }
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.757,
+   "fiyat": 161.75,
    "trend": "yukari",
    "h1": {
     "ema50": 161.622362,
@@ -97,14 +101,13 @@
     "atr": 0.178889
    },
    "m15": {
-    "ema50": 161.629193,
-    "rsi": 51.9,
-    "atr": 0.073338,
+    "ema50": 161.63346,
+    "rsi": 56.6,
+    "atr": 0.074028,
     "tepe": 161.873993,
     "dip": 161.557007
    },
    "kapanislar": [
-    161.473007,
     161.479996,
     161.524002,
     161.483994,
@@ -163,7 +166,8 @@
     161.645996,
     161.671997,
     161.707001,
-    161.690994
+    161.690994,
+    161.738007
    ],
    "firsat": null
   },
@@ -178,14 +182,13 @@
     "atr": 0.001438
    },
    "m15": {
-    "ema50": 1.27833,
-    "rsi": 48.3,
-    "atr": 0.000523,
+    "ema50": 1.278313,
+    "rsi": 45.9,
+    "atr": 0.000514,
     "tepe": 1.279378,
     "dip": 1.276406
    },
    "kapanislar": [
-    1.277988,
     1.278331,
     1.279165,
     1.279721,
@@ -244,7 +247,8 @@
     1.278772,
     1.278821,
     1.278789,
-    1.278102
+    1.278102,
+    1.277874
    ],
    "firsat": {
     "tur": "geri_cekilme_bitti",
