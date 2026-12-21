@@ -1,30 +1,29 @@
 {
- "guncelleme": "2026-12-21T02:51:58.653692+00:00",
+ "guncelleme": "2026-12-21T03:14:29.493658+00:00",
  "rapor": [
-  "EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
+  "USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0685,
+   "fiyat": 1.0683,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.070621,
-    "ema200": 1.075909,
-    "rsi": 46.2,
-    "atr": 0.001148
+    "ema50": 1.070528,
+    "ema200": 1.075833,
+    "rsi": 42.0,
+    "atr": 0.001132
    },
    "m15": {
-    "ema50": 1.069016,
+    "ema50": 1.068987,
     "rsi": 46.2,
-    "atr": 0.000439,
+    "atr": 0.000424,
     "tepe": 1.069404,
     "dip": 1.066667
    },
    "kapanislar": [
-    1.072386,
     1.072041,
     1.071926,
     1.072041,
@@ -83,37 +82,33 @@
     1.069176,
     1.068947,
     1.068833,
+    1.068262,
     1.068262
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.747,
+   "fiyat": 161.775,
    "trend": "yukari",
    "h1": {
-    "ema50": 161.622362,
-    "ema200": 161.451281,
-    "rsi": 53.9,
-    "atr": 0.178889
+    "ema50": 161.629685,
+    "ema200": 161.454877,
+    "rsi": 58.8,
+    "atr": 0.176612
    },
    "m15": {
-    "ema50": 161.63346,
-    "rsi": 56.6,
-    "atr": 0.074028,
+    "ema50": 161.64029,
+    "rsi": 62.4,
+    "atr": 0.074883,
     "tepe": 161.873993,
     "dip": 161.557007
    },
    "kapanislar": [
-    161.479996,
     161.524002,
     161.483994,
     161.477005,
-    161.445999,
+    161.451004,
     161.492996,
     161.449005,
     161.459,
@@ -136,7 +131,7 @@
     161.677994,
     161.697006,
     161.623993,
-    161.656998,
+    161.660995,
     161.662003,
     161.671005,
     161.673996,
@@ -168,29 +163,33 @@
     161.671997,
     161.707001,
     161.690994,
-    161.738007
+    161.738007,
+    161.806
    ],
-   "firsat": null
+   "firsat": {
+    "tur": "geri_cekilme_bitti",
+    "yon": "long",
+    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
+   }
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.278,
+   "fiyat": 1.2777,
    "trend": "asagi",
    "h1": {
-    "ema50": 1.278655,
-    "ema200": 1.285927,
-    "rsi": 52.0,
-    "atr": 0.001438
+    "ema50": 1.27862,
+    "ema200": 1.285846,
+    "rsi": 47.5,
+    "atr": 0.001415
    },
    "m15": {
-    "ema50": 1.278313,
-    "rsi": 45.9,
-    "atr": 0.000514,
+    "ema50": 1.278291,
+    "rsi": 44.7,
+    "atr": 0.000496,
     "tepe": 1.279378,
     "dip": 1.276406
    },
    "kapanislar": [
-    1.278331,
     1.279165,
     1.279721,
     1.279279,
@@ -249,7 +248,8 @@
     1.278821,
     1.278789,
     1.278102,
-    1.277874
+    1.277874,
+    1.277759
    ],
    "firsat": {
     "tur": "geri_cekilme_bitti",

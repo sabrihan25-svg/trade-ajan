@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **21.12.2026 05:51** (Turkiye saati)
+Son kontrol: **21.12.2026 06:14** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
 - GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
 - Firsat yok, kurul toplanmadi.
 
