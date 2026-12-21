@@ -1,13 +1,12 @@
 {
- "guncelleme": "2026-12-21T11:04:55.897812+00:00",
+ "guncelleme": "2026-12-21T11:35:49.869266+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0707,
+   "fiyat": 1.071,
    "trend": "asagi",
    "h1": {
     "ema50": 1.070112,
@@ -16,15 +15,13 @@
     "atr": 0.00113
    },
    "m15": {
-    "ema50": 1.069045,
-    "rsi": 68.6,
-    "atr": 0.000607,
-    "tepe": 1.070893,
+    "ema50": 1.0692,
+    "rsi": 70.2,
+    "atr": 0.000594,
+    "tepe": 1.071237,
     "dip": 1.06735
    },
    "kapanislar": [
-    1.068719,
-    1.068719,
     1.068719,
     1.068719,
     1.068833,
@@ -82,30 +79,30 @@
     1.070091,
     1.070205,
     1.070664,
-    1.070893
+    1.070893,
+    1.071008,
+    1.071123
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.492,
+   "fiyat": 161.545,
    "trend": null,
    "h1": {
-    "ema50": 161.645963,
-    "ema200": 161.473444,
+    "ema50": 161.645875,
+    "ema200": 161.473383,
     "rsi": 44.0,
     "atr": 0.170206
    },
    "m15": {
-    "ema50": 161.675239,
-    "rsi": 34.2,
-    "atr": 0.084168,
+    "ema50": 161.660633,
+    "rsi": 37.9,
+    "atr": 0.085267,
     "tepe": 161.934006,
-    "dip": 161.462997
+    "dip": 161.410004
    },
    "kapanislar": [
-    161.580002,
-    161.582001,
     161.574005,
     161.610992,
     161.615997,
@@ -163,13 +160,15 @@
     161.589005,
     161.604996,
     161.554001,
-    161.496994
+    161.496994,
+    161.460007,
+    161.509995
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2787,
+   "fiyat": 1.2785,
    "trend": "asagi",
    "h1": {
     "ema50": 1.278375,
@@ -178,15 +177,13 @@
     "atr": 0.001364
    },
    "m15": {
-    "ema50": 1.277803,
-    "rsi": 63.9,
-    "atr": 0.000677,
-    "tepe": 1.278642,
+    "ema50": 1.277872,
+    "rsi": 57.7,
+    "atr": 0.00066,
+    "tepe": 1.279476,
     "dip": 1.275933
    },
    "kapanislar": [
-    1.278135,
-    1.278396,
     1.278478,
     1.278609,
     1.278707,
@@ -244,7 +241,9 @@
     1.277906,
     1.277923,
     1.278642,
-    1.279116
+    1.279116,
+    1.278805,
+    1.278593
    ],
    "firsat": null
   }
@@ -586,5 +585,26 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-23T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "GDP m/m"
+  },
+  {
+   "zaman": "2026-12-23T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Core PCE Price Index m/m"
+  },
+  {
+   "zaman": "2026-12-23T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Final GDP q/q"
+  },
+  {
+   "zaman": "2026-12-24T01:05:00+00:00",
+   "ulke": "JPY",
+   "olay": "BOJ Gov Ueda Speaks"
+  }
+ ]
 }
