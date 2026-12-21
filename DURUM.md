@@ -1,14 +1,15 @@
 # Ajan durumu
 
-Son kontrol: **21.12.2026 11:02** (Turkiye saati)
+Son kontrol: **21.12.2026 11:07** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
--   gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Trend aşağı olsa da 1,068947 üzerindeki yapısal stopa karşı 1,066667 desteğine kadar olan mesafe, asgari 1,5 getiri/risk oranını sağlamıyor. Güncel dolar geri çekilmesi haberi de short yönünü desteklemediğinden daha uygun bir geri çekilme veya destek kırılımı sonrası teyit bekle.
--   claude: short guven=0.57 stop=%0.13 hedef=%0.2 - 1s trend aşağı, fiyat 15dk EMA50'den reddedilip 15dk dibini aşağı kırdı ve geçen haftanın güçlü dolar haberleri short yönünü destekliyor. Stop 15dk son tepesi 1.06895'in üzerinde, yani fikrin yanlış çıktığı yerde; hedef 1.0667 dibinin altına sarkmayı gerektirdiği için güven orta.
--   deepseek: short guven=0.60 stop=%0.1 hedef=%0.15 - 1 saatlik trend aşağı, fiyat 15 dakikalık EMA50'ye geri çekilip aşağı döndü; RSI14 40 civarında zayıf. Stop 1 saatlik ATR'ye göre, hedef stopun 1.5 katı olarak belirlendi.
-- KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=short
+- EURUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
+- FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
+-   claude: short guven=0.58 stop=%0.18 hedef=%0.28 - 1s ve 15dk trend aşağı, EMA50'ye geri çekilme sonrası 20 barlık dip kırıldı ve dolar haber akışı genel olarak güçlü. Stop, 15dk EMA200 ve son tepe üzerine yerleştirildi; orası aşılırsa fikir geçersiz.
+-   gpt: wait guven=0.88 stop=%0.0 hedef=%0.0 - Trend aşağı olsa da son 15 dakikalık kapanış yaklaşık 2 ATR geriledi; spread de ATR'nin %25,4'üyken düşüşü kovalamak yerine kırılan bölgenin yeniden testini beklemek daha temkinli. Güncel dolar zayıflığı haberi short yönünü desteklemiyor ve boş ekonomik takvim önemli ABD verisi bulunmadığını doğrulamıyor.
+-   deepseek: short guven=0.60 stop=%0.16 hedef=%0.24 - 1 saatlik trend aşağı, 15 dakikalık EMA50'ye geri çekilme sonrası yeni dip ve RSI 33 aşırı satımda değil. Düşüşün devamı bekleniyor.
+- KARAR: islem yok: modeller ayni yonde degil: claude=short, gpt=wait, deepseek=short
 
 ## Golge (kagit) hesap
 
@@ -19,16 +20,16 @@ Son kontrol: **21.12.2026 11:02** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 5 / 6
-- Toplam toplanti: 87
+- Bugun toplanan: 6 / 6
+- Toplam toplanti: 88
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 87 | 9 | 23 | 55 | 0 | 12 | 18 | -1.907 |
-| gpt | 87 | 0 | 0 | 87 | 0 | 0 | 0 | 0.0 |
-| deepseek | 87 | 31 | 38 | 17 | 1 | 30 | 36 | 13.066 |
+| claude | 88 | 9 | 24 | 55 | 0 | 12 | 18 | -1.907 |
+| gpt | 88 | 0 | 0 | 88 | 0 | 0 | 0 | 0.0 |
+| deepseek | 88 | 31 | 39 | 17 | 1 | 30 | 36 | 13.066 |
 
 ## Son golge islemler
 
