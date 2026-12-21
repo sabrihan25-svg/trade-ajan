@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T02:36:24.464446+00:00",
+ "guncelleme": "2026-12-21T02:39:26.486137+00:00",
  "rapor": [
   "GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
@@ -7,7 +7,7 @@
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0687,
+   "fiyat": 1.0685,
    "trend": "asagi",
    "h1": {
     "ema50": 1.070621,
@@ -88,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.697,
+   "fiyat": 161.737,
    "trend": "yukari",
    "h1": {
     "ema50": 161.622362,
@@ -169,7 +169,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2781,
+   "fiyat": 1.2779,
    "trend": "asagi",
    "h1": {
     "ema50": 1.278655,
