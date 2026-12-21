@@ -1,14 +1,13 @@
 {
- "guncelleme": "2026-12-21T03:14:29.493658+00:00",
+ "guncelleme": "2026-12-21T03:17:32.659024+00:00",
  "rapor": [
-  "USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
   "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0683,
+   "fiyat": 1.0681,
    "trend": "asagi",
    "h1": {
     "ema50": 1.070528,
@@ -17,14 +16,13 @@
     "atr": 0.001132
    },
    "m15": {
-    "ema50": 1.068987,
+    "ema50": 1.068958,
     "rsi": 46.2,
-    "atr": 0.000424,
+    "atr": 0.00041,
     "tepe": 1.069404,
     "dip": 1.066667
    },
    "kapanislar": [
-    1.072041,
     1.071926,
     1.072041,
     1.071697,
@@ -83,13 +81,14 @@
     1.068947,
     1.068833,
     1.068262,
+    1.068262,
     1.068262
    ],
    "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.775,
+   "fiyat": 161.78,
    "trend": "yukari",
    "h1": {
     "ema50": 161.629685,
@@ -98,14 +97,13 @@
     "atr": 0.176612
    },
    "m15": {
-    "ema50": 161.64029,
-    "rsi": 62.4,
-    "atr": 0.074883,
+    "ema50": 161.645337,
+    "rsi": 57.9,
+    "atr": 0.074392,
     "tepe": 161.873993,
     "dip": 161.557007
    },
    "kapanislar": [
-    161.524002,
     161.483994,
     161.477005,
     161.451004,
@@ -164,17 +162,14 @@
     161.707001,
     161.690994,
     161.738007,
-    161.806
+    161.806,
+    161.768997
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "long",
-    "aciklama": "1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2777,
+   "fiyat": 1.2776,
    "trend": "asagi",
    "h1": {
     "ema50": 1.27862,
@@ -183,14 +178,13 @@
     "atr": 0.001415
    },
    "m15": {
-    "ema50": 1.278291,
-    "rsi": 44.7,
-    "atr": 0.000496,
+    "ema50": 1.278269,
+    "rsi": 44.4,
+    "atr": 0.00048,
     "tepe": 1.279378,
     "dip": 1.276406
    },
    "kapanislar": [
-    1.279165,
     1.279721,
     1.279279,
     1.279558,
@@ -249,7 +243,8 @@
     1.278789,
     1.278102,
     1.277874,
-    1.277759
+    1.277759,
+    1.277727
    ],
    "firsat": {
     "tur": "geri_cekilme_bitti",
