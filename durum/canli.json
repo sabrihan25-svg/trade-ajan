@@ -1,13 +1,12 @@
 {
- "guncelleme": "2026-12-22T23:37:11.297953+00:00",
+ "guncelleme": "2026-12-22T23:40:25.431422+00:00",
  "rapor": [
-  "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
-  "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0705,
+   "fiyat": 1.0707,
    "trend": null,
    "h1": {
     "ema50": 1.070223,
@@ -88,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.624,
+   "fiyat": 161.619,
    "trend": "yukari",
    "h1": {
     "ema50": 161.6373,
@@ -169,7 +168,7 @@
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2797,
+   "fiyat": 1.2798,
    "trend": null,
    "h1": {
     "ema50": 1.278299,
@@ -586,5 +585,26 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-23T13:30:00+00:00",
+   "ulke": "CAD",
+   "olay": "GDP m/m"
+  },
+  {
+   "zaman": "2026-12-23T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Core PCE Price Index m/m"
+  },
+  {
+   "zaman": "2026-12-23T13:30:00+00:00",
+   "ulke": "USD",
+   "olay": "Final GDP q/q"
+  },
+  {
+   "zaman": "2026-12-24T01:05:00+00:00",
+   "ulke": "JPY",
+   "olay": "BOJ Gov Ueda Speaks"
+  }
+ ]
 }
