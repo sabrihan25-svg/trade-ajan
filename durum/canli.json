@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T23:33:57.109483+00:00",
+ "guncelleme": "2026-12-22T23:37:11.297953+00:00",
  "rapor": [
   "Takvim alinamadi: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429",
   "Islem yok: takvim okunamadi (haber saatleri bilinmeden islem acilmaz)"
@@ -7,7 +7,7 @@
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0707,
+   "fiyat": 1.0705,
    "trend": null,
    "h1": {
     "ema50": 1.070223,
@@ -88,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.64,
+   "fiyat": 161.624,
    "trend": "yukari",
    "h1": {
     "ema50": 161.6373,
