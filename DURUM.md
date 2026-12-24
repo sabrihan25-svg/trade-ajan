@@ -1,6 +1,6 @@
 # Ajan durumu
 
-Son kontrol: **24.12.2026 01:48** (Turkiye saati)
+Son kontrol: **24.12.2026 05:50** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
@@ -15,7 +15,7 @@ Son kontrol: **24.12.2026 01:48** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 3 / 6
+- Bugun toplanan: 0 / 6
 - Toplam toplanti: 91
 
 ## Model karnesi
