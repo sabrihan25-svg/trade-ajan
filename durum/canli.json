@@ -1,16 +1,13 @@
 {
- "guncelleme": "2026-12-24T21:47:26.184533+00:00",
+ "guncelleme": "2026-12-24T21:51:18.139886+00:00",
  "rapor": [
-  "FIRSAT: USDJPY long - 1s trend yukari; 15dk'da EMA50'ye geri cekilme sonrasi yukari donus mumu. Kurul toplaniyor.",
-  "  claude: wait guven=0.70 stop=%0.0 hedef=%0.0 - Noel arifesi gece saatlerinde likidite çok ince, spread ATR'nin %28'i ve fiyat 162.02-162.03 direncinin hemen altında dar bir aralıkta; hedefe yer yok. Ayrıca 23:30'da Tokyo CPI verisi ve 162 üstünde müdahale riski var, beklemek daha güvenli.",
-  "  gpt: wait guven=0.90 stop=%0.0 hedef=%0.0 - Trend yukarı olsa da fiyat 162,018–162,034 direnç bölgesine yakın; mevcut yapı yeterli ödül/risk avantajı sunmuyor. Spread 15dk ATR'nin yaklaşık %28'i ve Noel arifesinde düşük likidite riski yüksek olduğundan yeni işlem için beklemek daha uygun.",
-  "  deepseek: long guven=0.55 stop=%0.05 hedef=%0.09 - 1s ve 15dk trend yukarı, fiyat EMA50 üzerinde ve dönüş mumu var; dolar güçlü haber akışı long'u destekliyor. Ancak fiyat 162.02 direncine yakın ve tatil likiditesi düşük, bu yüzden güven orta.",
-  "KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=long"
+  "USDJPY: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi",
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0708,
+   "fiyat": 1.0707,
    "trend": null,
    "h1": {
     "ema50": 1.069459,
@@ -91,7 +88,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 161.945,
+   "fiyat": 161.93,
    "trend": "yukari",
    "h1": {
     "ema50": 161.817405,
