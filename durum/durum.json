@@ -8,7 +8,7 @@
   "mola_bitis": null,
   "olu": false,
   "gun": {
-   "tarih": "2026-12-24",
+   "tarih": "2026-12-25",
    "bakiye": 100.0
   },
   "hafta": {
@@ -17,8 +17,8 @@
   }
  },
  "kurul": {
-  "tarih": "2026-12-24",
-  "bugun": 1,
+  "tarih": "2026-12-25",
+  "bugun": 0,
   "toplam": 92,
   "son_tetik": {
    "USDJPY:long": "2026-12-24T21:47:26.184533+00:00",
@@ -54,21 +54,9 @@
    "bekle": 17,
    "cevapsiz": 1,
    "kazanan": 32,
-   "kaybeden": 41,
-   "toplam_R": 11.281
+   "kaybeden": 42,
+   "toplam_R": 10.281
   }
  },
- "hayaletler": [
-  {
-   "sembol": "USDJPY",
-   "yon": "long",
-   "giris": 161.957,
-   "stop": 161.8760275,
-   "hedef": 162.10275049999998,
-   "rr": 1.7999999999999998,
-   "acilis": "2026-12-24T21:47:26.184533+00:00",
-   "kaynak": "hayalet",
-   "model": "deepseek"
-  }
- ]
+ "hayaletler": []
 }

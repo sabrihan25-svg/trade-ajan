@@ -1,6 +1,6 @@
 # Ajan durumu
 
-Son kontrol: **25.12.2026 01:09** (Turkiye saati)
+Son kontrol: **25.12.2026 04:58** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
@@ -15,7 +15,7 @@ Son kontrol: **25.12.2026 01:09** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 1 / 6
+- Bugun toplanan: 0 / 6
 - Toplam toplanti: 92
 
 ## Model karnesi
@@ -24,7 +24,7 @@ Son kontrol: **25.12.2026 01:09** (Turkiye saati)
 |---|---|---|---|---|---|---|---|---|
 | claude | 92 | 9 | 25 | 58 | 0 | 12 | 22 | -5.907 |
 | gpt | 92 | 0 | 0 | 92 | 0 | 0 | 0 | 0.0 |
-| deepseek | 92 | 32 | 42 | 17 | 1 | 32 | 41 | 11.281 |
+| deepseek | 92 | 32 | 42 | 17 | 1 | 32 | 42 | 10.281 |
 
 ## Son golge islemler
 
