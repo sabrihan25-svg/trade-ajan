@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T02:06:35.175117+00:00",
+ "guncelleme": "2026-12-27T09:05:16.705715+00:00",
  "rapor": [
   "Islem yok: piyasa kapali"
  ],
@@ -585,5 +585,11 @@
   }
  ],
  "aktif_sinyal": null,
- "yakin_haberler": []
+ "yakin_haberler": [
+  {
+   "zaman": "2026-12-30T19:00:00+00:00",
+   "ulke": "USD",
+   "olay": "FOMC Meeting Minutes"
+  }
+ ]
 }
