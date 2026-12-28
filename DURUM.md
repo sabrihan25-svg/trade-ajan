@@ -1,14 +1,15 @@
 # Ajan durumu
 
-Son kontrol: **28.12.2026 10:06** (Turkiye saati)
+Son kontrol: **28.12.2026 10:10** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- FIRSAT: USDJPY long - 1s trend yukari; 15dk'da son 20 mumun tepesi (162.49) yukari kirildi. Kurul toplaniyor.
--   claude: long guven=0.56 stop=%0.2 hedef=%0.32 - 1s trend yukarı, 162.49 kırılımı ve yen zayıflığı haberleri aynı yönde; RSI aşırı alımda ve 162+ seviyesinde müdahale riski olduğundan güven sınırlı. Stop, kırılım öncesi 15dk konsolidasyonun (162.20-162.25) altına konuldu.
--   gpt: wait guven=0.80 stop=%0.0 hedef=%0.0 - Trend ve 162,49 üzerindeki kapanış long yönünü destekliyor; ancak iki zaman diliminde de RSI yüksek ve kırılan seviyenin destek olarak korunduğu henüz doğrulanmadı. BOJ başlıklarının yarattığı belirsizlik nedeniyle yükselişi kovalamak yerine 162,49 bölgesinde tutunma teyidi beklemek daha uygun.
--   deepseek: long guven=0.60 stop=%0.12 hedef=%0.2 - 15dk'da 20 mum tepesi 162.485 yukarı kırıldı; 1s trend yukarı ve haber akışı JPY zayıf. Stop, son yapının altına ATR bazlı; hedef 2:1 risk/ödül.
-- KARAR: islem yok: modeller ayni yonde degil: claude=long, gpt=wait, deepseek=long
+- USDJPY: seviye_kirilimi firsati var ama yakin zamanda kurul toplandi
+- FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
+-   claude: wait guven=0.35 stop=%0.0 hedef=%0.0 - 1s trend aşağı ama momentum zayıf (RSI ~47-50), tatil haftası ince likidite ve spread ATR'nin %24'ü; son dip hedefe 1,5R için yeterli mesafe bırakmıyor. Net bir kırılım ya da daha iyi bir giriş seviyesi olmadan risk almaya değmez.
+-   gpt: wait guven=0.84 stop=%0.0 hedef=%0.0 - Saatlik trend aşağı olsa da 15 dakikalık RSI nötr ve tek aşağı kapanış, geri çekilmenin bittiğini güçlü biçimde doğrulamıyor. Spreadin ATR15'in %24'üne ulaşması işlem maliyetini artırıyor; mevcut haberler de GBPUSD için güncel ve doğrudan teyit sunmuyor.
+-   deepseek: short guven=0.60 stop=%0.074 hedef=%0.117 - 1 saatlik trend aşağı yönlü; 15 dakikalık grafikte EMA50'ye çekilme sonrası dönüş mumu oluştu. Stop son tepe üstünde, hedef gün içi dip seviyesi.
+- KARAR: islem yok: modeller ayni yonde degil: claude=wait, gpt=wait, deepseek=short
 
 ## Golge (kagit) hesap
 
@@ -19,16 +20,16 @@ Son kontrol: **28.12.2026 10:06** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 2 / 6
-- Toplam toplanti: 94
+- Bugun toplanan: 3 / 6
+- Toplam toplanti: 95
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 94 | 10 | 25 | 59 | 0 | 12 | 22 | -5.907 |
-| gpt | 94 | 0 | 0 | 94 | 0 | 0 | 0 | 0.0 |
-| deepseek | 94 | 34 | 42 | 17 | 1 | 33 | 42 | 11.801 |
+| claude | 95 | 10 | 25 | 60 | 0 | 12 | 22 | -5.907 |
+| gpt | 95 | 0 | 0 | 95 | 0 | 0 | 0 | 0.0 |
+| deepseek | 95 | 34 | 43 | 17 | 1 | 33 | 42 | 11.801 |
 
 ## Son golge islemler
 
