@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **28.12.2026 21:25** (Turkiye saati)
+Son kontrol: **29.12.2026 04:31** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: gunluk kurul toplanti siniri doldu (maliyet siniri)
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
@@ -15,7 +15,7 @@ Son kontrol: **28.12.2026 21:25** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 6 / 6
+- Bugun toplanan: 0 / 6
 - Toplam toplanti: 98
 
 ## Model karnesi
