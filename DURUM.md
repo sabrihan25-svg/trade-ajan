@@ -1,11 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **30.12.2026 21:28** (Turkiye saati)
+Son kontrol: **30.12.2026 21:31** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- GBPUSD: geri_cekilme_bitti firsati var ama yakin zamanda kurul toplandi
-- Firsat yok, kurul toplanmadi.
+- Islem yok: onemli ABD verisi yakin (FOMC Meeting Minutes)
 
 ## Golge (kagit) hesap
 
