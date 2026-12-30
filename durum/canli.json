@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-30T18:40:48.923903+00:00",
+ "guncelleme": "2026-12-30T18:43:51.066384+00:00",
  "rapor": [
   "Islem yok: onemli ABD verisi yakin (FOMC Meeting Minutes)"
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0606,
+   "fiyat": 1.0604,
    "trend": "asagi",
    "h1": {
     "ema50": 1.064166,
@@ -87,7 +87,7 @@
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.361,
+   "fiyat": 162.357,
    "trend": null,
    "h1": {
     "ema50": 162.512881,
