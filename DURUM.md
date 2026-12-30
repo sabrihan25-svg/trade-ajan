@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **30.12.2026 21:43** (Turkiye saati)
+Son kontrol: **31.12.2026 02:51** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Islem yok: onemli ABD verisi yakin (FOMC Meeting Minutes)
+- Firsat yok, kurul toplanmadi.
 
 ## Golge (kagit) hesap
 
