@@ -1,10 +1,14 @@
 # Ajan durumu
 
-Son kontrol: **30.12.2026 14:24** (Turkiye saati)
+Son kontrol: **30.12.2026 21:18** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Firsat yok, kurul toplanmadi.
+- FIRSAT: GBPUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.
+-   claude: wait guven=0.70 stop=%0.0 hedef=%0.0 - Trend ve haberler short yönünü desteklese de 19:00 UTC FOMC tutanaklarına 42 dakika kaldı; işlem yasak pencereye ve veri oynaklığına taşınır. Ayrıca fiyat 20 barlık dibe çok yakın, yıl sonu likiditesi zayıf; tutanak sonrası netleşmeyi beklemek daha güvenli.
+-   gpt: wait guven=0.91 stop=%0.0 hedef=%0.0 - Düşüş eğilimine rağmen 1,269857 desteğine kalan mesafe 15 dakikalık ATR’den küçük; spread de ATR’nin %22’si olduğundan mevcut seviyeden short işlemin hareket alanı sınırlı. Verilen takvime göre FOMC tutanakları öncesindeki işlem yasağı 18:30 UTC’de, yalnızca 12 dakika sonra başlıyor; yeni işlem açmadan bekle.
+-   deepseek: wait guven=0.15 stop=%0.0 hedef=%0.0 - FOMC tutanakları gibi yüksek etkili ABD verisi 42 dakika sonra; kural gereği ±30 dk içinde işlem açılmaz. Teknik kısa sinyali olsa da haber öncesi belirsizlik nedeniyle beklemek en doğrusu.
+- KARAR: islem yok: uc model de 'bekle' dedi
 
 ## Golge (kagit) hesap
 
@@ -15,16 +19,16 @@ Son kontrol: **30.12.2026 14:24** (Turkiye saati)
 
 ## Kurul
 
-- Bugun toplanan: 0 / 6
-- Toplam toplanti: 101
+- Bugun toplanan: 1 / 6
+- Toplam toplanti: 102
 
 ## Model karnesi
 
 | Model | Toplanti | Long | Short | Bekle | Cevapsiz | Kazanan | Kaybeden | Toplam R |
 |---|---|---|---|---|---|---|---|---|
-| claude | 101 | 11 | 26 | 64 | 0 | 12 | 25 | -8.907 |
-| gpt | 101 | 0 | 0 | 101 | 0 | 0 | 0 | 0.0 |
-| deepseek | 101 | 37 | 46 | 17 | 1 | 37 | 46 | 14.049 |
+| claude | 102 | 11 | 26 | 65 | 0 | 12 | 25 | -8.907 |
+| gpt | 102 | 0 | 0 | 102 | 0 | 0 | 0 | 0.0 |
+| deepseek | 102 | 37 | 46 | 18 | 1 | 37 | 46 | 14.049 |
 
 ## Son golge islemler
 
