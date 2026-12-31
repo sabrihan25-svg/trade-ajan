@@ -69,7 +69,7 @@
    "acilis": "2026-12-31T00:00:28.694786+00:00",
    "kaynak": "hayalet",
    "model": "deepseek",
-   "son_mum_t": 1798689600
+   "son_mum_t": 1798690500
   },
   {
    "sembol": "EURUSD",
@@ -80,7 +80,8 @@
    "rr": 1.625,
    "acilis": "2026-12-31T04:14:37.852187+00:00",
    "kaynak": "hayalet",
-   "model": "claude"
+   "model": "claude",
+   "son_mum_t": 1798690500
   },
   {
    "sembol": "EURUSD",
@@ -91,7 +92,8 @@
    "rr": 1.4999999999999998,
    "acilis": "2026-12-31T04:14:37.852187+00:00",
    "kaynak": "hayalet",
-   "model": "deepseek"
+   "model": "deepseek",
+   "son_mum_t": 1798690500
   }
  ]
 }
