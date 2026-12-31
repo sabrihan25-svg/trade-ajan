@@ -1,16 +1,12 @@
 {
- "guncelleme": "2026-12-31T04:14:37.852187+00:00",
+ "guncelleme": "2026-12-31T04:18:36.332192+00:00",
  "rapor": [
-  "FIRSAT: EURUSD short - 1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu. Kurul toplaniyor.",
-  "  gpt: wait guven=0.87 stop=%0.0 hedef=%0.0 - Trend ve verilen haberler short yönünü desteklese de fiyat 1.058873 desteğine çok yakın; desteğin üzerinde satış, yapısal stopa karşı yeterli hedef alanı sunmuyor. Spreadin 15dk ATR’sinin %18,5’i olması, yıl sonu likidite riski ve boş takvimin önemli veri olmadığını doğrulamaması nedeniyle bekle.",
-  "  claude: short guven=0.57 stop=%0.16 hedef=%0.26 - 1s trend aşağı, 15dk EMA50'den ret geldi ve şahin Fed tutanakları doları destekliyor; yapı ve haber aynı yönde. Stop 15dk son tepesinin (1.0609) üzerinde; yılbaşı arifesi ince likidite nedeniyle güven orta.",
-  "  deepseek: short guven=0.60 stop=%0.14 hedef=%0.21 - 1 saatlik trend aşağı, 15dk'da EMA50'ye çekilme sonrası düşüş devam ediyor; dolar güçlü ve yüksek etkili veri yok.",
-  "KARAR: islem yok: modeller ayni yonde degil: gpt=wait, claude=short, deepseek=short"
+  "Firsat yok, kurul toplanmadi."
  ],
  "tarama": [
   {
    "sembol": "EURUSD",
-   "fiyat": 1.0597,
+   "fiyat": 1.0594,
    "trend": "asagi",
    "h1": {
     "ema50": 1.062781,
@@ -19,17 +15,13 @@
     "atr": 0.000933
    },
    "m15": {
-    "ema50": 1.060339,
-    "rsi": 41.9,
-    "atr": 0.000431,
-    "tepe": 1.060895,
+    "ema50": 1.060264,
+    "rsi": 43.8,
+    "atr": 0.000412,
+    "tepe": 1.060445,
     "dip": 1.058873
    },
    "kapanislar": [
-    1.060895,
-    1.061121,
-    1.060895,
-    1.060108,
     1.060445,
     1.061233,
     1.061121,
@@ -69,6 +61,9 @@
     1.060445,
     1.06022,
     1.059883,
+    1.060108,
+    1.059996,
+    1.059996,
     1.059996,
     1.059996,
     1.060108,
@@ -85,36 +80,29 @@
     1.059996,
     1.060108,
     1.059771,
-    1.059434
+    1.059434,
+    1.059547
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   },
   {
    "sembol": "USDJPY",
-   "fiyat": 162.375,
+   "fiyat": 162.371,
    "trend": null,
    "h1": {
-    "ema50": 162.466961,
-    "ema200": 162.134544,
-    "rsi": 43.1,
-    "atr": 0.141878
+    "ema50": 162.468698,
+    "ema200": 162.135041,
+    "rsi": 43.5,
+    "atr": 0.144623
    },
    "m15": {
-    "ema50": 162.37276,
-    "rsi": 48.3,
-    "atr": 0.074972,
-    "tepe": 162.455994,
+    "ema50": 162.374301,
+    "rsi": 51.5,
+    "atr": 0.070702,
+    "tepe": 162.453995,
     "dip": 162.210999
    },
    "kapanislar": [
-    162.498001,
-    162.507996,
-    162.503998,
-    162.559998,
     162.520004,
     162.459,
     162.468002,
@@ -154,7 +142,10 @@
     162.315002,
     162.360001,
     162.393005,
-    162.386993,
+    162.395996,
+    162.406998,
+    162.421005,
+    162.438995,
     162.414001,
     162.363998,
     162.347,
@@ -170,32 +161,29 @@
     162.376007,
     162.334,
     162.343002,
-    162.341003
+    162.341003,
+    162.369003
    ],
    "firsat": null
   },
   {
    "sembol": "GBPUSD",
-   "fiyat": 1.2699,
+   "fiyat": 1.2696,
    "trend": "asagi",
    "h1": {
     "ema50": 1.272782,
     "ema200": 1.277194,
     "rsi": 37.9,
-    "atr": 0.001149
+    "atr": 0.001156
    },
    "m15": {
-    "ema50": 1.270335,
-    "rsi": 42.8,
-    "atr": 0.000514,
-    "tepe": 1.271052,
+    "ema50": 1.27026,
+    "rsi": 48.5,
+    "atr": 0.000498,
+    "tepe": 1.270374,
     "dip": 1.268713
    },
    "kapanislar": [
-    1.271456,
-    1.271569,
-    1.27131,
-    1.270212,
     1.27081,
     1.272054,
     1.271553,
@@ -235,6 +223,9 @@
     1.27047,
     1.270761,
     1.270551,
+    1.270099,
+    1.269986,
+    1.270035,
     1.270051,
     1.269954,
     1.270002,
@@ -251,13 +242,10 @@
     1.269873,
     1.270002,
     1.269809,
-    1.269438
+    1.269438,
+    1.269777
    ],
-   "firsat": {
-    "tur": "geri_cekilme_bitti",
-    "yon": "short",
-    "aciklama": "1s trend asagi; 15dk'da EMA50'ye geri cekilme sonrasi asagi donus mumu"
-   }
+   "firsat": null
   }
  ],
  "golge": {
