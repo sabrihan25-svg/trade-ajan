@@ -8,7 +8,7 @@
   "mola_bitis": null,
   "olu": false,
   "gun": {
-   "tarih": "2026-12-31",
+   "tarih": "2027-01-01",
    "bakiye": 100.0
   },
   "hafta": {
@@ -17,8 +17,8 @@
   }
  },
  "kurul": {
-  "tarih": "2026-12-31",
-  "bugun": 2,
+  "tarih": "2027-01-01",
+  "bugun": 0,
   "toplam": 104,
   "son_tetik": {
    "USDJPY:long": "2026-12-29T17:00:26.754488+00:00",
