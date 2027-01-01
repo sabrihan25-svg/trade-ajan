@@ -1,10 +1,10 @@
 # Ajan durumu
 
-Son kontrol: **01.01.2027 20:23** (Turkiye saati)
+Son kontrol: **02.01.2027 01:33** (Turkiye saati)
 
 ## Son kontrolde ne oldu
 
-- Firsat yok, kurul toplanmadi.
+- Islem yok: piyasa kapali
 
 ## Golge (kagit) hesap
 
